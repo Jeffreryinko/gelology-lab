@@ -1,0 +1,372 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 242484,
+    "items": [
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2023,
+              7,
+              14
+            ]
+          ],
+          "date-time": "2023-07-14T04:22:44Z",
+          "timestamp": 1689308564863
+        },
+        "reference-count": 0,
+        "publisher": "Acoustical Society of America (ASA)",
+        "issue": "4_Supplement",
+        "content-domain": {
+          "domain": [
+            "pubs.aip.org"
+          ],
+          "crossmark-restriction": true
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1999,
+              10,
+              1
+            ]
+          ]
+        },
+        "abstract": "<jats:p>Acoustic analysis of laughter recorded under controlled social contexts revealed significant variability on a number of source- and filter-related acoustic measures. Here, the results of three experiments used to test listeners’ (n=84) evaluations of this acoustic variability are described. The 80 laugh stimuli used in each experiment were selected on the basis of laugher sex, percentage of voicing, F0 contour, and overall laugh duration. Listeners evaluated each stimulus twice using one of three 4-point rating schemes (goodness for inclusion in a laugh track, sincerity, and the extent of positive emotional responding). The results indicate that listeners prefer laughs with voiced, song-like qualities, and suggest that particular patterns of acoustic features in this nonlinguistic human vocal signal are more likely to engender positive emotional responses in listeners. Further analyses will examine the links between listener evaluations, variation in laugh vowel sounds, and acoustic correlates of laugher body size. [Work supported by NSF.]</jats:p>",
+        "DOI": "10.1121/1.427783",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2002,
+              7,
+              26
+            ]
+          ],
+          "date-time": "2002-07-26T14:08:13Z",
+          "timestamp": 1027692493000
+        },
+        "page": "2277-2277",
+        "update-policy": "http://dx.doi.org/10.1063/aip-crossmark-policy-page",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Laughter: Perceptual evaluations of laugh sounds with known acoustic variability"
+        ],
+        "prefix": "10.1121",
+        "volume": "106",
+        "author": [
+          {
+            "given": "Jo-Anne",
+            "family": "Bachorowski",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Dept. of Psych., Vanderbilt Univ., Nashville, TN 37240"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Michael",
+            "family": "Owren",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Cornell Univ., Ithaca, NY 14853"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "231",
+        "container-title": [
+          "The Journal of the Acoustical Society of America"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://pubs.aip.org/jasa/article/106/4_Supplement/2277/554527/Laughter-Perceptual-evaluations-of-laugh-sounds",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "https://pubs.aip.org/jasa/article/106/4_Supplement/2277/554527/Laughter-Perceptual-evaluations-of-laugh-sounds",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2023,
+              7,
+              14
+            ]
+          ],
+          "date-time": "2023-07-14T03:54:44Z",
+          "timestamp": 1689306884000
+        },
+        "score": 46.240517,
+        "resource": {
+          "primary": {
+            "URL": "https://pubs.aip.org/jasa/article/106/4_Supplement/2277/554527/Laughter-Perceptual-evaluations-of-laugh-sounds"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1999,
+              10,
+              1
+            ]
+          ]
+        },
+        "references-count": 0,
+        "journal-issue": {
+          "issue": "4_Supplement",
+          "published-print": {
+            "date-parts": [
+              [
+                1999,
+                10,
+                1
+              ]
+            ]
+          }
+        },
+        "URL": "https://doi.org/10.1121/1.427783",
+        "ISSN": [
+          "0001-4966",
+          "1520-8524"
+        ],
+        "issn-type": [
+          {
+            "value": "0001-4966",
+            "type": "print"
+          },
+          {
+            "value": "1520-8524",
+            "type": "electronic"
+          }
+        ],
+        "published-other": {
+          "date-parts": [
+            [
+              1999,
+              10
+            ]
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              1999,
+              10,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2024,
+              6,
+              4
+            ]
+          ],
+          "date-time": "2024-06-04T10:31:47Z",
+          "timestamp": 1717497107559
+        },
+        "reference-count": 0,
+        "publisher": "Acoustical Society of America (ASA)",
+        "issue": "5_Supplement",
+        "content-domain": {
+          "domain": [
+            "pubs.aip.org"
+          ],
+          "crossmark-restriction": true
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2002,
+              5,
+              1
+            ]
+          ]
+        },
+        "abstract": "<jats:p>Remarkably little is known about the acoustic features of laughter, despite laughter’s ubiquitous role in human vocal communication. Outcomes are described for 1024 naturally produced laugh bouts recorded from 97 young adults. Acoustic analysis focused on temporal characteristics, production modes, source- and filter-related effects, and indexical cues to laugher sex and individual identity. The results indicate that laughter is a remarkably complex vocal signal, with evident diversity in both production modes and fundamental frequency characteristics. Also of interest was finding a consistent lack of articulation effects in supralaryngeal filtering. Outcomes are compared to previously advanced hypotheses and conjectures about this species-typical vocal signal.</jats:p>",
+        "DOI": "10.1121/1.4778613",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2013,
+              10,
+              18
+            ]
+          ],
+          "date-time": "2013-10-18T20:20:05Z",
+          "timestamp": 1382127605000
+        },
+        "page": "2480-2480",
+        "update-policy": "http://dx.doi.org/10.1063/aip-crossmark-policy-page",
+        "source": "Crossref",
+        "is-referenced-by-count": 1,
+        "title": [
+          "The acoustic features of human laughter"
+        ],
+        "prefix": "10.1121",
+        "volume": "111",
+        "author": [
+          {
+            "given": "Jo-Anne",
+            "family": "Bachorowski",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Dept. of Psych., Wilson Hall, Vanderbilt Univ., Nashville, TN 37203"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Michael J.",
+            "family": "Owren",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Cornell Univ., Ithaca, NY 14853"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "231",
+        "container-title": [
+          "The Journal of the Acoustical Society of America"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://pubs.aip.org/jasa/article/111/5_Supplement/2480/550037/The-acoustic-features-of-human-laughter",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "https://pubs.aip.org/jasa/article/111/5_Supplement/2480/550037/The-acoustic-features-of-human-laughter",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2023,
+              7,
+              14
+            ]
+          ],
+          "date-time": "2023-07-14T06:52:51Z",
+          "timestamp": 1689317571000
+        },
+        "score": 46.03454,
+        "resource": {
+          "primary": {
+            "URL": "https://pubs.aip.org/jasa/article/111/5_Supplement/2480/550037/The-acoustic-features-of-human-laughter"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2002,
+              5,
+              1
+            ]
+          ]
+        },
+        "references-count": 0,
+        "journal-issue": {
+          "issue": "5_Supplement",
+          "published-print": {
+            "date-parts": [
+              [
+                2002,
+                5,
+                1
+              ]
+            ]
+          }
+        },
+        "URL": "https://doi.org/10.1121/1.4778613",
+        "ISSN": [
+          "0001-4966",
+          "1520-8524"
+        ],
+        "issn-type": [
+          {
+            "value": "0001-4966",
+            "type": "print"
+          },
+          {
+            "value": "1520-8524",
+            "type": "electronic"
+          }
+        ],
+        "published-other": {
+          "date-parts": [
+            [
+              2002,
+              5
+            ]
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2002,
+              5,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 2,
+    "query": {
+      "start-index": 0,
+      "search-terms": "Bachorowski Owren acoustic laughter"
+    }
+  }
+}

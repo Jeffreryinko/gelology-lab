@@ -1,0 +1,619 @@
+[
+  {
+    "source": "pubmed",
+    "tag": "W1_HSQ_Martin_2003",
+    "pmid": "27547259",
+    "pmc": "PMC4991050",
+    "doi": "10.5964/ejop.v12i3.1116",
+    "year": "2016",
+    "journal": "Europe's journal of psychology",
+    "authors": [
+      "Willibald Ruch",
+      "Sonja Heintz"
+    ],
+    "title": "The German Version of the Humor Styles Questionnaire: Psychometric Properties and Overlap With Other Styles of Humor.",
+    "abs": "The Humor Styles Questionnaire (HSQ; Martin et al., 2003) is one of the most frequently used questionnaires in humor research and has been adapted to several languages. The HSQ measures four humor styles (affiliative, self-enhancing, aggressive, and self-defeating), which should be adaptive or potentially maladaptive to psychosocial well-being. The present study analyzes the internal consistency, factorial validity, and factorial invariance of the HSQ on the basis of several German-speaking samples combined (total N = 1,101). Separate analyses were conducted for gender (male/female), age groups (16-24, 25-35, >36 years old), and countries (Germany/Switzerland). Internal consistencies were good for the overall sample and the demographic subgroups (.80-.89), with lower values obtained for the aggressive scale (.66-.73). Principal components and confirmatory factor analyses mostly supported the four-factor structure of the HSQ. Weak factorial invariance was found across gender and age groups, while strong factorial invariance was supported across countries. Two subsamples also provided self-ratings on ten styles of humorous conduct (n = 344) and of eight comic styles (n = 285). The four HSQ scales showed small to large correlations to the styles of humorous conduct (-.54 to .65) and small to medium correlations to the comic styles (-.27 to .42). The HSQ shared on average 27.5-35.0% of the variance with the styles of humorous conduct and 13.0-15.0% of the variance with the comic styles. Thus-despite similar labels-these styles of humorous conduct and comic styles differed from the HSQ humor styles.",
+    "raw_source": "raw/api_cache/20261209_170248_pubmed_xml_W1_HSQ_Martin_2003.xml",
+    "pmc_xml": "raw/pmc_fulltext/PMC4991050.xml"
+  },
+  {
+    "source": "pubmed",
+    "tag": "W1_HSQ_Martin_2003",
+    "pmid": "28473794",
+    "pmc": "PMC5397520",
+    "doi": "10.3389/fpsyg.2017.00616",
+    "year": "2017",
+    "journal": "Frontiers in psychology",
+    "authors": [
+      "Willibald Ruch",
+      "Sonja Heintz"
+    ],
+    "title": "Experimentally Manipulating Items Informs on the (Limited) Construct and Criterion Validity of the Humor Styles Questionnaire.",
+    "abs": "How strongly does humor (i.e., the construct-relevant content) in the Humor Styles Questionnaire (HSQ; Martin et al., 2003) determine the responses to this measure (i.e., construct validity)? Also, how much does humor influence the relationships of the four HSQ scales, namely affiliative, self-enhancing, aggressive, and self-defeating, with personality traits and subjective well-being (i.e., criterion validity)? The present paper answers these two questions by experimentally manipulating the 32 items of the HSQ to only (or mostly) contain humor (i.e., construct-relevant content) or to substitute the humor content with non-humorous alternatives (i.e., only assessing construct-irrelevant context). Study 1 (N = 187) showed that the HSQ affiliative scale was mainly determined by humor, self-enhancing and aggressive were determined by both humor and non-humorous context, and self-defeating was primarily determined by the context. This suggests that humor is not the primary source of the variance in three of the HQS scales, thereby limiting their construct validity. Study 2 (N = 261) showed that the relationships of the HSQ scales to the Big Five personality traits and subjective well-being (positive affect, negative affect, and life satisfaction) were consistently reduced (personality) or vanished (subjective well-being) when the non-humorous contexts in the HSQ items were controlled for. For the HSQ self-defeating scale, the pattern of relationships to personality was also altered, supporting an positive rather than a negative view of the humor in this humor style. The present findings thus call for a reevaluation of the role that humor plays in the HSQ (construct validity) and in the relationships to personality and well-being (criterion validity).",
+    "raw_source": "raw/api_cache/20261209_170248_pubmed_xml_W1_HSQ_Martin_2003.xml",
+    "pmc_xml": "raw/pmc_fulltext/PMC5397520.xml"
+  },
+  {
+    "source": "pubmed",
+    "tag": "W1_Ramachandran_false_alarm",
+    "pmid": "9824844",
+    "pmc": null,
+    "doi": "10.1016/s0306-9877(98)90061-5",
+    "year": "1998",
+    "journal": "Medical hypotheses",
+    "authors": [
+      "V S Ramachandran"
+    ],
+    "title": "The neurology and evolution of humor, laughter, and smiling: the false alarm theory.",
+    "abs": "Laughter (and humor) involves the gradual build-up of expectation (a model) followed by a sudden twist or anomaly that entails a change in the model--but only as long as the new model is non-threatening--so that there is a deflation of expectation. The loud explosive sound is produced, we suggest, to inform conspecifics that there has been a 'false alarm', to which they need not orient. The same logic may underlie tickling (menacing approach followed by a light non-threatening contact). Thus tickling may serve as 'play', a rehearsal for adult laughter. And lastly, when one primate encounters another, he may have always begun with a threat gesture--to bare his canines--but upon recognizing the individual as kin he may stop the grimace halfway and 'smile'. When the insular cortex is damaged, patients giggle in response to pain, presumably because they can still sense the pain ('danger') but the pain is no longer aversive ('false alarm'), thereby fulfilling the two key requirements for laughter.",
+    "raw_source": "raw/api_cache/20261209_170250_pubmed_xml_W1_Ramachandran_false_alarm.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W2_Blakemore_tickle_cerebellum",
+    "pmid": "10943682",
+    "pmc": null,
+    "doi": "10.1097/00001756-200008030-00002",
+    "year": "2000",
+    "journal": "Neuroreport",
+    "authors": [
+      "S J Blakemore",
+      "D Wolpert",
+      "C Frith"
+    ],
+    "title": "Why can't you tickle yourself?",
+    "abs": "It is well known that you cannot tickle yourself. Here, we discuss the proposal that such attenuation of self-produced tactile stimulation is due to the sensory predictions made by an internal forward model of the motor system. A forward model predicts the sensory consequences of a movement based on the motor command. When a movement is self-produced, its sensory consequences can be accurately predicted, and this prediction can be used to attenuate the sensory effects of the movement. Studies are reviewed that demonstrate that as the discrepancy between predicted and actual sensory feedback increases during self-produced tactile stimulation there is a concomitant decrease in the level of sensory attenuation and an increase in tickliness. Functional neuroimaging studies have demonstrated that this sensory attenuation might be mediated by somatosensory cortex and anterior cingulate cortex: these areas are activated less by a self-produced tactile stimulus than by the same stimulus when it is externally produced. Furthermore, evidence suggests that the cerebellum might be involved in generating the prediction of the sensory consequences of movement. Finally, recent evidence suggests that this predictive mechanism is abnormal in patients with auditory hallucinations and/or passivity experiences.",
+    "raw_source": "raw/api_cache/20261209_170251_pubmed_xml_W2_Blakemore_tickle_cerebellum.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W2_Blakemore_tickle_cerebellum",
+    "pmid": "10196573",
+    "pmc": null,
+    "doi": "10.1038/2870",
+    "year": "1998",
+    "journal": "Nature neuroscience",
+    "authors": [
+      "S J Blakemore",
+      "D M Wolpert",
+      "C D Frith"
+    ],
+    "title": "Central cancellation of self-produced tickle sensation.",
+    "abs": "A self-produced tactile stimulus is perceived as less ticklish than the same stimulus generated externally. We used fMRI to examine neural responses when subjects experienced a tactile stimulus that was either self-produced or externally produced. More activity was found in somatosensory cortex when the stimulus was externally produced. In the cerebellum, less activity was associated with a movement that generated a tactile stimulus than with a movement that did not. This difference suggests that the cerebellum is involved in predicting the specific sensory consequences of movements, providing the signal that is used to cancel the sensory response to self-generated stimulation.",
+    "raw_source": "raw/api_cache/20261209_170251_pubmed_xml_W2_Blakemore_tickle_cerebellum.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W2_PBA_gelastic_seizure",
+    "pmid": "7057172",
+    "pmc": null,
+    "doi": "unverified",
+    "year": "1982",
+    "journal": "The Journal of nervous and mental disease",
+    "authors": [
+      "D W Black"
+    ],
+    "title": "Pathological laughter. A review of the literature.",
+    "abs": "Normal laughter is a unique human behavior with characteristic facial and respiratory patterns elicited by a variety of stimulus conditions. The neuroanatomy remains poorly defined but three levels seem likely: a) a cortical level; b) a bulbar, or effector, level; and 3) a synkinetic, or integrative, level probably at or near the hypothalamus. Pathological laughter occurs when laughter is inappropriate, unrestrained (forced), uncontrollable, or dissociated from any stimulus. Pathological laughter is found in three main conditions: a) pseudobulbar palsy; b) gelastic epilepsy; and c) psychiatric illnesses. It is also found in other pathological conditions. What brings these together is their clinical similarity and probable disinhibition at higher brainstem levels.",
+    "raw_source": "raw/api_cache/20261209_170252_pubmed_xml_W2_PBA_gelastic_seizure.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W2_clinical_laughter_meta",
+    "pmid": "31725098",
+    "pmc": null,
+    "doi": "10.1097/HNP.0000000000000363",
+    "year": "2020",
+    "journal": "Holistic nursing practice",
+    "authors": [
+      "Melike Demir Doğan"
+    ],
+    "title": "The Effect of Laughter Therapy on Anxiety: A Meta-analysis.",
+    "abs": "This meta-analysis was conducted to determine the effect of laughter therapy on anxiety. Randomized controlled clinical trials were reviewed on Google Scholar, PubMed, and ISI Web of Sciences databases. Four randomized controlled trials consisting of 157 participants were included in the meta-analysis. Hedge's g test statistics were used to show the common effect between the laughter therapy and control groups in the meta-analysis. Laughter therapy can decrease anxiety levels (standardized mean difference = -1.144; 95% CI, -1.950 to -0.338). Laughter therapy is an effective complementary method to decrease anxiety.",
+    "raw_source": "raw/api_cache/20261209_170254_pubmed_xml_W2_clinical_laughter_meta.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W2_clinical_laughter_meta",
+    "pmid": "40014214",
+    "pmc": null,
+    "doi": "10.1007/s00520-025-09276-1",
+    "year": "2025",
+    "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+    "authors": [
+      "Liying Qu",
+      "Yang Cao",
+      "Meng Wang",
+      "Daoqun Song"
+    ],
+    "title": "Effects of laughter therapy on improving physical and psychological symptoms among cancer patients: a systematic review and meta-analysis.",
+    "abs": "Cancer is a major cause of death worldwide and laughter therapy is used as a complementary therapy for cancer treatment. This study aimed to investigate the effects of laughter therapy on psychological symptoms (stress, anxiety, and depression) and physical symptoms (pain, fatigue, and sleep quality) among cancer patients. Eight databases were searched, with the search period was limited to April 2024. Quality assessment of the included randomized controlled trials was performed according to the criteria for evaluating randomized controlled trials in the Cochrane Handbook for Systematic Reviews of Interventions. The RevMan 5.4 software was used for the data analysis. Nine randomized controlled trials were included in this systematic review and meta-analysis. The quality of the included studies was relatively high. The results showed that laughter therapy can effectively improve cancer patients' stress, anxiety, depression, pain, and fatigue, but has no effect on sleep quality. Laughter therapy is a low-cost, easy-to-implement intervention that may have potential benefits in improving psychological symptoms (stress, anxiety, and depression) and physical symptoms (pain and fatigue) among cancer patients. Laughter therapy has the characteristics of high safety, strong interaction, and strong feasibility. It may promote communication between patients and between patients and medical healthcare, enhance the trust relationship between medical staff, and potentially improve the quality of life for cancer patients. Healthcare professionals should consider laughter therapy as a potential adjunctive therapy, but its implementation should be tailored to individual patient needs and supported by robust evidence.",
+    "raw_source": "raw/api_cache/20261209_170254_pubmed_xml_W2_clinical_laughter_meta.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W3_ERP_N400_humor_Coulson",
+    "pmid": "32107576",
+    "pmc": null,
+    "doi": "10.1007/s00221-020-05753-7",
+    "year": "2020",
+    "journal": "Experimental brain research",
+    "authors": [
+      "Mirella Manfredi",
+      "Alice Mado Proverbio",
+      "Pamella Sanchez Mello de Pinho",
+      "Beatriz Ribeiro"
+    ],
+    "title": "Electrophysiological indexes of ToM and non-ToM humor in healthy adults.",
+    "abs": "The cognitive processes involved in humor comprehension were analyzed by directly comparing the time course of brain activity associated with the perception of slapstick humor and that associated with the comprehension of humor requiring theory of mind (ToM). Four different comic strips (strips containing humorous scenes that required ToM, non-ToM humorous strips, non-humorous semantically coherent strips and non-humorous semantically incoherent strips) were presented to participants, while their EEG response was recorded. Results showed that both of the humorous comic strips and the semantically incongruent strip elicited an N400 effect, suggesting similar cognitive mechanisms underlying the processing of incongruent and humorous comic strips. The results also showed that the humorous ToM strips elicited a frontal late positive (LP) response, possibly reflecting the active deployment of ToM abilities such as perspective-taking and empathy that allow for the resolution and interpretation of apparently incongruent situations. In addition, the LP response was positively correlated with ratings of perceived amusement as well as individual empathy scores, suggesting that the increased LP response to ToM humorous strips reflects the combined activation of neural mechanisms involved in the experience of amusement and ToM abilities. Overall, humor comprehension appears to demand distinct cognitive steps such as the detection of incongruent semantic components, the construction of semantic coherence, and the appreciation of humoristic elements such as maladaptive emotional reactions. Our results show that the deployment of these distinct cognitive steps is at least partially dependent on individual empathic abilities.",
+    "raw_source": "raw/api_cache/20261209_170256_pubmed_xml_W3_ERP_N400_humor_Coulson.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W3_ERP_N400_humor_Coulson",
+    "pmid": "43138024",
+    "pmc": "PMC13837992",
+    "doi": "10.1111/cogs.70290",
+    "year": "2026",
+    "journal": "Cognitive science",
+    "authors": [
+      "Xiaohui Rao",
+      "Hanlin Wu",
+      "Zhenguang G Cai"
+    ],
+    "title": "A Funny Companion: Distinct Neural Responses to AI- Versus Human-Attributed Humor.",
+    "abs": "As artificial intelligence (AI) companions become capable of human-like communication, including telling jokes, understanding how people cognitively and affectively respond to AI-attributed humor becomes increasingly important. This study used electroencephalography to compare how people process culturally embedded puns versus controls attributed to either an AI agent or a human. In an interaction task, participants guessed punchlines based on joke setups before they were disclosed by the interlocutor. Behavioral analysis revealed that participants rated AI- and human-attributed humor as comparably funny. However, neurophysiological data showed that AI-attributed humor elicited a reduced and sustained N400 effect compared to human-attributed humor, suggesting reduced cognitive effort in semantic conflict detection and resolution, or attenuated feedback-related processing. This was also accompanied by a larger late positive potential (LPP), reflecting intensified late-stage affective and evaluative processing. This likely reflects a process where the brain reconciles AI's delivery of culturally embedded puns with prior low expectations, leading to intensified affective engagement and interlocutor model updating. Individual differences in social perceptions further influenced neural responses. Higher perceived AI sincerity and trustworthiness were associated with a globally reduced N400, facilitating semantic integration for both humorous and nonhumorous AI language. Additionally, increased AI trustworthiness predicted an enhanced LPP, indicating more intensified updating of the interlocutor model during humor comprehension. These findings indicate that the brain's neural sensitivity to AI-attributed humor bypasses biases like algorithm aversion. This highlights the brain's adaptation to humor from a novel source and underscores humor's potential for fostering genuine engagement in human-AI social interaction.",
+    "raw_source": "raw/api_cache/20261209_170256_pubmed_xml_W3_ERP_N400_humor_Coulson.xml",
+    "pmc_xml": "raw/pmc_fulltext/PMC13837992.xml"
+  },
+  {
+    "source": "pubmed",
+    "tag": "W3_ToM_humor_autism",
+    "pmid": "30150962",
+    "pmc": "PMC6099116",
+    "doi": "10.3389/fpsyg.2018.01470",
+    "year": "2018",
+    "journal": "Frontiers in psychology",
+    "authors": [
+      "Simge Aykan",
+      "Erhan Nalçacı"
+    ],
+    "title": "Assessing Theory of Mind by Humor: The Humor Comprehension and Appreciation Test (ToM-HCAT).",
+    "abs": "Theory of Mind (ToM) may be defined as the ability to understand the mental states, such as beliefs, desires, intentions, and emotions, of others. Impairment of ToM ability leads to disorders with pathologies in social skills, such as autism spectrum disorder and schizophrenia. In addition to differences in ToM ability among patient populations, there is variation between neurotypical individuals. Unfortunately, ToM tasks are usually developed for children or patients with cognitive disorders and cannot detect variations in healthy adults. As an alternative tool, humor may be used. Humor plays a role in social communication and requires many different cognitive functions. Humor is believed to represent complex high-order cognitive processes. There are numerous types of humor; the most complex type is considered ToM humor, where an understanding of social/emotional content is necessary. Given the need for a ToM assessment test suitable for healthy adult populations, we developed a test for measuring humor comprehension and appreciation, with and without ToM content (ToM-HCAT). The present ToM-HCAT test is a performance test consisting of cartoons. The test measures perceived funniness, reaction time to perceived funniness decision, and meaning inference. Cartoons were selected after pilot studies involving 44 participants. Subscales were constituted according to expert views and confirmed by confirmatory factor analysis (N = 135). Goodness of fit values for the final 35-item test were acceptable to excellent: GFI = 0.97; AGFI = 0.97; NFI = 0.97; RFI = 0.97, and SRMR = 0.067. Both categories were internally consistent (α1 = 0.84, α2 = 0.94). External validity was assessed against autistic traits. One hundred and three participants completed the Autism Spectrum Quotient and were grouped by +0.5 standard deviations from the mean as high in autistic traits. The meaning-inference scores of the subscale with the ToM cartoons were significantly lower (p = 0.034) for the high autistic traits group, providing evidence of external validity. In conclusion, we developed and validated a test for assessment of ToM by humor comprehension and appreciation. We believe that the present test will be useful for the detection of variations in ToM ability in the healthy adult population.",
+    "raw_source": "raw/api_cache/20261209_170257_pubmed_xml_W3_ToM_humor_autism.xml",
+    "pmc_xml": "raw/pmc_fulltext/PMC6099116.xml"
+  },
+  {
+    "source": "pubmed",
+    "tag": "W3_ToM_humor_autism",
+    "pmid": "37371412",
+    "pmc": "PMC10296426",
+    "doi": "10.3390/brainsci13060935",
+    "year": "2023",
+    "journal": "Brain sciences",
+    "authors": [
+      "Bat-El Yankovitz",
+      "Anat Kasirer",
+      "Nira Mashal"
+    ],
+    "title": "The Relationship between Semantic Joke and Idiom Comprehension in Adolescents with Autism Spectrum Disorder.",
+    "abs": "Semantic jokes involve resolving an incongruity emerging from wordplay or from a violation of world knowledge. The research has shown individuals with autism spectrum disorder (ASD) demonstrate a lower performance on humor tasks involving social situations; however, less is known about their semantic joke comprehension. This study examines semantic joke comprehension among adolescents with ASD and its possible relationship to vocabulary size, theory of mind (ToM), and idiom comprehension. Thirty-two adolescents with ASD and 32 typically developed (TD) peers participated. Semantic joke comprehension was assessed via a multiple-choice questionnaire and time-limited computer program. Vocabulary, ToM abilities, and idiom comprehension were also tested. The results reveal that adolescents with ASD are as fast in processing semantic jokes as their age- and vocabulary-matched TD peers, but less accurate. Age and idiom comprehension significantly contributed to semantic joke comprehension among both groups. As semantic joke comprehension is based on incongruity resolution, the greater difficulties in comprehension among the adolescents with ASD may have been due to deficits in simultaneously retaining two alternative interpretations and selecting the relevant one (and not due reduced ToM abilities). Similar to the TD group, semantic joke comprehension among the ASD group appeared to be more developed with age.",
+    "raw_source": "raw/api_cache/20261209_170257_pubmed_xml_W3_ToM_humor_autism.xml",
+    "pmc_xml": "raw/pmc_fulltext/PMC10296426.xml"
+  },
+  {
+    "source": "pubmed",
+    "tag": "W4_sign_language_humor",
+    "pmid": "29204806",
+    "pmc": null,
+    "doi": "10.1007/s13187-017-1305-5",
+    "year": "2019",
+    "journal": "Journal of cancer education : the official journal of the American Association for Cancer Education",
+    "authors": [
+      "Moshe Engelberg",
+      "Melanie C Nakaji",
+      "Kadie M Harry",
+      "Regina M Wang"
+    ],
+    "title": "Promotion of Healthy Humor Cancer Education Messages for the Deaf Community.",
+    "abs": "The Deaf community members of this community-campus partnership identified the lack of health information in American Sign Language (ASL) as a significant barrier to increasing the Deaf community's health knowledge. Studies have shown that the delivery of health messages in ASL increased Deaf study participants' cancer knowledge. Once health messages are available on the Internet, strategies are needed to attract viewers to the website and to make repeat visits in order to promote widespread knowledge gains. This feasibility study used the entertainment-education strategy of coupling cancer information with jokes in ASL to increase the appeal and impact of the health messages. ASL-delivered cancer control messages coupled with Deaf-friendly jokes were shown to 62 Deaf participants. Participants completed knowledge questionnaires before, immediately after, and 1 week after viewing the paired videos. Participants' health knowledge statistically significantly increased after viewing the paired videos and the gain was retained 1 week later. Participants also reported sharing the newly acquired information with others. Statistically significant results were demonstrated across nearly all measures, including a sustained increase in cancer-information-seeking behavior and intent to improve health habits. Most participants reported that they would be motivated to return to such a website and refer others to it, provided that it was regularly updated with new jokes.",
+    "raw_source": "raw/api_cache/20261209_170259_pubmed_xml_W4_sign_language_humor.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W4_sign_language_humor",
+    "pmid": "261658",
+    "pmc": null,
+    "doi": "10.1002/9780470720523.ch6",
+    "year": "1979",
+    "journal": "Ciba Foundation symposium",
+    "authors": [
+      "U Bellugi",
+      "E S Klima"
+    ],
+    "title": "Language: perspectives from another modality.",
+    "abs": "Human languages have been forged in auditory-vocal channels throughout evolution. This paper examines the formal properties of a communication system that has developed in the absence of speech: the sign language of the deaf. The objective is to investigate to what extent the overall form and organization of language is determined by the articulatory and perceptual modality in which it has developed (its transmission system) and to what extent its form and organization represent more fundamental aspects of the human mind (intellect). Experimental and linguistic evidence is brought to bear on the analysis of the sign: studies of coding and processing of signs in memory; of slips of the hand; of historical change in signs over time; the heightened use of language in poetry and wit. American Sign Language differs dramatically from English and other spoken languages in the mechanisms by which its lexical units are modified. For the form of its morphological processes, the mode in which the language develops appears to make a crucial difference. Finally, the issue of cerebral specialization with respect to a visual-manual language is addressed.",
+    "raw_source": "raw/api_cache/20261209_170259_pubmed_xml_W4_sign_language_humor.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W4_internet_meme_humor",
+    "pmid": "40602086",
+    "pmc": null,
+    "doi": "10.1016/j.actpsy.2025.105231",
+    "year": "2025",
+    "journal": "Acta psychologica",
+    "authors": [
+      "Hedy Greijdanus",
+      "Willem van de Wetering",
+      "Casper Roos"
+    ],
+    "title": "Humor and social norms on social media: When bible verses or memes mobilize Christians for humanitarian collective action.",
+    "abs": "Group members' decisions on whether or not to become actively involved in collective action are often guided by social norms regarding both action and inaction. Previous research tentatively suggests that humor may be a means to mock inaction norms and thereby increase mobilization for collective action. The current research investigates Christian student association members' group norms regarding humanitarian collective action. While prescriptive ingroup norms advocate such prosocial behavior, descriptive ingroup norms indicate reluctance to engage in humanitarian action. Members from nation-wide chapters of Christian student association throughout The Netherlands (N = 248) saw a social media post mobilizing for a foodbank action by the association. This mobilizing call for action was accompanied either with bible verses as prescriptive norms to partake in humanitarian collective action or with humorous internet memes mocking descriptive norms of reluctance to engage in collective action. A questionnaire measured 1) their collective action intentions (to participate in the advertised action, outreach actions, and humanitarian action), 2) their affective reactions to the social media post (inspired, amused, angry), 3) activist burnout symptoms, and 4) perceived group, participative, and individual efficacy. Stronger social identification predicted feeling more inspired by the social media call for action as well as increased humanitarian action intentions. This classical discrepancy between high and low social identifiers decreased when the call to action displayed humorous memes mocking descriptive inaction norms instead of bible verses as prescriptive action norms. These findings shed light on alternative routes to mobilize high and low Christian identifiers for humanitarian collective action.",
+    "raw_source": "raw/api_cache/20261209_170300_pubmed_xml_W4_internet_meme_humor.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W4_internet_meme_humor",
+    "pmid": "39275367",
+    "pmc": "PMC11398073",
+    "doi": "10.3390/s24175456",
+    "year": "2024",
+    "journal": "Sensors (Basel, Switzerland)",
+    "authors": [
+      "Vasileios Arailopoulos",
+      "Christos Koutlis",
+      "Symeon Papadopoulos",
+      "Panagiotis C Petrantonakis"
+    ],
+    "title": "PolyMeme: Fine-Grained Internet Meme Sensing.",
+    "abs": "Internet memes are a special type of digital content that is shared through social media. They have recently emerged as a popular new format of media communication. They are often multimodal, combining text with images and aim to express humor, irony, sarcasm, or sometimes convey hatred and misinformation. Automatically detecting memes is important since it enables tracking of social and cultural trends and issues related to the spread of harmful content. While memes can take various forms and belong to different categories, such as image macros, memes with labeled objects, screenshots, memes with text out of the image, and funny images, existing datasets do not account for the diversity of meme formats, styles and content. To bridge this gap, we present the PolyMeme dataset, which comprises approximately 27 K memes from four categories. This was collected from Reddit and a part of it was manually labelled into these categories. Using the manual labels, deep learning networks were trained to classify the unlabelled images with an estimated error rate of 7.35%. The introduced meme dataset in combination with existing datasets of regular images were used to train deep learning networks (ResNet, ViT) on meme detection, exhibiting very high accuracy levels (98% on the test set). In addition, no significant gains were identified from the use of regular images containing text.",
+    "raw_source": "raw/api_cache/20261209_170300_pubmed_xml_W4_internet_meme_humor.xml",
+    "pmc_xml": "raw/pmc_fulltext/PMC11398073.xml"
+  },
+  {
+    "source": "pubmed",
+    "tag": "W5_joking_relationship_anthro",
+    "pmid": "39347530",
+    "pmc": "PMC11431358",
+    "doi": "10.1515/humor-2024-0005",
+    "year": "2024",
+    "journal": "Humor (Berlin, Germany)",
+    "authors": [
+      "Sean Heath"
+    ],
+    "title": "Banter as transformative practice: linguistic play and joking relationships in a UK swimming club.",
+    "abs": "This article investigates the multiple interpretations and uses of banter as an inclusive and exclusionary practice amongst competitive youth swimmers in the Southeast of England. As a metacommunicative act, banter is a form of linguistic play that focuses on the ways in which the words are delivered, and the social relationships involved between those engaged in banter. Through an immersive \"apprenticeship\" within a competitive swimming club from 2018 to 2022, I was party to particular forms of English \"humorous\" communication and invitations to join in banter with coaches and swimmers. As competitive swimming can be a monotonous activity, with long periods between competitions and nigh endless repetition of training drills, coaches encouraged swimmers' engagement in banter as an inclusive strategy for squad cohesiveness and to stave off boredom throughout the swimming season. Playful teasing was used to invite engagement in banter from one or more people, helping to foster social bonds, develop joking relationships, and create a relaxed atmosphere within training spaces. Mockery and teasing used to initiate banter were also mobilized as exclusionary social positioning strategies to test the limits of social interaction and define oneself against others. This article asserts that despite the nearly-totalitarian position of the coach within high-performance swimming humorous or joking banter does not simply function as a morale-booting activity or as a substitute for active resistance against monotonous training requirements. By paying attention to the intersubjective processes within joking relationships, here through banter, we can see how youth actively navigate sociality and assert their agency within institutional training environments.",
+    "raw_source": "raw/api_cache/20261209_170301_pubmed_xml_W5_joking_relationship_anthro.xml",
+    "pmc_xml": "raw/pmc_fulltext/PMC11431358.xml"
+  },
+  {
+    "source": "pubmed",
+    "tag": "W5_joking_relationship_anthro",
+    "pmid": "3071323",
+    "pmc": null,
+    "doi": "10.3109/00048678809161351",
+    "year": "1988",
+    "journal": "The Australian and New Zealand journal of psychiatry",
+    "authors": [
+      "R Haig"
+    ],
+    "title": "Some sociocultural aspects of humour.",
+    "abs": "The social origins of laughter in homo sapiens, joking relationships and comic roles in both primitive and modern societies and reference group humour are all important to the psychiatrist in understanding the part played by humour in the social context presented by differing ethnic and social groups of patients. The use of humour by the medical profession, and particularly by the psychiatrist, is considered.",
+    "raw_source": "raw/api_cache/20261209_170301_pubmed_xml_W5_joking_relationship_anthro.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W6_acoustic_laughter_Bachorowski",
+    "pmid": "29715722",
+    "pmc": null,
+    "doi": "10.1080/02699930302296",
+    "year": "2003",
+    "journal": "Cognition & emotion",
+    "authors": [
+      "Moria Smoski",
+      "Jo-Anne Bachorowski"
+    ],
+    "title": "Antiphonal laughter between friends and strangers.",
+    "abs": "Drawing from an affect-induction model of laughter (Bachorowski & Owren, 2001; Owren & Bachorowski, 2002), we propose that \"antiphonal\" laughter--that is, laughter that occurs during or immediately after a social partner's laugh--is a behavioural manifestation of a conditioned positive emotional response to another individual's laugh acoustics. To test hypotheses concerning the occurrence of antiphonal laughter, participants (n = 148) were tested as part of either same- or mixed-sex friend or stranger dyads, and were audiorecorded while they played brief games intended to facilitate laugh production. An index of antiphonal laughter for each dyad was derived using Yule's Q. Significantly more antiphonal laughter was produced in friend than in stranger dyads, and females in mixed-sex dyads produced more antiphonal laughter than did their male partners. Antiphonal laughter may therefore reflect a mutually positive stance between social partners, and function to reinforce shared positive affective experiences.",
+    "raw_source": "raw/api_cache/20261209_170303_pubmed_xml_W6_acoustic_laughter_Bachorowski.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "pubmed",
+    "tag": "W6_acoustic_laughter_Bachorowski",
+    "pmid": "11572368",
+    "pmc": null,
+    "doi": "10.1121/1.1391244",
+    "year": "2001",
+    "journal": "The Journal of the Acoustical Society of America",
+    "authors": [
+      "J A Bachorowski",
+      "M J Smoski",
+      "M J Owren"
+    ],
+    "title": "The acoustic features of human laughter.",
+    "abs": "Remarkably little is known about the acoustic features of laughter. Here, acoustic outcomes are reported for 1024 naturally produced laugh bouts recorded from 97 young adults as they watched funny video clips. Analyses focused on temporal features, production modes, source- and filter-related effects, and indexical cues to laugher sex and individual identity. Although a number of researchers have previously emphasized stereotypy in laughter, its acoustics were found now to be variable and complex. Among the variety of findings reported, evident diversity in production modes, remarkable variability in fundamental frequency characteristics, and consistent lack of articulation effects in supralaryngeal filtering are of particular interest. In addition, formant-related filtering effects were found to be disproportionately important as acoustic correlates of laugher sex and individual identity. These outcomes are examined in light of existing data concerning laugh acoustics, as well as a number of hypotheses and conjectures previously advanced about this species-typical vocal signal.",
+    "raw_source": "raw/api_cache/20261209_170303_pubmed_xml_W6_acoustic_laughter_Bachorowski.xml",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W2_Winkler_Bryant_2021",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.1080/09524622.2021.1905065",
+    "year": "2021",
+    "journal": "Bioacoustics",
+    "authors": [
+      "Sasha L. Winkler",
+      "Gregory A. Bryant"
+    ],
+    "title": "Play vocalisations and human laughter: a comparative review",
+    "abs": "",
+    "raw_source": "raw/api_cache/20261209_170339_crossref_W2_Winkler_Bryant_2021.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W2_Winkler_Bryant_2021",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.25144/17426",
+    "year": "2023",
+    "journal": "BIOACOUSTICS 2009",
+    "authors": [
+      "I AGRANAT"
+    ],
+    "title": "AUTOMATICALLY IDENTIFYING ANIMAL SPECIES FROM THEIR VOCALIZATIONS",
+    "abs": "",
+    "raw_source": "raw/api_cache/20261209_170339_crossref_W2_Winkler_Bryant_2021.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W3_ERP_N400_humor_Coulson",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.22235/cp.v20i1.4942",
+    "year": "2026",
+    "journal": "Ciencias Psicológicas",
+    "authors": [
+      "René Rodrigo Gallardo-Vergara",
+      "Javier Jesús Soto-Mardones"
+    ],
+    "title": "Creencias paranormales y entendimiento de causalidad: respuesta conductual y electrofisiológica ERP N400",
+    "abs": "Las creencias paranormales son un fenómeno distribuido, asociado con un pensamiento intuitivo y sesgos cognitivos. Este estudio investigó las diferencias en el procesamiento semántico de causalidad entre creyentes y escépticos. Estudiantes universitarios respondieron a la Escala de creencias paranormales (PBS) y realizaron una tarea de juicio con 150 pares de palabras (causales, asociativas, sin relación), registrando su respuesta conductual y de electroencefalograma (EEG). Los resultados mostraron que el grupo con alta creencia fue menos eficiente (puntaje de eficiencia inversa) en todas las condiciones y menos preciso (aciertos) ante pares asociativos. Sin embargo, el análisis de potenciales evocados no reveló diferencias significativas entre grupos en la amplitud del componente N400. No obstante, al considerar en el análisis a la escala PBS como una variable continua se encontró una correlación negativa y significativa entre el puntaje total de la PBS y el diferencial de amplitud N400 para el contraste causal vs. sin relación. Los resultados dan cuenta parcialmente de diferencias en el procesamiento de causalidad entre los creyentes paranormales y escépticos.",
+    "raw_source": "raw/api_cache/20261209_170340_crossref_W3_ERP_N400_humor_Coulson.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W3_ERP_N400_humor_Coulson",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.2139/ssrn.6141188",
+    "year": "2026",
+    "journal": "unverified",
+    "authors": [
+      "Andrew Leynes",
+      "Christian Noguchi"
+    ],
+    "title": "Fluency and Disfluency Dissociate FN400 and N400 ERP Components during Recognition",
+    "abs": "",
+    "raw_source": "raw/api_cache/20261209_170340_crossref_W3_ERP_N400_humor_Coulson.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W3_ToM_humor_autism",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.1515/humor-2012-0005",
+    "year": "2012",
+    "journal": "Humor",
+    "authors": [
+      "Andrea C. Samson"
+    ],
+    "title": "The influence of empathizing and systemizing on humor processing: Theory of Mind and humor",
+    "abs": "Abstract  This paper investigates the influence of empathizing and systemizing on cognitive and affective humor processing in two studies. Three cartoon types differing in their logical mechanisms (LMs) and cognitive requirements were presented to participants with high scores on one scale and low scores on the other (empathizers and systemizers): visual puns, semantic cartoons and Theory of Mind cartoons. Empathizers and systemizers were expected to process these cartoon types differently. While empathizers and systemizers did not differ in recognition time and comprehensibility in study one (",
+    "raw_source": "raw/api_cache/20261209_170340_crossref_W3_ToM_humor_autism.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W3_ToM_humor_autism",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.1037/t75866-000",
+    "year": "2018",
+    "journal": "PsycTESTS Dataset",
+    "authors": [
+      "Simge Aykan",
+      "Erhan Nalçacı"
+    ],
+    "title": "Theory of Mind by Humor: Humor Comprehension and Appreciation Test",
+    "abs": "",
+    "raw_source": "raw/api_cache/20261209_170340_crossref_W3_ToM_humor_autism.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W4_internet_meme_humor",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.5744/florida/9781683404033.003.0005",
+    "year": "2024",
+    "journal": "Internet, Humor, and Nation in Latin America",
+    "authors": [
+      "Alejandra Collado"
+    ],
+    "title": "Political Cartoons and Memes",
+    "abs": "Political memes are units of meaning constructed based on hegemonic discourses, cultural references, and a sense of humor. As other manifestations of criticism—such as political cartoons—they re-signify the discourse of power in political satire. This chapter compares these two humorous expressions and criticisms of political figures. Through the application of Marshall McLuhan’s tetradic model of media effects, it is possible to consider that political cartoons and political memes are artifacts that have continuity between them. Individually, they also have the ability to intervene in their environment even as they are influenced and modified by it, reaffirming themselves as extensions of our popular and political culture. In addition, this chapter deploys Bakhtin’s carnival to understand the ways in which political discourse changes places in the digital public square.",
+    "raw_source": "raw/api_cache/20261209_170341_crossref_W4_internet_meme_humor.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W4_internet_meme_humor",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.5744/florida/9781683404033.003.0007",
+    "year": "2024",
+    "journal": "Internet, Humor, and Nation in Latin America",
+    "authors": [
+      "Viktor Chagas"
+    ],
+    "title": "Humor and Nationalism in Bolsonarist Far-Right WhatsApp Memes in Brazil",
+    "abs": "This chapter analyzes memes shared among WhatsApp political discussion groups of supporters of the Jair Bolsonaro government in Brazil. Its main concern is to understand which are the humorous representations associated with the Brazilian president by far-right constituencies. The hypothesis is that (a) far-right memes are highly persuasive and show Bolsonaro with positive hues, (b) far-right humor in these memes relies on nationalist elements, and (c) their circulation reflects political events in the country’s daily life. This study presents data from a content analysis of a sample of memes shared within 150 groups on the messaging app, one of the most popular platforms in Brazil. Results show that Bolsonarist memes have a strong ideological and radicalized tone and build a humorous far-right visual rhetoric upon the image of the nationalist leader.",
+    "raw_source": "raw/api_cache/20261209_170341_crossref_W4_internet_meme_humor.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W5_joking_relationship",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.2307/1156093",
+    "year": "1940",
+    "journal": "Africa",
+    "authors": [
+      "A. R. Radcliffe-Brown"
+    ],
+    "title": "On joking relationships",
+    "abs": "Opening Paragraph  The publication of Mr. F. J. Pedler's note on what are called ‘joking relationships’, following on two other papers on the same subject by Professor Henri Labouret and Mademoiselle Denise Paulme, suggests that some general theoretical discussion of the nature of these relationships may be of interest to readers of  Africa .",
+    "raw_source": "raw/api_cache/20261209_170342_crossref_W5_joking_relationship.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W5_joking_relationship",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.2307/1156517",
+    "year": "1949",
+    "journal": "Africa",
+    "authors": [
+      "A. R. Radcliffe-Brown"
+    ],
+    "title": "A Further Note on Joking Relationships",
+    "abs": "Opening Paragraph  Professor Griaule's article on ‘L'Alliance cathartique’ in  Africa  of October 1948 raises a methodological point of considerable importance. If we wish to understand a custom or institution that we find in a particular society there are two ways of dealing with it. One is to examine the part it plays in the system or complex of customs and institutions in which it is found and the meaning that it has within this complex for the people themselves. Professor Griaule deals in this way with the custom by which the Bozo and the Dogon exchange insults with each other. He considers it as an element in a complex of customs, institutions, myths, and ideas to which the Dogon themselves refer by the term  mangou . He shows us also what meaning the natives themselves attribute to this exchange of insults (p. 253). As a piece of analysis the article is admirable, and is a most important contribution to our growing knowledge of West African society.",
+    "raw_source": "raw/api_cache/20261209_170342_crossref_W5_joking_relationship.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W5_humor_censorship_law",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.1093/oso/9780199499076.003.0017",
+    "year": "2021",
+    "journal": "Text Wars",
+    "authors": [
+      "Perumal Murugan"
+    ],
+    "title": "Freedom of Expression and Values",
+    "abs": "In a powerful account that draws on personal experience, this chapter explains how traditional “values” have relentlessly crushed freedom of expression not only in caste-ridden Tamil society but also in Indian society as a whole. It reflects on the meaning of the term, and considers how these “values” have impinged upon the chapter’s author’s own life and development. The chapter notes the lack of freedom of expression that we have in our dealings with parents, elders and teachers, and how rigid the Indian value system is with respect to caste, government, and gender relationships. The glaring inequalities in everyday life must be addressed, and the social values that underpin them, Only then will freedom of expression be possible, on the basis of equality.",
+    "raw_source": "raw/api_cache/20261209_170343_crossref_W5_humor_censorship_law.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W5_humor_censorship_law",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.4324/9780429262067-16",
+    "year": "2023",
+    "journal": "The Routledge Companion to Freedom of Expression and Censorship",
+    "authors": [
+      "“Chris” Fei Shen",
+      "Weiying Shi"
+    ],
+    "title": "Censorship and freedom of expression in China",
+    "abs": "",
+    "raw_source": "raw/api_cache/20261209_170343_crossref_W5_humor_censorship_law.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W6_acoustic_laughter_Bachorowski",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.1121/1.427783",
+    "year": "1999",
+    "journal": "The Journal of the Acoustical Society of America",
+    "authors": [
+      "Jo-Anne Bachorowski",
+      "Michael Owren"
+    ],
+    "title": "Laughter: Perceptual evaluations of laugh sounds with known acoustic variability",
+    "abs": "Acoustic analysis of laughter recorded under controlled social contexts revealed significant variability on a number of source- and filter-related acoustic measures. Here, the results of three experiments used to test listeners’ (n=84) evaluations of this acoustic variability are described. The 80 laugh stimuli used in each experiment were selected on the basis of laugher sex, percentage of voicing, F0 contour, and overall laugh duration. Listeners evaluated each stimulus twice using one of three 4-point rating schemes (goodness for inclusion in a laugh track, sincerity, and the extent of positive emotional responding). The results indicate that listeners prefer laughs with voiced, song-like qualities, and suggest that particular patterns of acoustic features in this nonlinguistic human vocal signal are more likely to engender positive emotional responses in listeners. Further analyses will examine the links between listener evaluations, variation in laugh vowel sounds, and acoustic correlates of laugher body size. [Work supported by NSF.]",
+    "raw_source": "raw/api_cache/20261209_170343_crossref_W6_acoustic_laughter_Bachorowski.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W6_acoustic_laughter_Bachorowski",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.1121/1.4778613",
+    "year": "2002",
+    "journal": "The Journal of the Acoustical Society of America",
+    "authors": [
+      "Jo-Anne Bachorowski",
+      "Michael J. Owren"
+    ],
+    "title": "The acoustic features of human laughter",
+    "abs": "Remarkably little is known about the acoustic features of laughter, despite laughter’s ubiquitous role in human vocal communication. Outcomes are described for 1024 naturally produced laugh bouts recorded from 97 young adults. Acoustic analysis focused on temporal characteristics, production modes, source- and filter-related effects, and indexical cues to laugher sex and individual identity. The results indicate that laughter is a remarkably complex vocal signal, with evident diversity in both production modes and fundamental frequency characteristics. Also of interest was finding a consistent lack of articulation effects in supralaryngeal filtering. Outcomes are compared to previously advanced hypotheses and conjectures about this species-typical vocal signal.",
+    "raw_source": "raw/api_cache/20261209_170343_crossref_W6_acoustic_laughter_Bachorowski.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W6_workplace_leadership_humor",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.1037/e518392013-820",
+    "year": "2010",
+    "journal": "PsycEXTRA Dataset",
+    "authors": [
+      "David J. Glew",
+      "Jessica Mesmer-Magnus",
+      "Chockalingam Viswesvaran",
+      "Alexandra N. Horowitz"
+    ],
+    "title": "The role of humor in the workplace: A meta-analysis",
+    "abs": "",
+    "raw_source": "raw/api_cache/20261209_170344_crossref_W6_workplace_leadership_humor.json",
+    "pmc_xml": null
+  },
+  {
+    "source": "crossref",
+    "tag": "W6_workplace_leadership_humor",
+    "pmid": null,
+    "pmc": null,
+    "doi": "10.1108/02683941211199554",
+    "year": "2012",
+    "journal": "Journal of Managerial Psychology",
+    "authors": [
+      "Jessica Mesmer‐Magnus",
+      "David J. Glew",
+      "Chockalingam Viswesvaran"
+    ],
+    "title": "A meta‐analysis of positive humor in the workplace",
+    "abs": "Purpose  The benefits of humor for general well‐being have long been touted. Past empirical research has suggested that some of these benefits also exist in the work domain. However, there is little shared understanding as to the role of humor in the workplace. The purpose of this paper is to address two main gaps in the humor literature. First, the authors summarize several challenges researchers face in defining and operationalizing humor, and offer an integrative conceptualization which may be used to consolidate and interpret seemingly disparate research streams. Second, meta‐analysis is used to explore the possibility that positive humor is associated with: employee health (e.g. burnout, health) and work‐related outcomes (e.g. performance, job satisfaction, withdrawal); with perceived supervisor/leader effectiveness (e.g. perceived leader performance, follower approval); and may mitigate the deleterious effects of workplace stress on employee burnout.    Design/methodology/approach  The authors examine the results of prior research using meta‐analysis ( k =49, n =8,532) in order to explore humor's potential role in organizational and employee effectiveness.    Findings  Results suggest employee humor is associated with enhanced work performance, satisfaction, workgroup cohesion, health, and coping effectiveness, as well as decreased burnout, stress, and work withdrawal. Supervisor use of humor is associated with enhanced subordinate work performance, satisfaction, perception of supervisor performance, satisfaction with supervisor, and workgroup cohesion, as well as reduced work withdrawal.    Research limitations/implications  Profitable avenues for future research include: clarifying the humor construct and determining how current humor scales tap this construct; exploring the role of negative forms of humor, as they likely have different workplace effects; the role of humor by coworkers; a number of potential moderators of the humor relationships, including type of humor, job level and industry type; and personality correlates of humor use and appreciation.    Practical implications  The authors recommend caution be exercised when attempting to cultivate humor in the workplace, as this may raise legal concerns (e.g. derogatory or sexist humor), but efforts aimed at encouraging self‐directed/coping humor may have the potential to innocuously buffer negative effects of workplace stress.    Originality/value  Although psychologists have long recognized the value of humor for general well‐being, organizational scholars have devoted comparatively little research to exploring benefits of workplace humor. Results underscore benefits of humor for work outcomes, encourage future research, and offer managerial insights on the value of creating a workplace context supportive of positive forms of humor.",
+    "raw_source": "raw/api_cache/20261209_170344_crossref_W6_workplace_leadership_humor.json",
+    "pmc_xml": null
+  }
+]

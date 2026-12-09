@@ -1,0 +1,193 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "27368630",
+      "26131571"
+    ],
+    "27368630": {
+      "uid": "27368630",
+      "pubdate": "2017 Feb",
+      "epubdate": "",
+      "source": "Psychon Bull Rev",
+      "authors": [
+        {
+          "name": "Provine RR",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Provine RR",
+      "title": "Laughter as an approach to vocal evolution: The bipedal theory.",
+      "sorttitle": "laughter as an approach to vocal evolution the bipedal theory",
+      "volume": "24",
+      "issue": "1",
+      "pages": "238-244",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "9502924",
+      "issn": "1069-9384",
+      "essn": "1531-5320",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "4",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "27368630"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.3758/s13423-016-1089-3"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "10.3758/s13423-016-1089-3"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "pubmed",
+          "date": "2016/07/03 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2017/12/28 06:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2016/07/03 06:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Psychonomic bulletin & review",
+      "elocationid": "doi: 10.3758/s13423-016-1089-3",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2017/02/01 00:00",
+      "sortfirstauthor": "Provine RR",
+      "vernaculartitle": ""
+    },
+    "26131571": {
+      "uid": "26131571",
+      "pubdate": "2016 Jun 1",
+      "epubdate": "2015 Sep 24",
+      "source": "J Comp Neurol",
+      "authors": [
+        {
+          "name": "Provine RR",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Provine RR",
+      "title": "Laughter as a scientific problem: An adventure in sidewalk neuroscience.",
+      "sorttitle": "laughter as a scientific problem an adventure in sidewalk neuroscience",
+      "volume": "524",
+      "issue": "8",
+      "pages": "1532-9",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "0406041",
+      "issn": "0021-9967",
+      "essn": "1096-9861",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "26131571"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1002/cne.23845"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2015/04/29 00:00"
+        },
+        {
+          "pubstatus": "revised",
+          "date": "2015/06/23 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2015/06/25 00:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2015/07/02 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2015/07/02 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2017/01/06 06:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "The Journal of comparative neurology",
+      "elocationid": "doi: 10.1002/cne.23845",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2016/06/01 00:00",
+      "sortfirstauthor": "Provine RR",
+      "vernaculartitle": ""
+    }
+  }
+}

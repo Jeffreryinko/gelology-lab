@@ -1,0 +1,42 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "0",
+    "retmax": "0",
+    "retstart": "0",
+    "idlist": [],
+    "translationset": [
+      {
+        "from": "neuroscience",
+        "to": "\"neuroscience's\"[All Fields] OR \"neurosciences\"[MeSH Terms] OR \"neurosciences\"[All Fields] OR \"neuroscience\"[All Fields]"
+      },
+      {
+        "from": "humor",
+        "to": "\"humor\"[All Fields] OR \"humoralism\"[MeSH Terms] OR \"humoralism\"[All Fields] OR \"humors\"[All Fields] OR \"humour\"[All Fields] OR \"humours\"[All Fields]"
+      },
+      {
+        "from": "laughter",
+        "to": "\"laughter\"[MeSH Terms] OR \"laughter\"[All Fields]"
+      },
+      {
+        "from": "pathway",
+        "to": "\"pathway\"[All Fields] OR \"pathway's\"[All Fields] OR \"pathways\"[All Fields]"
+      },
+      {
+        "from": "fMRI",
+        "to": "\"magnetic resonance imaging\"[MeSH Terms] OR (\"magnetic\"[All Fields] AND \"resonance\"[All Fields] AND \"imaging\"[All Fields]) OR \"magnetic resonance imaging\"[All Fields] OR \"fmri\"[All Fields]"
+      }
+    ],
+    "querytranslation": "(\"neuroscience s\"[All Fields] OR \"neurosciences\"[MeSH Terms] OR \"neurosciences\"[All Fields] OR \"neuroscience\"[All Fields]) AND (\"humor\"[All Fields] OR \"humoralism\"[MeSH Terms] OR \"humoralism\"[All Fields] OR \"humors\"[All Fields] OR \"humour\"[All Fields] OR \"humours\"[All Fields]) AND (\"laughter\"[MeSH Terms] OR \"laughter\"[All Fields]) AND \"dual\"[All Fields] AND (\"pathway\"[All Fields] OR \"pathway s\"[All Fields] OR \"pathways\"[All Fields]) AND (\"magnetic resonance imaging\"[MeSH Terms] OR (\"magnetic\"[All Fields] AND \"resonance\"[All Fields] AND \"imaging\"[All Fields]) OR \"magnetic resonance imaging\"[All Fields] OR \"fmri\"[All Fields])",
+    "warninglist": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [],
+      "outputmessages": [
+        "No items found."
+      ]
+    }
+  }
+}

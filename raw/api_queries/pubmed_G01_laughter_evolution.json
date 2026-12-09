@@ -1,0 +1,208 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "36126664",
+      "22641822"
+    ],
+    "36126664": {
+      "uid": "36126664",
+      "pubdate": "2022 Nov 7",
+      "epubdate": "2022 Sep 21",
+      "source": "Philos Trans R Soc Lond B Biol Sci",
+      "authors": [
+        {
+          "name": "Dunbar RIM",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Dunbar RIM",
+      "title": "Laughter and its role in the evolution of human social bonding.",
+      "sorttitle": "laughter and its role in the evolution of human social bonding",
+      "volume": "377",
+      "issue": "1863",
+      "pages": "20210176",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "7503623",
+      "issn": "0962-8436",
+      "essn": "1471-2970",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "36126664"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC9489299"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC9489299;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1098/rstb.2021.0176"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "entrez",
+          "date": "2022/09/20 19:02"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2022/09/21 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2022/09/24 06:00"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2022/09/21 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 92,
+      "fulljournalname": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences",
+      "elocationid": "doi: 10.1098/rstb.2021.0176",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2022/11/07 00:00",
+      "sortfirstauthor": "Dunbar RIM",
+      "vernaculartitle": ""
+    },
+    "22641822": {
+      "uid": "22641822",
+      "pubdate": "2012 Jul 5",
+      "epubdate": "",
+      "source": "Philos Trans R Soc Lond B Biol Sci",
+      "authors": [
+        {
+          "name": "Dunbar RI",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Dunbar RI",
+      "title": "Bridging the bonding gap: the transition from primates to humans.",
+      "sorttitle": "bridging the bonding gap the transition from primates to humans",
+      "volume": "367",
+      "issue": "1597",
+      "pages": "1837-46",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "7503623",
+      "issn": "0962-8436",
+      "essn": "1471-2970",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "4",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "22641822"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC3367699"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC3367699;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1098/rstb.2011.0217"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "rstb.2011.0217"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "entrez",
+          "date": "2012/05/30 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2012/05/30 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2012/09/25 06:00"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2013/07/05 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 71,
+      "fulljournalname": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences",
+      "elocationid": "doi: 10.1098/rstb.2011.0217",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2012/07/05 00:00",
+      "sortfirstauthor": "Dunbar RI",
+      "vernaculartitle": ""
+    }
+  }
+}

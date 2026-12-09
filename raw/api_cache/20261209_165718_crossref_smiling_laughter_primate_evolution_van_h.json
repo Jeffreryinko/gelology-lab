@@ -1,0 +1,295 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 2999106,
+    "items": [
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              11,
+              12
+            ]
+          ],
+          "date-time": "2026-11-12T09:33:17Z",
+          "timestamp": 1794475997725,
+          "version": "4.9.1"
+        },
+        "reference-count": 0,
+        "publisher": "Harvard University Press",
+        "isbn-type": [
+          {
+            "value": "9780674419124",
+            "type": "print"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2003,
+              12,
+              31
+            ]
+          ]
+        },
+        "DOI": "10.4159/harvard.9780674419131.c20",
+        "type": "book-chapter",
+        "created": {
+          "date-parts": [
+            [
+              2014,
+              5,
+              21
+            ]
+          ],
+          "date-time": "2014-05-21T09:50:47Z",
+          "timestamp": 1400665847000
+        },
+        "page": "260-287",
+        "source": "Crossref",
+        "is-referenced-by-count": 40,
+        "title": [
+          "10. Laughter and Smiling: The Intertwining of Nature and Culture"
+        ],
+        "prefix": "10.4159",
+        "author": [
+          {
+            "given": "Jan A. R. A. M. Van",
+            "family": "Hooff",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Signe",
+            "family": "Preuschoft",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "2652",
+        "container-title": [
+          "Animal Social Complexity"
+        ],
+        "link": [
+          {
+            "URL": "https://hup.degruyter.com/view/book/9780674419131/10.4159/harvard.9780674419131.c20.xml",
+            "content-type": "text/html",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.degruyter.com/document/doi/10.4159/harvard.9780674419131.c20/xml",
+            "content-type": "application/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.degruyter.com/document/doi/10.4159/harvard.9780674419131.c20/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2021,
+              6,
+              18
+            ]
+          ],
+          "date-time": "2021-06-18T03:05:08Z",
+          "timestamp": 1623985508000
+        },
+        "score": 37.40778,
+        "resource": {
+          "primary": {
+            "URL": "https://www.degruyter.com/document/doi/10.4159/harvard.9780674419131.c20/html"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2003,
+              12,
+              31
+            ]
+          ]
+        },
+        "ISBN": [
+          "9780674419124"
+        ],
+        "references-count": 0,
+        "alternative-id": [
+          "10.4159/harvard.9780674419131.c20",
+          "10.4159/harvard.9780674419131"
+        ],
+        "URL": "https://doi.org/10.4159/harvard.9780674419131.c20",
+        "relation": {
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.4159/harvard.9780674419131",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2003,
+              12,
+              31
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              11,
+              11
+            ]
+          ],
+          "date-time": "2026-11-11T08:22:00Z",
+          "timestamp": 1794385320596,
+          "version": "4.9.0"
+        },
+        "publisher-location": "London",
+        "reference-count": 0,
+        "publisher": "J. Burns",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1877
+            ]
+          ]
+        },
+        "DOI": "10.1037/12373-022",
+        "type": "book-chapter",
+        "created": {
+          "date-parts": [
+            [
+              2011,
+              2,
+              7
+            ]
+          ],
+          "date-time": "2011-02-07T16:22:14Z",
+          "timestamp": 1297095734000
+        },
+        "page": "104-110",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "On the broad line of demarcation which separates laughter from smiling."
+        ],
+        "prefix": "10.1037",
+        "author": [
+          {
+            "given": "George",
+            "family": "Vasey",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "15",
+        "container-title": [
+          "The philosophy of laughter and smiling (2nd ed.)."
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://psycnet.apa.org/books/12373/022.pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              26
+            ]
+          ],
+          "date-time": "2026-10-26T16:02:50Z",
+          "timestamp": 1793030570000
+        },
+        "score": 31.154472,
+        "resource": {
+          "primary": {
+            "URL": "https://content.apa.org/books/12373-022"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1877
+            ]
+          ]
+        },
+        "references-count": 0,
+        "alternative-id": [
+          "2009-12895-022",
+          "2009-12895-000"
+        ],
+        "URL": "https://doi.org/10.1037/12373-022",
+        "relation": {
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.1037/12373-000",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              1877
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 2,
+    "query": {
+      "start-index": 0,
+      "search-terms": "smiling laughter primate evolution van Hooff"
+    }
+  }
+}

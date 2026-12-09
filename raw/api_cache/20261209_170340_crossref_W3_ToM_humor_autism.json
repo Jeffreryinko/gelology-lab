@@ -1,0 +1,272 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 2328321,
+    "items": [
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              6
+            ]
+          ],
+          "date-time": "2026-10-06T15:28:37Z",
+          "timestamp": 1791300517967,
+          "version": "4.1.0"
+        },
+        "reference-count": 0,
+        "publisher": "Walter de Gruyter GmbH",
+        "issue": "1",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2012,
+              1
+            ]
+          ]
+        },
+        "abstract": "<jats:title>Abstract</jats:title><jats:p>This paper investigates the influence of empathizing and systemizing on cognitive and affective humor processing in two studies. Three cartoon types differing in their logical mechanisms (LMs) and cognitive requirements were presented to participants with high scores on one scale and low scores on the other (empathizers and systemizers): visual puns, semantic cartoons and Theory of Mind cartoons. Empathizers and systemizers were expected to process these cartoon types differently. While empathizers and systemizers did not differ in recognition time and comprehensibility in study one (</jats:p>",
+        "DOI": "10.1515/humor-2012-0005",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2015,
+              5,
+              27
+            ]
+          ],
+          "date-time": "2015-05-27T15:38:16Z",
+          "timestamp": 1432741096000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 19,
+        "title": [
+          "The influence of empathizing and systemizing on humor processing: Theory of Mind and humor"
+        ],
+        "prefix": "10.1515",
+        "volume": "25",
+        "author": [
+          {
+            "given": "Andrea C.",
+            "family": "Samson",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "374",
+        "container-title": [
+          "Humor"
+        ],
+        "link": [
+          {
+            "URL": "https://www.degruyter.com/view/j/humor.2012.25.issue-1/humor-2012-0005/humor-2012-0005.pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2021,
+              2,
+              27
+            ]
+          ],
+          "date-time": "2021-02-27T23:11:07Z",
+          "timestamp": 1614467467000
+        },
+        "score": 27.533743,
+        "resource": {
+          "primary": {
+            "URL": "https://www.degruyter.com/document/doi/10.1515/humor-2012-0005/html"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2012,
+              1
+            ]
+          ]
+        },
+        "references-count": 0,
+        "journal-issue": {
+          "issue": "1"
+        },
+        "URL": "https://doi.org/10.1515/humor-2012-0005",
+        "ISSN": [
+          "0933-1719",
+          "1613-3722"
+        ],
+        "issn-type": [
+          {
+            "value": "0933-1719",
+            "type": "print"
+          },
+          {
+            "value": "1613-3722",
+            "type": "electronic"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2012,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "institution": [
+          {
+            "name": "American Psychological Association",
+            "acronym": [
+              "APA"
+            ]
+          }
+        ],
+        "indexed": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              15
+            ]
+          ],
+          "date-time": "2024-02-15T00:27:54Z",
+          "timestamp": 1707956874284
+        },
+        "reference-count": 0,
+        "publisher": "American Psychological Association (APA)",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2020,
+              11,
+              9
+            ]
+          ]
+        },
+        "DOI": "10.1037/t75866-000",
+        "type": "dataset",
+        "created": {
+          "date-parts": [
+            [
+              2020,
+              11,
+              9
+            ]
+          ],
+          "date-time": "2020-11-09T17:00:33Z",
+          "timestamp": 1604941233000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 1,
+        "title": [
+          "Theory of Mind by Humor: Humor Comprehension and Appreciation Test"
+        ],
+        "prefix": "10.1037",
+        "author": [
+          {
+            "given": "Simge",
+            "family": "Aykan",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Erhan",
+            "family": "Nalçacı",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "15",
+        "content-created": {
+          "date-parts": [
+            [
+              2018
+            ]
+          ]
+        },
+        "container-title": [
+          "PsycTESTS Dataset"
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              14
+            ]
+          ],
+          "date-time": "2024-02-14T22:45:38Z",
+          "timestamp": 1707950738000
+        },
+        "score": 27.447649,
+        "resource": {
+          "primary": {
+            "URL": "https://doi.apa.org/doi/10.1037/t75866-000"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2018
+            ]
+          ]
+        },
+        "references-count": 0,
+        "alternative-id": [
+          "9999-75866-000"
+        ],
+        "URL": "https://doi.org/10.1037/t75866-000",
+        "published": {
+          "date-parts": [
+            [
+              2018
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 2,
+    "query": {
+      "start-index": 0,
+      "search-terms": "theory of mind humor autism"
+    }
+  }
+}

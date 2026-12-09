@@ -1,0 +1,536 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "38330867",
+      "31275204",
+      "38840335",
+      "33342368",
+      "38626690"
+    ],
+    "38330867": {
+      "uid": "38330867",
+      "pubdate": "2024 Jun",
+      "epubdate": "2024 Feb 1",
+      "source": "Curr Opin Psychol",
+      "authors": [
+        {
+          "name": "Yam KC",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Min Ye Y",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Min Ye Y",
+      "title": "Humor and morality in organizations.",
+      "sorttitle": "humor and morality in organizations",
+      "volume": "57",
+      "issue": "",
+      "pages": "101799",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "101649136",
+      "issn": "2352-250X",
+      "essn": "2352-2518",
+      "pubtype": [
+        "Journal Article",
+        "Review",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "38330867"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.copsyc.2024.101799"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2352-250X(24)00012-5"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2023/05/31 00:00"
+        },
+        {
+          "pubstatus": "revised",
+          "date": "2024/01/21 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2024/01/24 00:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2024/06/14 00:42"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2024/02/09 00:42"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2024/02/08 18:14"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Current opinion in psychology",
+      "elocationid": "doi: 10.1016/j.copsyc.2024.101799",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2024/06/01 00:00",
+      "sortfirstauthor": "Yam KC",
+      "vernaculartitle": ""
+    },
+    "31275204": {
+      "uid": "31275204",
+      "pubdate": "2019",
+      "epubdate": "2019 Jun 19",
+      "source": "Front Psychol",
+      "authors": [
+        {
+          "name": "Kant L",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Norman E",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Norman E",
+      "title": "You Must Be Joking! Benign Violations, Power Asymmetry, and Humor in a Broader Social Context.",
+      "sorttitle": "you must be joking benign violations power asymmetry and humor in a broader social context",
+      "volume": "10",
+      "issue": "",
+      "pages": "1380",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "101550902",
+      "issn": "1664-1078",
+      "essn": "1664-1078",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "recordstatus": "PubMed",
+      "pubstatus": "258",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "31275204"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC6593112"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC6593112;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.3389/fpsyg.2019.01380"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2019/03/29 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2019/05/28 00:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2019/07/06 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2019/07/06 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2019/07/06 06:01"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2019/06/19 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 48,
+      "fulljournalname": "Frontiers in psychology",
+      "elocationid": "doi: 10.3389/fpsyg.2019.01380",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2019/06/19 00:00",
+      "sortfirstauthor": "Kant L",
+      "vernaculartitle": ""
+    },
+    "38840335": {
+      "uid": "38840335",
+      "pubdate": "2024 Apr-Jun",
+      "epubdate": "",
+      "source": "Evol Psychol",
+      "authors": [
+        {
+          "name": "Hye-Knudsen M",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Kjeldgaard-Christiansen J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Boutwell BB",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Clasen M",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Clasen M",
+      "title": "First They Scream, Then They Laugh: The Cognitive Intersections of Humor and Fear.",
+      "sorttitle": "first they scream then they laugh the cognitive intersections of humor and fear",
+      "volume": "22",
+      "issue": "2",
+      "pages": "14747049241258355",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "101219668",
+      "issn": "",
+      "essn": "1474-7049",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "4",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "38840335"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC11155347"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC11155347;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1177/14747049241258355"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "medline",
+          "date": "2024/06/06 06:45"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2024/06/06 06:44"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2024/06/06 00:53"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2024/06/05 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 93,
+      "fulljournalname": "Evolutionary psychology : an international journal of evolutionary approaches to psychology and behavior",
+      "elocationid": "doi: 10.1177/14747049241258355",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2024/04/01 00:00",
+      "sortfirstauthor": "Hye-Knudsen M",
+      "vernaculartitle": ""
+    },
+    "33342368": {
+      "uid": "33342368",
+      "pubdate": "2021 Feb",
+      "epubdate": "2020 Dec 21",
+      "source": "Pers Soc Psychol Rev",
+      "authors": [
+        {
+          "name": "Warren C",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Barsky A",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "McGraw AP",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "McGraw AP",
+      "title": "What Makes Things Funny? An Integrative Review of the Antecedents of Laughter and Amusement.",
+      "sorttitle": "what makes things funny an integrative review of the antecedents of laughter and amusement",
+      "volume": "25",
+      "issue": "1",
+      "pages": "41-65",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "9703164",
+      "issn": "",
+      "essn": "1532-7957",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "33342368"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1177/1088868320961909"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "pubmed",
+          "date": "2020/12/22 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2021/10/29 06:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2020/12/21 05:31"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Personality and social psychology review : an official journal of the Society for Personality and Social Psychology, Inc",
+      "elocationid": "doi: 10.1177/1088868320961909",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2021/02/01 00:00",
+      "sortfirstauthor": "Warren C",
+      "vernaculartitle": ""
+    },
+    "38626690": {
+      "uid": "38626690",
+      "pubdate": "2024 Jun",
+      "epubdate": "2024 Mar 26",
+      "source": "Curr Opin Psychol",
+      "authors": [
+        {
+          "name": "Yip JA",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Lee KK",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Lee KK",
+      "title": "Comedy, consensus, and conflict framework: Comedy as a norm violation can build consensus or escalate conflict in negotiations.",
+      "sorttitle": "comedy consensus and conflict framework comedy as a norm violation can build consensus or escalate conflict in negotiations",
+      "volume": "57",
+      "issue": "",
+      "pages": "101814",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "101649136",
+      "issn": "2352-250X",
+      "essn": "2352-2518",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "38626690"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.copsyc.2024.101814"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S2352-250X(24)00027-7"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2024/01/13 00:00"
+        },
+        {
+          "pubstatus": "revised",
+          "date": "2024/03/17 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2024/03/20 00:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2024/06/14 00:43"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2024/04/17 00:43"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2024/04/16 18:09"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Current opinion in psychology",
+      "elocationid": "doi: 10.1016/j.copsyc.2024.101814",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2024/06/01 00:00",
+      "sortfirstauthor": "Yip JA",
+      "vernaculartitle": ""
+    }
+  }
+}

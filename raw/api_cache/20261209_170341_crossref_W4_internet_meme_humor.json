@@ -1,0 +1,283 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 1842045,
+    "items": [
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              2
+            ]
+          ],
+          "date-time": "2026-12-02T11:19:01Z",
+          "timestamp": 1796210341237,
+          "version": "4.11.3"
+        },
+        "reference-count": 0,
+        "publisher": "University Press of Florida",
+        "isbn-type": [
+          {
+            "value": "9781683404033",
+            "type": "print"
+          },
+          {
+            "value": "9781683404521",
+            "type": "electronic"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              27
+            ]
+          ]
+        },
+        "abstract": "<p>Political memes are units of meaning constructed based on hegemonic discourses, cultural references, and a sense of humor. As other manifestations of criticism—such as political cartoons—they re-signify the discourse of power in political satire. This chapter compares these two humorous expressions and criticisms of political figures. Through the application of Marshall McLuhan’s tetradic model of media effects, it is possible to consider that political cartoons and political memes are artifacts that have continuity between them. Individually, they also have the ability to intervene in their environment even as they are influenced and modified by it, reaffirming themselves as extensions of our popular and political culture. In addition, this chapter deploys Bakhtin’s carnival to understand the ways in which political discourse changes places in the digital public square.</p>",
+        "DOI": "10.5744/florida/9781683404033.003.0005",
+        "type": "book-chapter",
+        "created": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              7
+            ]
+          ],
+          "date-time": "2024-10-07T07:13:52Z",
+          "timestamp": 1728285232000
+        },
+        "page": "96-116",
+        "source": "Crossref",
+        "is-referenced-by-count": 1,
+        "title": [
+          "Political Cartoons and Memes"
+        ],
+        "prefix": "10.5744",
+        "author": [
+          {
+            "given": "Alejandra",
+            "family": "Collado",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "3749",
+        "published-online": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              19
+            ]
+          ]
+        },
+        "container-title": [
+          "Internet, Humor, and Nation in Latin America"
+        ],
+        "original-title": [
+          "Political Cartoons and Memes"
+        ],
+        "language": "en",
+        "deposited": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              7
+            ]
+          ],
+          "date-time": "2024-10-07T07:13:52Z",
+          "timestamp": 1728285232000
+        },
+        "score": 35.85387,
+        "resource": {
+          "primary": {
+            "URL": "https://academic.oup.com/florida-scholarship-online/book/58586/chapter/484960756"
+          }
+        },
+        "subtitle": [
+          "Artifacts of Discourse Subversion through Humor"
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              27
+            ]
+          ]
+        },
+        "ISBN": [
+          "9781683404033",
+          "9781683404521"
+        ],
+        "references-count": 0,
+        "URL": "https://doi.org/10.5744/florida/9781683404033.003.0005",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              27
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              11,
+              16
+            ]
+          ],
+          "date-time": "2026-11-16T00:43:20Z",
+          "timestamp": 1794789800031,
+          "version": "4.9.1"
+        },
+        "reference-count": 0,
+        "publisher": "University Press of Florida",
+        "isbn-type": [
+          {
+            "value": "9781683404033",
+            "type": "print"
+          },
+          {
+            "value": "9781683404521",
+            "type": "electronic"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              27
+            ]
+          ]
+        },
+        "abstract": "<p>This chapter analyzes memes shared among WhatsApp political discussion groups of supporters of the Jair Bolsonaro government in Brazil. Its main concern is to understand which are the humorous representations associated with the Brazilian president by far-right constituencies. The hypothesis is that (a) far-right memes are highly persuasive and show Bolsonaro with positive hues, (b) far-right humor in these memes relies on nationalist elements, and (c) their circulation reflects political events in the country’s daily life. This study presents data from a content analysis of a sample of memes shared within 150 groups on the messaging app, one of the most popular platforms in Brazil. Results show that Bolsonarist memes have a strong ideological and radicalized tone and build a humorous far-right visual rhetoric upon the image of the nationalist leader.</p>",
+        "DOI": "10.5744/florida/9781683404033.003.0007",
+        "type": "book-chapter",
+        "created": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              7
+            ]
+          ],
+          "date-time": "2024-10-07T07:17:39Z",
+          "timestamp": 1728285459000
+        },
+        "page": "144-175",
+        "source": "Crossref",
+        "is-referenced-by-count": 2,
+        "title": [
+          "Humor and Nationalism in Bolsonarist Far-Right WhatsApp Memes in Brazil"
+        ],
+        "prefix": "10.5744",
+        "author": [
+          {
+            "given": "Viktor",
+            "family": "Chagas",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "3749",
+        "published-online": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              19
+            ]
+          ]
+        },
+        "container-title": [
+          "Internet, Humor, and Nation in Latin America"
+        ],
+        "original-title": [
+          "Humor and Nationalism in Bolsonarist Far-Right WhatsApp Memes in Brazil"
+        ],
+        "language": "en",
+        "deposited": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              7
+            ]
+          ],
+          "date-time": "2024-10-07T07:17:40Z",
+          "timestamp": 1728285460000
+        },
+        "score": 35.440422,
+        "resource": {
+          "primary": {
+            "URL": "https://academic.oup.com/florida-scholarship-online/book/58586/chapter/484962332"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              27
+            ]
+          ]
+        },
+        "ISBN": [
+          "9781683404033",
+          "9781683404521"
+        ],
+        "references-count": 0,
+        "URL": "https://doi.org/10.5744/florida/9781683404033.003.0007",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              27
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 2,
+    "query": {
+      "start-index": 0,
+      "search-terms": "internet memes humor digital"
+    }
+  }
+}

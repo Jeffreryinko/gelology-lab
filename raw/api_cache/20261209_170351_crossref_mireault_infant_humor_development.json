@@ -1,0 +1,1366 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 5473349,
+    "items": [
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              24
+            ]
+          ],
+          "date-time": "2026-04-24T04:47:33Z",
+          "timestamp": 1777006053108,
+          "version": "3.51.4"
+        },
+        "reference-count": 43,
+        "publisher": "Elsevier BV",
+        "issue": "4",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2012,
+                  12,
+                  1
+                ]
+              ],
+              "date-time": "2012-12-01T00:00:00Z",
+              "timestamp": 1354320000000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [
+          "Infant Behavior and Development"
+        ],
+        "published-print": {
+          "date-parts": [
+            [
+              2012,
+              12
+            ]
+          ]
+        },
+        "DOI": "10.1016/j.infbeh.2012.07.018",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2012,
+              9,
+              14
+            ]
+          ],
+          "date-time": "2012-09-14T08:25:38Z",
+          "timestamp": 1347611138000
+        },
+        "page": "797-802",
+        "source": "Crossref",
+        "is-referenced-by-count": 26,
+        "title": [
+          "Infant humor perception from 3- to 6-months and attachment at one year"
+        ],
+        "prefix": "10.1016",
+        "volume": "35",
+        "author": [
+          {
+            "given": "Gina",
+            "family": "Mireault",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "John",
+            "family": "Sparrow",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Merlin",
+            "family": "Poutre",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Brittany",
+            "family": "Perdue",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Laura",
+            "family": "Macke",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "78",
+        "reference": [
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0005",
+            "doi-asserted-by": "crossref",
+            "first-page": "932",
+            "DOI": "10.1037/0003-066X.34.10.932",
+            "article-title": "Infant–mother attachment",
+            "volume": "34",
+            "author": "Ainsworth",
+            "year": "1979",
+            "journal-title": "American Psychologist"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0010",
+            "doi-asserted-by": "crossref",
+            "first-page": "273",
+            "DOI": "10.1037/0022-3514.78.2.273",
+            "article-title": "Couples’ shared participation in novel and arousing activities and experienced relationship quality",
+            "volume": "78",
+            "author": "Aron",
+            "year": "2000",
+            "journal-title": "Journal of Personality and Social Psychology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0015",
+            "doi-asserted-by": "crossref",
+            "first-page": "477",
+            "DOI": "10.1111/1467-9507.00244",
+            "article-title": "Mothers’ self-reported control of their preschool children's emotional expressiveness: a longitudinal study of associations with infant–mother attachment and children's emotion regulation",
+            "volume": "12",
+            "author": "Berlin",
+            "year": "2003",
+            "journal-title": "Social Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0195",
+            "first-page": "1",
+            "article-title": "The nature of the child's tie to his mother",
+            "volume": "XXXIX",
+            "author": "Bowlby",
+            "year": "1958",
+            "journal-title": "International Journal of Psychoanalysis"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0020",
+            "doi-asserted-by": "crossref",
+            "first-page": "759",
+            "DOI": "10.1037/0012-1649.28.5.759",
+            "article-title": "The origins of Attachment Theory: John Bowlby and Mary Ainsworth",
+            "volume": "28",
+            "author": "Bretherton",
+            "year": "1992",
+            "journal-title": "Developmental Psychology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0025",
+            "doi-asserted-by": "crossref",
+            "first-page": "131",
+            "DOI": "10.1002/per.666",
+            "article-title": "Attachment styles, conflict styles, and humour styles: Interrelationships and associations with relationship satisfaction",
+            "volume": "22",
+            "author": "Cann",
+            "year": "2008",
+            "journal-title": "European Journal of Personality"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0030",
+            "doi-asserted-by": "crossref",
+            "first-page": "245",
+            "DOI": "10.1515/humr.2002.015",
+            "article-title": "From ethology to aesthetics: Evolution as a theoretical paradigm for research on laughter, humor, and other comic phenomena",
+            "volume": "15",
+            "author": "Caron",
+            "year": "2002",
+            "journal-title": "Humor: International Journal of Humor Research"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0035",
+            "series-title": "Handbook of humor research",
+            "first-page": "135",
+            "article-title": "Humor and laughter in social interaction and some implications for humor research",
+            "author": "Chapman",
+            "year": "1983"
+          },
+          {
+            "issue": "3",
+            "key": "10.1016/j.infbeh.2012.07.018_bib0040",
+            "doi-asserted-by": "crossref",
+            "first-page": "857",
+            "DOI": "10.2307/1129087",
+            "article-title": "Infant irritability, mother responsiveness, and social support influences on the security of infant–mother attachment",
+            "volume": "52",
+            "author": "Crockenberg",
+            "year": "1981",
+            "journal-title": "Child Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0045",
+            "doi-asserted-by": "crossref",
+            "first-page": "369",
+            "DOI": "10.1037/0022-3514.66.2.369",
+            "article-title": "Perceived parental social support and academic achievement: An attachment theory perspective",
+            "volume": "66",
+            "author": "Cutrona",
+            "year": "1994",
+            "journal-title": "Journal of Personality and Social Psychology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0050",
+            "series-title": "The sense of humor",
+            "first-page": "293",
+            "article-title": "The dog that didn’t bark in the night. A new sociological approach to the cross-cultural study of humor",
+            "author": "Davies",
+            "year": "1998"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0055",
+            "doi-asserted-by": "crossref",
+            "first-page": "864",
+            "DOI": "10.2307/1130970",
+            "article-title": "The prediction of antisocial behavior from avoidant attachment classification",
+            "volume": "61",
+            "author": "Fagot",
+            "year": "1990",
+            "journal-title": "Child Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0060",
+            "doi-asserted-by": "crossref",
+            "first-page": "45",
+            "DOI": "10.1515/humr.1992.5.1-2.45",
+            "article-title": "Cognitive aspects of the humor process: The concept of incongruity",
+            "volume": "5",
+            "author": "Forabosco",
+            "year": "1992",
+            "journal-title": "Humor"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0065",
+            "doi-asserted-by": "crossref",
+            "first-page": "61",
+            "DOI": "10.1111/j.1475-6811.2004.00071.x",
+            "article-title": "The effect of a shared humorous experience on closeness in initial encounters",
+            "volume": "11",
+            "author": "Fraley",
+            "year": "2004",
+            "journal-title": "Personal Relationships"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0070",
+            "doi-asserted-by": "crossref",
+            "first-page": "64",
+            "DOI": "10.1016/S0163-6383(02)00169-8",
+            "article-title": "Studying infant temperament via the revised Infant Behavior Questionnaire",
+            "volume": "26",
+            "author": "Gartstein",
+            "year": "2003",
+            "journal-title": "Infant Behavior and Development"
+          },
+          {
+            "issue": "2",
+            "key": "10.1016/j.infbeh.2012.07.018_bib0075",
+            "doi-asserted-by": "crossref",
+            "first-page": "53",
+            "DOI": "10.1111/1467-8721.ep10769948",
+            "article-title": "Temperament and attachment: Individuals and relationships",
+            "volume": "3",
+            "author": "Goldsmith",
+            "year": "1994",
+            "journal-title": "Current Directions in Psychological Science"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0080",
+            "doi-asserted-by": "crossref",
+            "first-page": "241",
+            "DOI": "10.2466/pr0.2001.88.1.241",
+            "article-title": "Relation between humor and empathic concern",
+            "volume": "88",
+            "author": "Hampes",
+            "year": "2001",
+            "journal-title": "Psychological Reports"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0085",
+            "doi-asserted-by": "crossref",
+            "first-page": "253",
+            "DOI": "10.1515/humr.1999.12.3.253",
+            "article-title": "The relationship between humor and trust",
+            "volume": "12",
+            "author": "Hampes",
+            "year": "1999",
+            "journal-title": "Humor"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0090",
+            "doi-asserted-by": "crossref",
+            "first-page": "127",
+            "DOI": "10.2466/pr0.1992.71.1.127",
+            "article-title": "Relation between intimacy and humor",
+            "volume": "71",
+            "author": "Hampes",
+            "year": "1992",
+            "journal-title": "Psychological Reports"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0095",
+            "doi-asserted-by": "crossref",
+            "first-page": "209",
+            "DOI": "10.1002/per.505",
+            "article-title": "Humour styles, personality, and well-being among Lebanese university students",
+            "volume": "18",
+            "author": "Kazarian",
+            "year": "2004",
+            "journal-title": "European Journal of Personality"
+          },
+          {
+            "issue": "9",
+            "key": "10.1016/j.infbeh.2012.07.018_bib0100",
+            "doi-asserted-by": "crossref",
+            "first-page": "1539",
+            "DOI": "10.1037/0022-3514.37.9.1539",
+            "article-title": "Social and emotional messages of smiling: An ethological approach",
+            "volume": "37",
+            "author": "Kraut",
+            "year": "1979",
+            "journal-title": "Journal of Personality and Social Psychology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0105",
+            "doi-asserted-by": "crossref",
+            "first-page": "183",
+            "DOI": "10.3758/BF03329317",
+            "article-title": "Smiling and laughter: Different phyletic origins?",
+            "volume": "10",
+            "author": "Lockard",
+            "year": "1977",
+            "journal-title": "Bulletin of the Psychonomic Society"
+          },
+          {
+            "issue": "3",
+            "key": "10.1016/j.infbeh.2012.07.018_bib0110",
+            "doi-asserted-by": "crossref",
+            "first-page": "820",
+            "DOI": "10.2307/1130966",
+            "article-title": "Infant proneness-to-distress temperament, maternal personality, and mother-infant attachment: Associations and goodness of fit",
+            "volume": "61",
+            "author": "Mangelsdorf",
+            "year": "1990",
+            "journal-title": "Child Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0115",
+            "doi-asserted-by": "crossref",
+            "first-page": "429",
+            "DOI": "10.1006/jado.2001.0374",
+            "article-title": "The quality of adolescents’ friendships: Associations with mothers’ interpersonal relationships, attachments to parents and friends, and prosocial behaviors",
+            "volume": "24",
+            "author": "Markiewicz",
+            "year": "2001",
+            "journal-title": "Journal of Adolescence"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0120",
+            "doi-asserted-by": "crossref",
+            "first-page": "157",
+            "DOI": "10.2224/sbp.2000.28.2.157",
+            "article-title": "Self-reported attachment style, anxiety, and depression in children",
+            "volume": "28",
+            "author": "Muris",
+            "year": "2000",
+            "journal-title": "Social Behavior and Personality"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0125",
+            "doi-asserted-by": "crossref",
+            "first-page": "62",
+            "DOI": "10.1126/science.1112066",
+            "article-title": "Beyond a joke: From animal laughter to human joy?",
+            "volume": "308",
+            "author": "Panksepp",
+            "year": "2005",
+            "journal-title": "Science"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0130",
+            "doi-asserted-by": "crossref",
+            "first-page": "295",
+            "DOI": "10.1111/j.1439-0310.1989.tb00536.x",
+            "article-title": "Laughing, smiling and talking: Relation to sleeping and social context in humans",
+            "volume": "83",
+            "author": "Provine",
+            "year": "1989",
+            "journal-title": "Ethology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0200",
+            "series-title": "Natural Theories of Mind",
+            "first-page": "143",
+            "article-title": "Playing with others’ expectations: Teasing and mucking about in the first year",
+            "author": "Reddy",
+            "year": "1991"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0135",
+            "series-title": "How infants know minds",
+            "author": "Reddy",
+            "year": "2008"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0140",
+            "doi-asserted-by": "crossref",
+            "first-page": "247",
+            "DOI": "10.3917/enf.533.0247",
+            "article-title": "Infant clowns: The interpersonal creation of humor in infancy",
+            "volume": "53",
+            "author": "Reddy",
+            "year": "2001",
+            "journal-title": "Enfance"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0145",
+            "doi-asserted-by": "crossref",
+            "first-page": "219",
+            "DOI": "10.1348/000712602162553",
+            "article-title": "Sharing humour and laughter in autism and Down's Syndrome",
+            "volume": "93",
+            "author": "Reddy",
+            "year": "2002",
+            "journal-title": "British Journal of Psychology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0205",
+            "doi-asserted-by": "crossref",
+            "first-page": "247",
+            "DOI": "10.1037/h0034846",
+            "article-title": "Laughter in young children",
+            "volume": "80",
+            "author": "Rothbart",
+            "year": "1973",
+            "journal-title": "Psychological Bulletin"
+          },
+          {
+            "issue": "4",
+            "key": "10.1016/j.infbeh.2012.07.018_bib0150",
+            "doi-asserted-by": "crossref",
+            "first-page": "328",
+            "DOI": "10.1027/1016-9040.2.4.328",
+            "article-title": "State and trait cheerfulness and the induction of exhilaration: A FACS study",
+            "volume": "2",
+            "author": "Ruch",
+            "year": "1997",
+            "journal-title": "European Psychologist"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0155",
+            "series-title": "The sense of humor: Explorations of a personality characteristic",
+            "first-page": "203",
+            "article-title": "A temperament approach to humor",
+            "author": "Ruch",
+            "year": "1998"
+          },
+          {
+            "issue": "3-4",
+            "key": "10.1016/j.infbeh.2012.07.018_bib0160",
+            "doi-asserted-by": "crossref",
+            "first-page": "303",
+            "DOI": "10.1515/humr.1996.9.3-4.303",
+            "article-title": "Assessing the ‘humorous temperament’: Construction of the facet and standard trait forms of the State-Trait-Cherrfulness-Inventory—STCI",
+            "volume": "9",
+            "author": "Ruch",
+            "year": "1996",
+            "journal-title": "Humor: International Journal Of Humor Research"
+          },
+          {
+            "issue": "1",
+            "key": "10.1016/j.infbeh.2012.07.018_bib0165",
+            "doi-asserted-by": "crossref",
+            "first-page": "12",
+            "DOI": "10.1037/0012-1649.32.1.12",
+            "article-title": "Attachment, maternal sensitivity, and infant temperament during the first year of life",
+            "volume": "32",
+            "author": "Seifer",
+            "year": "1996",
+            "journal-title": "Developmental Psychology"
+          },
+          {
+            "issue": "1",
+            "key": "10.1016/j.infbeh.2012.07.018_bib0170",
+            "doi-asserted-by": "crossref",
+            "first-page": "320",
+            "DOI": "10.2307/1128921",
+            "article-title": "Relationships among the Brazelton Neonatal Scale, Bayley Infant Scales, and early temperament",
+            "volume": "48",
+            "author": "Sostek",
+            "year": "1977",
+            "journal-title": "Child Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0210",
+            "doi-asserted-by": "crossref",
+            "first-page": "1326",
+            "DOI": "10.2307/1127519",
+            "article-title": "The development of laughter in the first year of life",
+            "volume": "43",
+            "author": "Sroufe",
+            "year": "1972",
+            "journal-title": "Child Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0175",
+            "doi-asserted-by": "crossref",
+            "first-page": "597",
+            "DOI": "10.2307/1131834",
+            "article-title": "Using mothers versus trained observers in assessing children's secure base behavior: Theoretical and methodological considerations",
+            "volume": "67",
+            "author": "Teti",
+            "year": "1996",
+            "journal-title": "Child Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0180",
+            "doi-asserted-by": "crossref",
+            "first-page": "1188",
+            "DOI": "10.1111/j.1467-8624.2004.00733.x",
+            "article-title": "Assessing attachment security with the Attachment Q Sort: Meta-analytic evidence for the validity of the Observer AQS",
+            "volume": "75",
+            "author": "Van Lizendoom",
+            "year": "2004",
+            "journal-title": "Child Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0185",
+            "doi-asserted-by": "crossref",
+            "first-page": "41",
+            "DOI": "10.2307/3333826",
+            "article-title": "Defining and assessing individual differences in attachment relationships: Q-methodology and the organization of behavior in infancy and early childhood",
+            "volume": "50",
+            "author": "Waters",
+            "year": "1985",
+            "journal-title": "Monographs of the Society for Research in Child Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0215",
+            "article-title": "Observations on the early development of smiling",
+            "volume": "Vol. 2",
+            "author": "Wolff",
+            "year": "1963"
+          },
+          {
+            "key": "10.1016/j.infbeh.2012.07.018_bib0190",
+            "doi-asserted-by": "crossref",
+            "first-page": "2121",
+            "DOI": "10.1093/brain/awg226",
+            "article-title": "Neural correlates of laughter and humour: A review",
+            "volume": "126",
+            "author": "Wild",
+            "year": "2003",
+            "journal-title": "Brain"
+          }
+        ],
+        "container-title": [
+          "Infant Behavior and Development"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0163638312000951?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0163638312000951?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2018,
+              11,
+              20
+            ]
+          ],
+          "date-time": "2018-11-20T20:53:26Z",
+          "timestamp": 1542747206000
+        },
+        "score": 36.61936,
+        "resource": {
+          "primary": {
+            "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0163638312000951"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2012,
+              12
+            ]
+          ]
+        },
+        "references-count": 43,
+        "journal-issue": {
+          "issue": "4",
+          "published-print": {
+            "date-parts": [
+              [
+                2012,
+                12
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "S0163638312000951"
+        ],
+        "URL": "https://doi.org/10.1016/j.infbeh.2012.07.018",
+        "ISSN": [
+          "0163-6383"
+        ],
+        "issn-type": [
+          {
+            "value": "0163-6383",
+            "type": "print"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2012,
+              12
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              6
+            ]
+          ],
+          "date-time": "2026-04-06T22:43:17Z",
+          "timestamp": 1775515397442,
+          "version": "3.50.1"
+        },
+        "reference-count": 41,
+        "publisher": "Elsevier BV",
+        "issue": "4",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2014,
+                  11,
+                  1
+                ]
+              ],
+              "date-time": "2014-11-01T00:00:00Z",
+              "timestamp": 1414800000000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          }
+        ],
+        "content-domain": {
+          "domain": [
+            "elsevier.com",
+            "sciencedirect.com"
+          ],
+          "crossmark-restriction": true
+        },
+        "short-container-title": [
+          "Infant Behavior and Development"
+        ],
+        "published-print": {
+          "date-parts": [
+            [
+              2014,
+              11
+            ]
+          ]
+        },
+        "DOI": "10.1016/j.infbeh.2014.06.004",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2014,
+              7,
+              23
+            ]
+          ],
+          "date-time": "2014-07-23T00:01:10Z",
+          "timestamp": 1406073670000
+        },
+        "page": "536-545",
+        "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+        "source": "Crossref",
+        "is-referenced-by-count": 40,
+        "title": [
+          "Social looking, social referencing and humor perception in 6- and-12-month-old infants"
+        ],
+        "prefix": "10.1016",
+        "volume": "37",
+        "author": [
+          {
+            "given": "Gina C.",
+            "family": "Mireault",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8871-1541",
+            "authenticated-orcid": false,
+            "given": "Susan C.",
+            "family": "Crockenberg",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "John E.",
+            "family": "Sparrow",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Christine A.",
+            "family": "Pettinato",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Kelly C.",
+            "family": "Woodard",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Kirsten",
+            "family": "Malzac",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "78",
+        "reference": [
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0005",
+            "series-title": "Observing interaction: An introduction to sequential analysis",
+            "author": "Bakeman",
+            "year": "1997"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0010",
+            "series-title": "Sequential analysis and observational methods for the behavioral sciences",
+            "author": "Bakeman",
+            "year": "2011"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0015",
+            "series-title": "Analyzing interaction: Sequential analysis with SDIS and GSEQ",
+            "author": "Bakeman",
+            "year": "1995"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0020",
+            "first-page": "83",
+            "article-title": "The importance of affective communication in social referencing: A commentary on Feinman",
+            "volume": "29",
+            "author": "Campos",
+            "year": "1983",
+            "journal-title": "Merrill-Palmer Quarterly"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0025",
+            "series-title": "Handbook of humor research",
+            "first-page": "135",
+            "article-title": "Humor and laughter in social interaction and some implications for humor research",
+            "author": "Chapman",
+            "year": "1983"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0030",
+            "doi-asserted-by": "crossref",
+            "first-page": "224",
+            "DOI": "10.1016/j.nlm.2008.06.002",
+            "article-title": "Infant visual habituation",
+            "volume": "92",
+            "author": "Colombo",
+            "year": "2009",
+            "journal-title": "Neurobiology of Learning and Memory"
+          },
+          {
+            "issue": "1",
+            "key": "10.1016/j.infbeh.2014.06.004_bib0035",
+            "doi-asserted-by": "crossref",
+            "first-page": "35",
+            "DOI": "10.1002/icd.334",
+            "article-title": "Mother versus stranger: A triadic situation of imitation at the end of the first year of life",
+            "volume": "13",
+            "author": "Devouche",
+            "year": "2004",
+            "journal-title": "Infant and Child Development"
+          },
+          {
+            "issue": "4",
+            "key": "10.1016/j.infbeh.2014.06.004_bib0040",
+            "first-page": "878",
+            "article-title": "Social referencing at ten months: A second-order effect on infants’ responses to strangers",
+            "volume": "54",
+            "author": "Feinman",
+            "year": "1983",
+            "journal-title": "Child Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0045",
+            "doi-asserted-by": "crossref",
+            "first-page": "45",
+            "DOI": "10.1515/humr.1992.5.1-2.45",
+            "article-title": "Cognitive aspects of the humor process: The concept of incongruity",
+            "volume": "5",
+            "author": "Forabosco",
+            "year": "1992",
+            "journal-title": "Humor"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0050",
+            "first-page": "82",
+            "article-title": "Ego development, creative humor and play in a ‘good enough’ mothering experience: An infant observational study",
+            "volume": "15",
+            "author": "Hill",
+            "year": "1996",
+            "journal-title": "Australian Journal of Psychotherapy"
+          },
+          {
+            "issue": "4",
+            "key": "10.1016/j.infbeh.2014.06.004_bib0055",
+            "doi-asserted-by": "crossref",
+            "first-page": "848",
+            "DOI": "10.1111/j.1467-7687.2010.01033.x",
+            "article-title": "Preschoolers joke with jokers, but correct foreigners",
+            "volume": "14",
+            "author": "Hoicka",
+            "year": "2011",
+            "journal-title": "Developmental Science"
+          },
+          {
+            "issue": "4",
+            "key": "10.1016/j.infbeh.2014.06.004_bib0060",
+            "doi-asserted-by": "crossref",
+            "first-page": "531",
+            "DOI": "10.1111/j.2044-835X.2011.02062.x",
+            "article-title": "Acoustic differences between humorous and sincere communicative intentions",
+            "volume": "30",
+            "author": "Hoicka",
+            "year": "2012",
+            "journal-title": "British Journal of Developmental Psychology"
+          },
+          {
+            "issue": "6",
+            "key": "10.1016/j.infbeh.2014.06.004_bib0065",
+            "doi-asserted-by": "crossref",
+            "first-page": "985",
+            "DOI": "10.1080/03640210801981841",
+            "article-title": "Humor, abstraction, and disbelief",
+            "volume": "32",
+            "author": "Hoicka",
+            "year": "2008",
+            "journal-title": "Cognitive Science: A Multidisciplinary Journal"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0070",
+            "first-page": "65",
+            "article-title": "A simple sequentially rejective multiple test procedure",
+            "volume": "6",
+            "author": "Holm",
+            "year": "1979",
+            "journal-title": "Scandinavian Journal of Statistics"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0075",
+            "doi-asserted-by": "crossref",
+            "first-page": "189",
+            "DOI": "10.1016/j.infbeh.2009.12.009",
+            "article-title": "Impact and characteristics of positive and fearful emotional messages during infant social referencing",
+            "volume": "33",
+            "author": "Kim",
+            "year": "2010",
+            "journal-title": "Infant Behavior & Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0080",
+            "doi-asserted-by": "crossref",
+            "first-page": "183",
+            "DOI": "10.3758/BF03329317",
+            "article-title": "Smiling and laughter: Different phyletic origins?",
+            "volume": "10",
+            "author": "Lockard",
+            "year": "1977",
+            "journal-title": "Bulletin of the Psychonomic Society"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0085",
+            "doi-asserted-by": "crossref",
+            "first-page": "43",
+            "DOI": "10.1080/09669760500048329",
+            "article-title": "Infant humor: The theory of the absurd and the empowerment theory",
+            "volume": "13",
+            "author": "Loizou",
+            "year": "2005",
+            "journal-title": "International Journal of Early Years Education"
+          },
+          {
+            "issue": "4",
+            "key": "10.1016/j.infbeh.2014.06.004_bib0090",
+            "doi-asserted-by": "crossref",
+            "first-page": "338",
+            "DOI": "10.1002/icd.757",
+            "article-title": "Humor perception and creation between parents and 3- to 6-month old infants",
+            "volume": "21",
+            "author": "Mireault",
+            "year": "2012",
+            "journal-title": "Infant and Child Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0095",
+            "doi-asserted-by": "crossref",
+            "first-page": "797",
+            "DOI": "10.1016/j.infbeh.2012.07.018",
+            "article-title": "Infant humor perception from 3- to 6-months and attachment at one year",
+            "volume": "35",
+            "author": "Mireault",
+            "year": "2012",
+            "journal-title": "Infant Behavior & Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0100",
+            "doi-asserted-by": "crossref",
+            "first-page": "205",
+            "DOI": "10.1111/j.1467-7687.2007.00581.x",
+            "article-title": "The informative value of emotional expressions: ‘Social referencing’ in mother–child pretense",
+            "volume": "10",
+            "author": "Nishida",
+            "year": "2007",
+            "journal-title": "Developmental Science"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0105",
+            "doi-asserted-by": "crossref",
+            "first-page": "255",
+            "DOI": "10.1080/15248371003699977",
+            "article-title": "Using habituation of looking time to assess mental processes in infancy",
+            "volume": "11",
+            "author": "Oakes",
+            "year": "2010",
+            "journal-title": "Journal of Cognition & Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0110",
+            "doi-asserted-by": "crossref",
+            "first-page": "62",
+            "DOI": "10.1126/science.1112066",
+            "article-title": "Beyond a joke: From animal laughter to human joy?",
+            "volume": "308",
+            "author": "Panksepp",
+            "year": "2005",
+            "journal-title": "Science"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0115",
+            "doi-asserted-by": "crossref",
+            "first-page": "295",
+            "DOI": "10.1111/j.1439-0310.1989.tb00536.x",
+            "article-title": "Laughing, smiling, and talking: Relation to sleeping and social context in humans",
+            "volume": "83",
+            "author": "Provine",
+            "year": "1989",
+            "journal-title": "Ethology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0120",
+            "series-title": "How infants know minds",
+            "author": "Reddy",
+            "year": "2008"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0125",
+            "doi-asserted-by": "crossref",
+            "first-page": "247",
+            "DOI": "10.3917/enf.533.0247",
+            "article-title": "Infant clowns: The interpersonal creation of humor in infancy",
+            "volume": "53",
+            "author": "Reddy",
+            "year": "2001",
+            "journal-title": "Enfance"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0130",
+            "doi-asserted-by": "crossref",
+            "first-page": "219",
+            "DOI": "10.1348/000712602162553",
+            "article-title": "Sharing humour and laughter in autism and Down's syndrome",
+            "volume": "93",
+            "author": "Reddy",
+            "year": "2002",
+            "journal-title": "British Journal of Psychology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib1135",
+            "doi-asserted-by": "crossref",
+            "first-page": "1172",
+            "DOI": "10.1037/0012-1649.28.6.1172",
+            "article-title": "An experimental investigation of infant social referencing: Mother's messages and gender differences",
+            "volume": "28",
+            "author": "Rosen",
+            "year": "1992",
+            "journal-title": "Developmental Psychology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0135",
+            "doi-asserted-by": "crossref",
+            "first-page": "247",
+            "DOI": "10.1037/h0034846",
+            "article-title": "Laughter in young children",
+            "volume": "80",
+            "author": "Rothbart",
+            "year": "1973",
+            "journal-title": "Psychological Bulletin"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0140",
+            "series-title": "Emotion, qualia, and consciousness",
+            "first-page": "426",
+            "article-title": "The expressive pattern of laughter",
+            "author": "Ruch",
+            "year": "2001"
+          },
+          {
+            "issue": "2",
+            "key": "10.1016/j.infbeh.2014.06.004_bib0145",
+            "doi-asserted-by": "crossref",
+            "first-page": "303",
+            "DOI": "10.1016/j.cognition.2008.02.009",
+            "article-title": "Understanding the referential nature of looking: Infants’ preference for object-directed gaze",
+            "volume": "108",
+            "author": "Senju",
+            "year": "2008",
+            "journal-title": "Cognition"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0150",
+            "doi-asserted-by": "crossref",
+            "first-page": "195",
+            "DOI": "10.1037/0012-1649.21.1.195",
+            "article-title": "Maternal emotional signaling: Its effect on the visual cliff behavior of 1-year-olds",
+            "volume": "21",
+            "author": "Sorce",
+            "year": "1985",
+            "journal-title": "Developmental Psychology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0155",
+            "doi-asserted-by": "crossref",
+            "first-page": "229",
+            "DOI": "10.1159/000151493",
+            "article-title": "Steering toward a developmental account of infant social understanding",
+            "volume": "51",
+            "author": "Stack",
+            "year": "2008",
+            "journal-title": "Human Development"
+          },
+          {
+            "issue": "4",
+            "key": "10.1016/j.infbeh.2014.06.004_bib0160",
+            "doi-asserted-by": "crossref",
+            "first-page": "457",
+            "DOI": "10.1080/15250000902994115",
+            "article-title": "Selectivity in infant social referencing",
+            "volume": "14",
+            "author": "Stenberg",
+            "year": "2009",
+            "journal-title": "Infancy"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0165",
+            "doi-asserted-by": "crossref",
+            "first-page": "1",
+            "DOI": "10.1037/a0025263",
+            "article-title": "The role of intersensory redundancy in the emergence of social referencing in 5½-month-old infants",
+            "volume": "48",
+            "author": "Vaillant-Molina",
+            "year": "2011",
+            "journal-title": "Developmental Psychology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib1170",
+            "doi-asserted-by": "crossref",
+            "first-page": "1",
+            "DOI": "10.1037/a0025263",
+            "article-title": "The role of intersensory redundancy in the emergence of social referencing in 5½-month-old infants",
+            "volume": "48",
+            "author": "Vaillant-Molina",
+            "year": "2012",
+            "journal-title": "Developmental Psychology"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0170",
+            "doi-asserted-by": "crossref",
+            "first-page": "261",
+            "DOI": "10.1111/j.1467-7687.2004.00344.x",
+            "article-title": "Is visual reference necessary? Contributions of facial versus vocal cues in 12-month-olds’ social referencing behavior",
+            "volume": "7",
+            "author": "Vaish",
+            "year": "2004",
+            "journal-title": "Developmental Science"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0175",
+            "series-title": "Enhancing children's communication: Research foundations for intervention",
+            "first-page": "187",
+            "article-title": "Communicating the meaning of social events through social referencing",
+            "author": "Walden",
+            "year": "1993"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0180",
+            "doi-asserted-by": "crossref",
+            "first-page": "1511",
+            "DOI": "10.2307/1130939",
+            "article-title": "The effect of context and age on social referencing",
+            "volume": "60",
+            "author": "Walden",
+            "year": "1989",
+            "journal-title": "Child Development"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0185",
+            "doi-asserted-by": "crossref",
+            "first-page": "654",
+            "DOI": "10.1111/j.1467-7687.2006.00607.x",
+            "article-title": "Do you believe in magic? Infants’ social looking during violations of expectations",
+            "volume": "10",
+            "author": "Walden",
+            "year": "2007",
+            "journal-title": "Developmental Science"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0190",
+            "doi-asserted-by": "crossref",
+            "first-page": "2121",
+            "DOI": "10.1093/brain/awg226",
+            "article-title": "Neural correlates of laughter and humour: A review",
+            "volume": "126",
+            "author": "Wild",
+            "year": "2003",
+            "journal-title": "Brain"
+          },
+          {
+            "key": "10.1016/j.infbeh.2014.06.004_bib0195",
+            "article-title": "Observations on the early development of smiling",
+            "volume": "Vol. 2",
+            "author": "Wolff",
+            "year": "1963"
+          }
+        ],
+        "container-title": [
+          "Infant Behavior and Development"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0163638314000575?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0163638314000575?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2019,
+              8,
+              12
+            ]
+          ],
+          "date-time": "2019-08-12T23:02:54Z",
+          "timestamp": 1565650974000
+        },
+        "score": 33.34622,
+        "resource": {
+          "primary": {
+            "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0163638314000575"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2014,
+              11
+            ]
+          ]
+        },
+        "references-count": 41,
+        "journal-issue": {
+          "issue": "4",
+          "published-print": {
+            "date-parts": [
+              [
+                2014,
+                11
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "S0163638314000575"
+        ],
+        "URL": "https://doi.org/10.1016/j.infbeh.2014.06.004",
+        "ISSN": [
+          "0163-6383"
+        ],
+        "issn-type": [
+          {
+            "value": "0163-6383",
+            "type": "print"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2014,
+              11
+            ]
+          ]
+        },
+        "assertion": [
+          {
+            "value": "Elsevier",
+            "name": "publisher",
+            "label": "This article is maintained by"
+          },
+          {
+            "value": "Social looking, social referencing and humor perception in 6- and-12-month-old infants",
+            "name": "articletitle",
+            "label": "Article Title"
+          },
+          {
+            "value": "Infant Behavior and Development",
+            "name": "journaltitle",
+            "label": "Journal Title"
+          },
+          {
+            "value": "https://doi.org/10.1016/j.infbeh.2014.06.004",
+            "name": "articlelink",
+            "label": "CrossRef DOI link to publisher maintained version"
+          },
+          {
+            "value": "article",
+            "name": "content_type",
+            "label": "Content Type"
+          },
+          {
+            "value": "Copyright © 2014 Elsevier Inc. All rights reserved.",
+            "name": "copyright",
+            "label": "Copyright"
+          }
+        ]
+      }
+    ],
+    "items-per-page": 2,
+    "query": {
+      "start-index": 0,
+      "search-terms": "Mireault infant humor development"
+    }
+  }
+}

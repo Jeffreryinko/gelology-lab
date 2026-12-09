@@ -1,0 +1,415 @@
+{
+  "id": "https://openalex.org/W2475821472",
+  "doi": "https://doi.org/10.4159/harvard.9780674419131.c20",
+  "title": "10. Laughter and Smiling: The Intertwining of Nature and Culture",
+  "display_name": "10. Laughter and Smiling: The Intertwining of Nature and Culture",
+  "alternate_titles": [],
+  "publication_year": 2003,
+  "publication_date": "2003-12-31",
+  "publication_date_precision": "day",
+  "ids": {
+    "openalex": "https://openalex.org/W2475821472",
+    "doi": "https://doi.org/10.4159/harvard.9780674419131.c20",
+    "mag": "2475821472"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.4159/harvard.9780674419131.c20",
+    "doi": "https://doi.org/10.4159/harvard.9780674419131.c20",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.4159/harvard.9780674419131.c20",
+    "pdf_url": null,
+    "source": {
+      "id": "https://openalex.org/S4306463363",
+      "display_name": "Harvard University Press eBooks",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310315711",
+      "host_organization_name": "Harvard University Press",
+      "host_organization_lineage": [
+        "https://openalex.org/P4310315711",
+        "https://openalex.org/P4310316284"
+      ],
+      "host_organization_lineage_names": [
+        "Harvard University Press",
+        "Harvard University"
+      ],
+      "type": "ebook platform"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Animal Social Complexity",
+    "raw_type": "book-chapter"
+  },
+  "parent_works": [
+    {
+      "id": "https://openalex.org/W1540058361",
+      "display_name": "Animal Social Complexity: Intelligence, Culture, and Individualized Societies",
+      "link_type": "subwork"
+    }
+  ],
+  "lineage": [
+    "https://openalex.org/W2475821472",
+    "https://openalex.org/W1540058361"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "book-chapter",
+  "is_traditional": true,
+  "indexed_in": [
+    "crossref"
+  ],
+  "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5112733260",
+        "display_name": "Jan A. R. A. M. van Hooff",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Jan A. R. A. M. Van Hooff",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5030484785",
+        "display_name": "Signe Preuschoft",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Signe Preuschoft",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 2.1413,
+  "has_fulltext": false,
+  "cited_by_count": 113,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+    "value": 0.85732087,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+    "min": 95,
+    "max": 96
+  },
+  "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "260",
+    "last_page": "287"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T11795",
+    "display_name": "Humor Studies and Applications",
+    "score": 0.9175000190734863,
+    "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T11795",
+      "display_name": "Humor Studies and Applications",
+      "score": 0.9175000190734863,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3207",
+        "display_name": "Social Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T13708",
+      "display_name": "History of Emotions Research",
+      "score": 0.05290000140666962,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1202",
+        "display_name": "History"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12680",
+      "display_name": "Cultural and Mythological Studies",
+      "score": 0.0032999999821186066,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1200",
+        "display_name": "General Arts and Humanities"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/laughter",
+      "display_name": "laughter",
+      "score": 1.0
+    },
+    {
+      "id": "https://openalex.org/keywords/smile",
+      "display_name": "smiling",
+      "score": 1.0
+    },
+    {
+      "id": "https://openalex.org/keywords/nature-and-culture",
+      "display_name": "nature and culture",
+      "score": 0.8519999980926514
+    },
+    {
+      "id": "https://openalex.org/keywords/emotions",
+      "display_name": "emotions",
+      "score": 0.5730000138282776
+    },
+    {
+      "id": "https://openalex.org/keywords/social-behavior",
+      "display_name": "social behavior",
+      "score": 0.30399999022483826
+    },
+    {
+      "id": "https://openalex.org/keywords/evolution-of-emotions",
+      "display_name": "evolution of emotions",
+      "score": 0.4189999997615814
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C2780775679",
+      "wikidata": "https://www.wikidata.org/wiki/Q170579",
+      "display_name": "Laughter",
+      "level": 2,
+      "score": 0.9070271253585815
+    },
+    {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.4232890009880066
+    },
+    {
+      "id": "https://openalex.org/C46312422",
+      "wikidata": "https://www.wikidata.org/wiki/Q11024",
+      "display_name": "Communication",
+      "level": 1,
+      "score": 0.3806033730506897
+    },
+    {
+      "id": "https://openalex.org/C144024400",
+      "wikidata": "https://www.wikidata.org/wiki/Q21201",
+      "display_name": "Sociology",
+      "level": 0,
+      "score": 0.3527415990829468
+    },
+    {
+      "id": "https://openalex.org/C77805123",
+      "wikidata": "https://www.wikidata.org/wiki/Q161272",
+      "display_name": "Social psychology",
+      "level": 1,
+      "score": 0.1714901328086853
+    }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+    {
+      "id": "doi:10.4159/harvard.9780674419131.c20",
+      "doi": "https://doi.org/10.4159/harvard.9780674419131.c20",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.4159/harvard.9780674419131.c20",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306463363",
+        "display_name": "Harvard University Press eBooks",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "is_suspected_hijacked": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/P4310315711",
+        "host_organization_name": "Harvard University Press",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310315711",
+          "https://openalex.org/P4310316284"
+        ],
+        "host_organization_lineage_names": [
+          "Harvard University Press",
+          "Harvard University"
+        ],
+        "type": "ebook platform"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Animal Social Complexity",
+      "raw_type": "book-chapter"
+    }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+    "pdf": false,
+    "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [
+    "https://openalex.org/W3082121081",
+    "https://openalex.org/W4233991739",
+    "https://openalex.org/W2506550934",
+    "https://openalex.org/W2336914444",
+    "https://openalex.org/W4251522659",
+    "https://openalex.org/W2483687331",
+    "https://openalex.org/W3170880092",
+    "https://openalex.org/W1417028622",
+    "https://openalex.org/W2004281629"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2475821472",
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 5
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 3
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 9
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 3
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 8
+    },
+    {
+      "year": 2021,
+      "cited_by_count": 8
+    },
+    {
+      "year": 2020,
+      "cited_by_count": 6
+    },
+    {
+      "year": 2019,
+      "cited_by_count": 5
+    },
+    {
+      "year": 2018,
+      "cited_by_count": 8
+    },
+    {
+      "year": 2017,
+      "cited_by_count": 9
+    },
+    {
+      "year": 2016,
+      "cited_by_count": 6
+    },
+    {
+      "year": 2015,
+      "cited_by_count": 6
+    },
+    {
+      "year": 2014,
+      "cited_by_count": 1
+    },
+    {
+      "year": 2013,
+      "cited_by_count": 4
+    },
+    {
+      "year": 2012,
+      "cited_by_count": 6
+    }
+  ],
+  "updated_date": "2026-12-07T08:38:52.554165",
+  "created_date": "2016-08-23T00:00:00",
+  "reconstructed_abstract": ""
+}

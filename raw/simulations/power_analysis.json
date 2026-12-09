@@ -1,0 +1,62 @@
+[
+  {
+    "exp_id": "EXP-0001",
+    "hypothesis": "HY-0001",
+    "total_n": 159,
+    "groups": 3,
+    "n_per_cell": 53,
+    "target_d": 0.55,
+    "simulated_power_alpha_0_05": 0.811,
+    "adequate_power_80": true
+  },
+  {
+    "exp_id": "EXP-0002",
+    "hypothesis": "HY-0002",
+    "total_n": 180,
+    "groups": 6,
+    "n_per_cell": 30,
+    "target_d": 0.75,
+    "simulated_power_alpha_0_05": 0.8275,
+    "adequate_power_80": true
+  },
+  {
+    "exp_id": "EXP-0003",
+    "hypothesis": "HY-0003",
+    "total_n": 120,
+    "groups": 4,
+    "n_per_cell": 30,
+    "target_d": 0.75,
+    "simulated_power_alpha_0_05": 0.8275,
+    "adequate_power_80": true
+  },
+  {
+    "exp_id": "EXP-0004",
+    "hypothesis": "HY-0004",
+    "total_n": 48,
+    "groups": 1,
+    "n_per_cell": 48,
+    "target_d": 0.45,
+    "simulated_power_alpha_0_05": 0.6005,
+    "adequate_power_80": false
+  },
+  {
+    "exp_id": "EXP-0005",
+    "hypothesis": "HY-0005",
+    "total_n": 600,
+    "groups": 2,
+    "n_per_cell": 300,
+    "target_d": 0.25,
+    "simulated_power_alpha_0_05": 0.8605,
+    "adequate_power_80": true
+  },
+  {
+    "exp_id": "EXP-0006",
+    "hypothesis": "HY-0006",
+    "total_n": 120,
+    "groups": 2,
+    "n_per_cell": 60,
+    "target_d": 0.52,
+    "simulated_power_alpha_0_05": 0.8155,
+    "adequate_power_80": true
+  }
+]

@@ -1,0 +1,484 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 22586896,
+    "items": [
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              4
+            ]
+          ],
+          "date-time": "2026-09-04T23:13:25Z",
+          "timestamp": 1788563605782,
+          "version": "build-2803163510"
+        },
+        "edition-number": "1",
+        "reference-count": 0,
+        "publisher": "coLAB/UFF",
+        "isbn-type": [
+          {
+            "value": "9786502349434",
+            "type": "print"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "abstract": "<jats:p>The Book of Abstracts for the 36th Annual Conference of the International Society for Humor Studies (ISHS) gathers the full programme of the 2026 meeting, held in Niterói, Brazil. The volume opens with the online pre-events — a panel on humor in the Global South, a film screening with Q&amp;A, and an interview keynote on humor studies in Brazil — and continues with the plenary addresses and workshops that anchor the conference's four days, alongside the invited guest roundtables bringing scholars, journalists, and comedy professionals into conversation. The book then documents the peer-reviewed programme submitted through open call: 115 individual papers, eight self-organized panels, and seven roundtables, spanning topics from political humor and disinformation to digital cultures, artificial intelligence, gender, and the body and image as sites of comedic practice. More than a record of abstracts, this volume offers a snapshot of humor studies today, in its full methodological, geographic, and thematic diversity.</jats:p>",
+        "DOI": "10.56465/ishs.2026.001",
+        "type": "edited-book",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              4
+            ]
+          ],
+          "date-time": "2026-09-04T22:36:20Z",
+          "timestamp": 1788561380000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "36th Annual Conference of the International Society for Humor Studies - Book of Abstracts"
+        ],
+        "prefix": "10.56465",
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-1806-6062",
+            "authenticated-orcid": false,
+            "given": "Viktor",
+            "family": "Chagas",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "id": [
+                  {
+                    "id": "https://ror.org/02rjhbb08",
+                    "id-type": "ROR",
+                    "asserted-by": "publisher"
+                  }
+                ],
+                "name": "Universidade Federal Fluminense"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "João Paulo",
+            "family": "Capelotti",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "id": [
+                  {
+                    "id": "https://ror.org/02rjhbb08",
+                    "id-type": "ROR",
+                    "asserted-by": "publisher"
+                  }
+                ],
+                "name": "Universidade Federal Fluminense"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "35776",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              9
+            ]
+          ]
+        },
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              4
+            ]
+          ],
+          "date-time": "2026-09-04T22:36:20Z",
+          "timestamp": 1788561380000
+        },
+        "score": 22.923634,
+        "resource": {
+          "primary": {
+            "URL": "https://raw.githubusercontent.com/coLAB-UFF/ishs2026.github.io/main/pdf/ISHS2026_BookOfAbstracts.pdf"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              9
+            ]
+          ]
+        },
+        "ISBN": [
+          "9786502349434"
+        ],
+        "references-count": 0,
+        "URL": "https://doi.org/10.56465/ishs.2026.001",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              9
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              25
+            ]
+          ],
+          "date-time": "2023-01-25T05:28:02Z",
+          "timestamp": 1674624482355
+        },
+        "reference-count": 0,
+        "publisher": "Walter de Gruyter GmbH",
+        "issue": "3-4",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1996
+            ]
+          ]
+        },
+        "DOI": "10.1515/humr.1996.9.3-4.431",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2009,
+              7,
+              17
+            ]
+          ],
+          "date-time": "2009-07-17T18:20:19Z",
+          "timestamp": 1247854819000
+        },
+        "page": "431-440",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "International Society for Humor Studies Constitution"
+        ],
+        "prefix": "10.1515",
+        "volume": "9",
+        "member": "374",
+        "published-online": {
+          "date-parts": [
+            [
+              2009,
+              7,
+              17
+            ]
+          ]
+        },
+        "container-title": [
+          "humr"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://www.degruyter.com/document/doi/10.1515/humr.1996.9.3-4.431/xml",
+            "content-type": "application/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.degruyter.com/document/doi/10.1515/humr.1996.9.3-4.431/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              24
+            ]
+          ],
+          "date-time": "2023-01-24T05:22:35Z",
+          "timestamp": 1674537755000
+        },
+        "score": 22.329065,
+        "resource": {
+          "primary": {
+            "URL": "https://www.degruyter.com/document/doi/10.1515/humr.1996.9.3-4.431/html"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1996
+            ]
+          ]
+        },
+        "references-count": 0,
+        "journal-issue": {
+          "issue": "3-4",
+          "published-online": {
+            "date-parts": [
+              [
+                2009,
+                7,
+                17
+              ]
+            ]
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                1996
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "10.1515/humr.1996.9.3-4.431"
+        ],
+        "URL": "https://doi.org/10.1515/humr.1996.9.3-4.431",
+        "ISSN": [
+          "0933-1719",
+          "1613-3722"
+        ],
+        "issn-type": [
+          {
+            "value": "0933-1719",
+            "type": "print"
+          },
+          {
+            "value": "1613-3722",
+            "type": "electronic"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1996
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2023,
+              10,
+              23
+            ]
+          ],
+          "date-time": "2023-10-23T09:12:09Z",
+          "timestamp": 1698052329582
+        },
+        "reference-count": 0,
+        "publisher": "Wiley",
+        "issue": "4",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2011,
+                  10,
+                  20
+                ]
+              ],
+              "date-time": "2011-10-20T00:00:00Z",
+              "timestamp": 1319068800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 7628,
+            "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+          }
+        ],
+        "content-domain": {
+          "domain": [
+            "onlinelibrary.wiley.com"
+          ],
+          "crossmark-restriction": true
+        },
+        "short-container-title": [
+          "The Modern Language Journal"
+        ],
+        "published-print": {
+          "date-parts": [
+            [
+              1990,
+              12
+            ]
+          ]
+        },
+        "DOI": "10.1111/j.1540-4781.1990.tb05345.x",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2011,
+              10,
+              20
+            ]
+          ],
+          "date-time": "2011-10-20T12:22:52Z",
+          "timestamp": 1319113372000
+        },
+        "page": "503-503",
+        "update-policy": "http://dx.doi.org/10.1002/crossmark_policy",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "International Society for Humor Studies Joins Forces with <i>HUMOR</i>"
+        ],
+        "prefix": "10.1111",
+        "volume": "74",
+        "member": "311",
+        "published-online": {
+          "date-parts": [
+            [
+              2011,
+              10,
+              20
+            ]
+          ]
+        },
+        "container-title": [
+          "The Modern Language Journal"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fj.1540-4781.1990.tb05345.x",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1540-4781.1990.tb05345.x",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2023,
+              10,
+              22
+            ]
+          ],
+          "date-time": "2023-10-22T13:42:42Z",
+          "timestamp": 1697982162000
+        },
+        "score": 22.302542,
+        "resource": {
+          "primary": {
+            "URL": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-4781.1990.tb05345.x"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1990,
+              12
+            ]
+          ]
+        },
+        "references-count": 0,
+        "journal-issue": {
+          "issue": "4",
+          "published-print": {
+            "date-parts": [
+              [
+                1990,
+                12
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "10.1111/j.1540-4781.1990.tb05345.x"
+        ],
+        "URL": "https://doi.org/10.1111/j.1540-4781.1990.tb05345.x",
+        "archive": [
+          "Portico"
+        ],
+        "ISSN": [
+          "0026-7902",
+          "1540-4781"
+        ],
+        "issn-type": [
+          {
+            "value": "0026-7902",
+            "type": "print"
+          },
+          {
+            "value": "1540-4781",
+            "type": "electronic"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1990,
+              12
+            ]
+          ]
+        },
+        "assertion": [
+          {
+            "value": "2011-10-20",
+            "order": 2,
+            "name": "published",
+            "label": "Published",
+            "group": {
+              "name": "publication_history",
+              "label": "Publication History"
+            }
+          }
+        ]
+      }
+    ],
+    "items-per-page": 3,
+    "query": {
+      "start-index": 0,
+      "search-terms": "International Society for Humor Studies"
+    }
+  }
+}

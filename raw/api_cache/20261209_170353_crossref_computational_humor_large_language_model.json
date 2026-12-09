@@ -1,0 +1,290 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 4167756,
+    "items": [
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2026-07-01T12:55:26Z",
+          "timestamp": 1782910526948,
+          "version": "3.54.5"
+        },
+        "publisher-location": "Stroudsburg, PA, USA",
+        "reference-count": 0,
+        "publisher": "Association for Computational Linguistics",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "DOI": "10.18653/v1/2026.chum-1.3",
+        "type": "proceedings-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2026-07-01T12:25:50Z",
+          "timestamp": 1782908750000
+        },
+        "page": "39-50",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Arabic Humor as a Diagnostic Probe for Large Language Models"
+        ],
+        "prefix": "10.18653",
+        "author": [
+          {
+            "given": "Wajdi",
+            "family": "Zaghouani",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "1643",
+        "event": {
+          "name": "Proceedings of the 2nd Workshop on Computational Humor (CHum 2026)",
+          "location": "Online",
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                7
+              ]
+            ]
+          },
+          "end": {
+            "date-parts": [
+              [
+                2026,
+                7
+              ]
+            ]
+          }
+        },
+        "container-title": [
+          "Proceedings of the 2nd Workshop on Computational Humor (CHum 2026)"
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2026-07-01T12:37:32Z",
+          "timestamp": 1782909452000
+        },
+        "score": 36.173714,
+        "resource": {
+          "primary": {
+            "URL": "https://aclanthology.org/2026.chum-1.3"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.18653/v1/2026.chum-1.3",
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2026-07-01T12:55:11Z",
+          "timestamp": 1782910511763,
+          "version": "3.54.5"
+        },
+        "publisher-location": "Stroudsburg, PA, USA",
+        "reference-count": 0,
+        "publisher": "Association for Computational Linguistics",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "DOI": "10.18653/v1/2026.chum-1.4",
+        "type": "proceedings-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2026-07-01T12:25:50Z",
+          "timestamp": 1782908750000
+        },
+        "page": "51-64",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Cards Against LLMs: Benchmarking Humor Alignment in Large Language Models"
+        ],
+        "prefix": "10.18653",
+        "author": [
+          {
+            "given": "Yousra",
+            "family": "Fettach",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Guillaume",
+            "family": "Bied",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Hannu",
+            "family": "Toivonen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Tijl",
+            "family": "De Bie",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "1643",
+        "event": {
+          "name": "Proceedings of the 2nd Workshop on Computational Humor (CHum 2026)",
+          "location": "Online",
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                7
+              ]
+            ]
+          },
+          "end": {
+            "date-parts": [
+              [
+                2026,
+                7
+              ]
+            ]
+          }
+        },
+        "container-title": [
+          "Proceedings of the 2nd Workshop on Computational Humor (CHum 2026)"
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2026-07-01T12:37:32Z",
+          "timestamp": 1782909452000
+        },
+        "score": 33.655754,
+        "resource": {
+          "primary": {
+            "URL": "https://aclanthology.org/2026.chum-1.4"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.18653/v1/2026.chum-1.4",
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 2,
+    "query": {
+      "start-index": 0,
+      "search-terms": "computational humor large language models"
+    }
+  }
+}

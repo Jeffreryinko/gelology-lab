@@ -1,0 +1,246 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "9866185",
+      "25157930"
+    ],
+    "9866185": {
+      "uid": "9866185",
+      "pubdate": "1998 Nov",
+      "epubdate": "",
+      "source": "J Pers Soc Psychol",
+      "authors": [
+        {
+          "name": "Keltner D",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Young RC",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Heerey EA",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Oemig C",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Monarch ND",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Monarch ND",
+      "title": "Teasing in hierarchical and intimate relations.",
+      "sorttitle": "teasing in hierarchical and intimate relations",
+      "volume": "75",
+      "issue": "5",
+      "pages": "1231-47",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "0014171",
+      "issn": "0022-3514",
+      "essn": "",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "4",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "9866185"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1037//0022-3514.75.5.1231"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "pubmed",
+          "date": "1998/12/29 00:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "1998/12/29 00:01"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "1998/12/29 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Journal of personality and social psychology",
+      "elocationid": "",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "1998/11/01 00:00",
+      "sortfirstauthor": "Keltner D",
+      "vernaculartitle": ""
+    },
+    "25157930": {
+      "uid": "25157930",
+      "pubdate": "2014",
+      "epubdate": "2014 Aug 26",
+      "source": "PLoS One",
+      "authors": [
+        {
+          "name": "Kraus MW",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Oveis C",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Allison ML",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Young RC",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Tauer J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Keltner D",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Keltner D",
+      "title": "Teasing, taunting, and the politics of politeness: high sociometric status is associated with expectation-consistent behavior.",
+      "sorttitle": "teasing taunting and the politics of politeness high sociometric status is associated with expectation consistent behavior",
+      "volume": "9",
+      "issue": "8",
+      "pages": "e104737",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "101285081",
+      "issn": "",
+      "essn": "1932-6203",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "258",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "25157930"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC4144798"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC4144798;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1371/journal.pone.0104737"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "PONE-D-14-06168"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2014/02/11 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2014/07/15 00:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2014/08/27 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2014/08/27 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2015/05/15 06:00"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2014/08/26 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 46,
+      "fulljournalname": "PloS one",
+      "elocationid": "doi: 10.1371/journal.pone.0104737",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2014/08/26 00:00",
+      "sortfirstauthor": "Kraus MW",
+      "vernaculartitle": ""
+    }
+  }
+}

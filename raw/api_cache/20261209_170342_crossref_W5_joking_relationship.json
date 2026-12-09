@@ -1,0 +1,543 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 915492,
+    "items": [
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              2
+            ]
+          ],
+          "date-time": "2026-12-02T11:18:57Z",
+          "timestamp": 1796210337486,
+          "version": "4.11.3"
+        },
+        "reference-count": 21,
+        "publisher": "Cambridge University Press (CUP)",
+        "issue": "3",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2012,
+                  8,
+                  21
+                ]
+              ],
+              "date-time": "2012-08-21T00:00:00Z",
+              "timestamp": 1345507200000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 26349,
+            "URL": "https://www.cambridge.org/core/terms"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [
+          "Africa"
+        ],
+        "published-print": {
+          "date-parts": [
+            [
+              1940,
+              7
+            ]
+          ]
+        },
+        "abstract": "<jats:title>Opening Paragraph</jats:title><jats:p>The publication of Mr. F. J. Pedler's note on what are called ‘joking relationships’, following on two other papers on the same subject by Professor Henri Labouret and Mademoiselle Denise Paulme, suggests that some general theoretical discussion of the nature of these relationships may be of interest to readers of <jats:italic>Africa</jats:italic>.</jats:p>",
+        "DOI": "10.2307/1156093",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2006,
+              4,
+              18
+            ]
+          ],
+          "date-time": "2006-04-18T17:45:21Z",
+          "timestamp": 1145382321000
+        },
+        "page": "195-210",
+        "source": "Crossref",
+        "is-referenced-by-count": 365,
+        "title": [
+          "On joking relationships"
+        ],
+        "prefix": "10.1017",
+        "volume": "13",
+        "author": [
+          {
+            "given": "A. R.",
+            "family": "Radcliffe-Brown",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "56",
+        "published-online": {
+          "date-parts": [
+            [
+              2012,
+              8,
+              21
+            ]
+          ]
+        },
+        "reference": [
+          {
+            "key": "S0001972000003570_ref010",
+            "volume-title": "Social Anthropology of North American Tribes",
+            "author": "Eggan",
+            "year": "1937"
+          },
+          {
+            "key": "S0001972000003570_ref016",
+            "first-page": "255",
+            "volume": "i",
+            "journal-title": "Life of a South African Tribe"
+          },
+          {
+            "key": "S0001972000003570_ref018",
+            "unstructured": ", in Social Anthropology of North American Tribes, pp. 285–338."
+          },
+          {
+            "key": "S0001972000003570_ref009",
+            "unstructured": "Landes Ruth in, Co-operation and Competition among Primitive Peoples, 1937, p. 103."
+          },
+          {
+            "key": "S0001972000003570_ref005",
+            "first-page": "75",
+            "volume-title": "Social Anthropology of North American Tribes",
+            "author": "Eggan",
+            "year": "1937"
+          },
+          {
+            "key": "S0001972000003570_ref001",
+            "first-page": "170",
+            "article-title": "Joking Relationships in East Africa",
+            "volume": "xiii",
+            "journal-title": "Africa"
+          },
+          {
+            "key": "S0001972000003570_ref008",
+            "first-page": "55",
+            "volume-title": "Social Anthropology of North American Tribes",
+            "author": "Eggan",
+            "year": "1937"
+          },
+          {
+            "key": "S0001972000003570_ref013",
+            "first-page": "352",
+            "volume-title": "The Oraons of Chota Nagpur",
+            "author": "Roy",
+            "year": "1915"
+          },
+          {
+            "key": "S0001972000003570_ref007",
+            "first-page": "229",
+            "volume-title": "Life of a South African Tribe",
+            "author": "Junod"
+          },
+          {
+            "key": "S0001972000003570_ref003",
+            "first-page": "433",
+            "article-title": "Parenté à Plaisanteries et Alliance par le Sang en Afrique Occidentale",
+            "volume": "xii",
+            "journal-title": "Africa"
+          },
+          {
+            "key": "S0001972000003570_ref015",
+            "article-title": "The Mother's Brother in South Africa",
+            "volume": "xxi",
+            "year": "1924",
+            "journal-title": "South African Journal of Science"
+          },
+          {
+            "key": "S0001972000003570_ref017",
+            "unstructured": ", ‘Das Verwandtschafts-system der Vandau’, in Zeitschrift für Ethnologie, 1922, pp. 41–51."
+          },
+          {
+            "key": "S0001972000003570_ref006",
+            "first-page": "438",
+            "volume": "xii",
+            "journal-title": "Africa"
+          },
+          {
+            "key": "S0001972000003570_ref002",
+            "first-page": "244",
+            "article-title": "La Parenté à Plaisanteries en Afrique Occidentale",
+            "volume": "ii",
+            "journal-title": "Africa"
+          },
+          {
+            "key": "S0001972000003570_ref004",
+            "unstructured": "Annuaire de l'École Pratique des Hautes Études, Section des Sciences religieuses, 1927–1928"
+          },
+          {
+            "key": "S0001972000003570_ref011",
+            "first-page": "243",
+            "article-title": "Kinship in the Admiralty Islands",
+            "volume": "xxxiv",
+            "author": "Mead",
+            "journal-title": "Anthropological Papers of the American Museum of Natural History"
+          },
+          {
+            "key": "S0001972000003570_ref019",
+            "first-page": "30",
+            "volume-title": "Année Sociologique"
+          },
+          {
+            "key": "S0001972000003570_ref012",
+            "unstructured": "Labouret , Les Tribus du Rameau Lobi, 1931, p. 248"
+          },
+          {
+            "key": "S0001972000003570_ref014",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1525/aa.1925.27.1.02a00020"
+          },
+          {
+            "key": "S0001972000003570_ref020",
+            "first-page": "245",
+            "volume": "ii",
+            "journal-title": "Africa"
+          },
+          {
+            "key": "S0001972000003570_ref021",
+            "first-page": "369",
+            "article-title": "Zande Blood-brotherhood",
+            "volume": "vi",
+            "year": "1933",
+            "journal-title": "Africa"
+          }
+        ],
+        "container-title": [
+          "Africa"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0001972000003570",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2019,
+              6,
+              8
+            ]
+          ],
+          "date-time": "2019-06-08T15:27:44Z",
+          "timestamp": 1560007664000
+        },
+        "score": 40.986446,
+        "resource": {
+          "primary": {
+            "URL": "https://www.cambridge.org/core/product/identifier/S0001972000003570/type/journal_article"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1940,
+              7
+            ]
+          ]
+        },
+        "references-count": 21,
+        "journal-issue": {
+          "issue": "3",
+          "published-print": {
+            "date-parts": [
+              [
+                1940,
+                7
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "S0001972000003570"
+        ],
+        "URL": "https://doi.org/10.2307/1156093",
+        "ISSN": [
+          "0001-9720",
+          "1750-0184"
+        ],
+        "issn-type": [
+          {
+            "value": "0001-9720",
+            "type": "print"
+          },
+          {
+            "value": "1750-0184",
+            "type": "electronic"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1940,
+              7
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              6
+            ]
+          ],
+          "date-time": "2026-10-06T00:44:02Z",
+          "timestamp": 1791247442121,
+          "version": "4.1.0"
+        },
+        "reference-count": 8,
+        "publisher": "Cambridge University Press (CUP)",
+        "issue": "2",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2012,
+                  8,
+                  21
+                ]
+              ],
+              "date-time": "2012-08-21T00:00:00Z",
+              "timestamp": 1345507200000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 23153,
+            "URL": "https://www.cambridge.org/core/terms"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [
+          "Africa"
+        ],
+        "published-print": {
+          "date-parts": [
+            [
+              1949,
+              4
+            ]
+          ]
+        },
+        "abstract": "<jats:title>Opening Paragraph</jats:title><jats:p>Professor Griaule's article on ‘L'Alliance cathartique’ in <jats:italic>Africa</jats:italic> of October 1948 raises a methodological point of considerable importance. If we wish to understand a custom or institution that we find in a particular society there are two ways of dealing with it. One is to examine the part it plays in the system or complex of customs and institutions in which it is found and the meaning that it has within this complex for the people themselves. Professor Griaule deals in this way with the custom by which the Bozo and the Dogon exchange insults with each other. He considers it as an element in a complex of customs, institutions, myths, and ideas to which the Dogon themselves refer by the term <jats:italic>mangou</jats:italic>. He shows us also what meaning the natives themselves attribute to this exchange of insults (p. 253). As a piece of analysis the article is admirable, and is a most important contribution to our growing knowledge of West African society.</jats:p>",
+        "DOI": "10.2307/1156517",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2006,
+              4,
+              18
+            ]
+          ],
+          "date-time": "2006-04-18T20:53:28Z",
+          "timestamp": 1145393608000
+        },
+        "page": "133-140",
+        "source": "Crossref",
+        "is-referenced-by-count": 63,
+        "title": [
+          "A Further Note on Joking Relationships"
+        ],
+        "prefix": "10.1017",
+        "volume": "19",
+        "author": [
+          {
+            "given": "A. R.",
+            "family": "Radcliffe-Brown",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "56",
+        "published-online": {
+          "date-parts": [
+            [
+              2012,
+              8,
+              21
+            ]
+          ]
+        },
+        "reference": [
+          {
+            "key": "S0001972000029260_ref005",
+            "first-page": "170",
+            "article-title": "Joking Relationships in East Africa",
+            "volume": "xiii",
+            "author": "Pedler",
+            "year": "1940",
+            "journal-title": "Africa"
+          },
+          {
+            "key": "S0001972000029260_ref004",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.2307/1155951"
+          },
+          {
+            "key": "S0001972000029260_ref003",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.2307/1157006"
+          },
+          {
+            "key": "S0001972000029260_ref002",
+            "first-page": "1",
+            "article-title": "The Joking Relationship (utani) in Tanganyika",
+            "volume": "12",
+            "author": "Moreau",
+            "year": "1941",
+            "journal-title": "Tanganyika Notes and Records"
+          },
+          {
+            "key": "S0001972000029260_ref001",
+            "volume-title": "The Dynamics of Clanship among the Tallensi",
+            "author": "Fortes",
+            "year": "1945"
+          },
+          {
+            "key": "S0001972000029260_ref007",
+            "first-page": "222",
+            "article-title": "Reciprocal Clan Relationships among the Bemba of N. Rhodesia",
+            "volume": "XXXVII",
+            "author": "Richards",
+            "year": "1927",
+            "journal-title": "Man"
+          },
+          {
+            "key": "S0001972000029260_ref008",
+            "first-page": "117",
+            "article-title": "Customs relating to twins in South Africa",
+            "volume": "26",
+            "author": "Schapera",
+            "journal-title": "Journal Afr. Soc."
+          },
+          {
+            "key": "S0001972000029260_ref006",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.2307/1156093"
+          }
+        ],
+        "container-title": [
+          "Africa"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0001972000029260",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2019,
+              6,
+              8
+            ]
+          ],
+          "date-time": "2019-06-08T10:33:55Z",
+          "timestamp": 1559990035000
+        },
+        "score": 40.123665,
+        "resource": {
+          "primary": {
+            "URL": "https://www.cambridge.org/core/product/identifier/S0001972000029260/type/journal_article"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1949,
+              4
+            ]
+          ]
+        },
+        "references-count": 8,
+        "journal-issue": {
+          "issue": "2",
+          "published-print": {
+            "date-parts": [
+              [
+                1949,
+                4
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "S0001972000029260"
+        ],
+        "URL": "https://doi.org/10.2307/1156517",
+        "ISSN": [
+          "0001-9720",
+          "1750-0184"
+        ],
+        "issn-type": [
+          {
+            "value": "0001-9720",
+            "type": "print"
+          },
+          {
+            "value": "1750-0184",
+            "type": "electronic"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1949,
+              4
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 2,
+    "query": {
+      "start-index": 0,
+      "search-terms": "Radcliffe-Brown joking relationships"
+    }
+  }
+}

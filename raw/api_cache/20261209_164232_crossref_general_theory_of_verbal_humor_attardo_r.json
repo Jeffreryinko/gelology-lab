@@ -1,0 +1,465 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 3185712,
+    "items": [
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              11,
+              14
+            ]
+          ],
+          "date-time": "2026-11-14T08:05:41Z",
+          "timestamp": 1794643541171,
+          "version": "4.9.1"
+        },
+        "reference-count": 0,
+        "publisher": "Oxford University Press",
+        "isbn-type": [
+          {
+            "value": "9780198791270",
+            "type": "print"
+          },
+          {
+            "value": "9780191833717",
+            "type": "electronic"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2020,
+              6,
+              25
+            ]
+          ]
+        },
+        "abstract": "<p>The General Theory of Verbal Humor (GTVH) is introduced. It is also a model of humor competence based on jokes, like the SSTH, which it incorporates, but it is broader as it includes six Knowledge Resources: the Script Opposition (from the SSTH), the Logical Mechanism, which describes the resolution of the incongruity in the script opposition, the Situation, or setting of the joke, the Target, i.e., the entity being made fun of, the Narrative Strategy, i.e., how the text is organized, and the Language, i.e., how the text is worded (phonemically, morphemically, syntactically, etc.). The chapter also discusses expansion of the GTVH to cover texts other than jokes, such as short stories, poems, etc.</p>",
+        "DOI": "10.1093/oso/9780198791270.003.0007",
+        "type": "book-chapter",
+        "created": {
+          "date-parts": [
+            [
+              2020,
+              9,
+              17
+            ]
+          ],
+          "date-time": "2020-09-17T01:15:11Z",
+          "timestamp": 1600305311000
+        },
+        "page": "136-156",
+        "source": "Crossref",
+        "is-referenced-by-count": 1,
+        "title": [
+          "The General Theory of Verbal Humor"
+        ],
+        "prefix": "10.1093",
+        "author": [
+          {
+            "given": "Salvatore",
+            "family": "Attardo",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "286",
+        "published-online": {
+          "date-parts": [
+            [
+              2020,
+              9,
+              17
+            ]
+          ]
+        },
+        "container-title": [
+          "The Linguistics of Humor"
+        ],
+        "original-title": [
+          "The General Theory of Verbal Humor"
+        ],
+        "language": "en",
+        "deposited": {
+          "date-parts": [
+            [
+              2022,
+              8,
+              2
+            ]
+          ],
+          "date-time": "2022-08-02T17:25:41Z",
+          "timestamp": 1659461141000
+        },
+        "score": 52.771362,
+        "resource": {
+          "primary": {
+            "URL": "https://academic.oup.com/book/41037/chapter/349334548"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2020,
+              6,
+              25
+            ]
+          ]
+        },
+        "ISBN": [
+          "9780198791270",
+          "9780191833717"
+        ],
+        "references-count": 0,
+        "URL": "https://doi.org/10.1093/oso/9780198791270.003.0007",
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              6,
+              25
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              8
+            ]
+          ],
+          "date-time": "2026-12-08T23:58:41Z",
+          "timestamp": 1796774321517,
+          "version": "4.11.3"
+        },
+        "reference-count": 0,
+        "publisher": "Walter de Gruyter GmbH",
+        "issue": "2",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1993
+            ]
+          ]
+        },
+        "DOI": "10.1515/humr.1993.6.2.123",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2009,
+              7,
+              17
+            ]
+          ],
+          "date-time": "2009-07-17T17:53:03Z",
+          "timestamp": 1247853183000
+        },
+        "page": "123-136",
+        "source": "Crossref",
+        "is-referenced-by-count": 66,
+        "title": [
+          "Toward an empirical verification of the General Theory of Verbal Humor"
+        ],
+        "prefix": "10.1515",
+        "volume": "6",
+        "author": [
+          {
+            "given": "WILLIBALD",
+            "family": "RUCH",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "SALVATORE",
+            "family": "ATTARDO",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "VICTOR",
+            "family": "RASKIN",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "374",
+        "published-online": {
+          "date-parts": [
+            [
+              2009,
+              7,
+              17
+            ]
+          ]
+        },
+        "container-title": [
+          "humr"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://www.degruyter.com/document/doi/10.1515/humr.1993.6.2.123/xml",
+            "content-type": "application/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.degruyter.com/document/doi/10.1515/humr.1993.6.2.123/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              24
+            ]
+          ],
+          "date-time": "2023-01-24T05:22:20Z",
+          "timestamp": 1674537740000
+        },
+        "score": 51.943523,
+        "resource": {
+          "primary": {
+            "URL": "https://www.degruyter.com/document/doi/10.1515/humr.1993.6.2.123/html"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1993
+            ]
+          ]
+        },
+        "references-count": 0,
+        "journal-issue": {
+          "issue": "2",
+          "published-online": {
+            "date-parts": [
+              [
+                2009,
+                7,
+                17
+              ]
+            ]
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                1993
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "10.1515/humr.1993.6.2.123"
+        ],
+        "URL": "https://doi.org/10.1515/humr.1993.6.2.123",
+        "ISSN": [
+          "0933-1719",
+          "1613-3722"
+        ],
+        "issn-type": [
+          {
+            "value": "0933-1719",
+            "type": "print"
+          },
+          {
+            "value": "1613-3722",
+            "type": "electronic"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1993
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              11,
+              13
+            ]
+          ],
+          "date-time": "2026-11-13T12:44:15Z",
+          "timestamp": 1794573855946,
+          "version": "4.9.1"
+        },
+        "publisher-location": "New York, NY : Routledge, [2017] | Series: Routledge handbooks in linguistics",
+        "edition-number": "1",
+        "reference-count": 1,
+        "publisher": "Routledge",
+        "isbn-type": [
+          {
+            "value": "9781315731162",
+            "type": "electronic"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2017,
+              2,
+              17
+            ]
+          ]
+        },
+        "DOI": "10.4324/9781315731162-10",
+        "type": "book-chapter",
+        "created": {
+          "date-parts": [
+            [
+              2018,
+              9,
+              1
+            ]
+          ],
+          "date-time": "2018-09-01T09:48:28Z",
+          "timestamp": 1535795308000
+        },
+        "page": "126-142",
+        "source": "Crossref",
+        "is-referenced-by-count": 42,
+        "title": [
+          "The General Theory of Verbal Humor"
+        ],
+        "prefix": "10.4324",
+        "author": [
+          {
+            "given": "Salvatore",
+            "family": "Attardo",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "301",
+        "reference": [
+          {
+            "key": "ref10",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Alvarado Ortega, B. M. (2013). An approach to verbal humor in interaction. Procedia: Social and Behavioral Sciences, 95, 594–603. Retrieved from http://dx.doi.org/10.1016/j.sbspro.2013.10.687",
+            "DOI": "10.1016/j.sbspro.2013.10.687"
+          }
+        ],
+        "container-title": [
+          "The Routledge Handbook of Language and Humor"
+        ],
+        "language": "en",
+        "deposited": {
+          "date-parts": [
+            [
+              2021,
+              4,
+              5
+            ]
+          ],
+          "date-time": "2021-04-05T13:40:12Z",
+          "timestamp": 1617630012000
+        },
+        "score": 51.361935,
+        "resource": {
+          "primary": {
+            "URL": "https://www.taylorfrancis.com/books/9781317551164/chapters/10.4324/9781315731162-10"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2017,
+              2,
+              17
+            ]
+          ]
+        },
+        "ISBN": [
+          "9781315731162"
+        ],
+        "references-count": 1,
+        "URL": "https://doi.org/10.4324/9781315731162-10",
+        "relation": {
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.4324/9781315731162",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2017,
+              2,
+              17
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 3,
+    "query": {
+      "start-index": 0,
+      "search-terms": "General Theory of Verbal Humor Attardo Raskin"
+    }
+  }
+}

@@ -1,0 +1,547 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "12954448",
+      "17363075",
+      "15674533",
+      "22266925",
+      "19014259"
+    ],
+    "12954448": {
+      "uid": "12954448",
+      "pubdate": "2003 Aug",
+      "epubdate": "",
+      "source": "Physiol Behav",
+      "authors": [
+        {
+          "name": "Panksepp J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Burgdorf J",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Burgdorf J",
+      "title": "\"Laughing\" rats and the evolutionary antecedents of human joy?",
+      "sorttitle": "laughing rats and the evolutionary antecedents of human joy",
+      "volume": "79",
+      "issue": "3",
+      "pages": "533-47",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "0151504",
+      "issn": "0031-9384",
+      "essn": "",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "4",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "12954448"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/s0031-9384(03)00159-8"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0031938403001598"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "pubmed",
+          "date": "2003/09/05 05:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2004/03/12 05:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2003/09/05 05:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Physiology & behavior",
+      "elocationid": "",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2003/08/01 00:00",
+      "sortfirstauthor": "Panksepp J",
+      "vernaculartitle": ""
+    },
+    "17363075": {
+      "uid": "17363075",
+      "pubdate": "2007 Sep 4",
+      "epubdate": "2007 Feb 20",
+      "source": "Behav Brain Res",
+      "authors": [
+        {
+          "name": "Panksepp J",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Panksepp J",
+      "title": "Neuroevolutionary sources of laughter and social joy: modeling primal human laughter in laboratory rats.",
+      "sorttitle": "neuroevolutionary sources of laughter and social joy modeling primal human laughter in laboratory rats",
+      "volume": "182",
+      "issue": "2",
+      "pages": "231-44",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "8004872",
+      "issn": "0166-4328",
+      "essn": "",
+      "pubtype": [
+        "Journal Article",
+        "Review"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "17363075"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.bbr.2007.02.015"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0166-4328(07)00097-6"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2006/12/01 00:00"
+        },
+        {
+          "pubstatus": "revised",
+          "date": "2007/02/10 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2007/02/15 00:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2007/03/17 09:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2007/10/30 09:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2007/03/17 09:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Behavioural brain research",
+      "elocationid": "",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2007/09/04 00:00",
+      "sortfirstauthor": "Panksepp J",
+      "vernaculartitle": ""
+    },
+    "15674533": {
+      "uid": "15674533",
+      "pubdate": "2005 Jan",
+      "epubdate": "",
+      "source": "Behav Genet",
+      "authors": [
+        {
+          "name": "Burgdorf J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Panksepp J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Brudzynski SM",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Kroes R",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Moskal JR",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Moskal JR",
+      "title": "Breeding for 50-kHz positive affective vocalization in rats.",
+      "sorttitle": "breeding for 50 khz positive affective vocalization in rats",
+      "volume": "35",
+      "issue": "1",
+      "pages": "67-72",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "0251711",
+      "issn": "0001-8244",
+      "essn": "",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "4",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "15674533"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1007/s10519-004-0856-5"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "pubmed",
+          "date": "2005/01/28 09:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2005/04/15 09:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2005/01/28 09:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Behavior genetics",
+      "elocationid": "",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2005/01/01 00:00",
+      "sortfirstauthor": "Burgdorf J",
+      "vernaculartitle": ""
+    },
+    "22266925": {
+      "uid": "22266925",
+      "pubdate": "2012 Apr 1",
+      "epubdate": "2012 Jan 13",
+      "source": "Behav Brain Res",
+      "authors": [
+        {
+          "name": "Webber ES",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Harmon KM",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Beckwith TJ",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Peña S",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Burgdorf J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Panksepp J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Cromwell HC",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Cromwell HC",
+      "title": "Selective breeding for 50 kHz ultrasonic vocalization emission produces alterations in the ontogeny and regulation of rough-and-tumble play.",
+      "sorttitle": "selective breeding for 50 khz ultrasonic vocalization emission produces alterations in the ontogeny and regulation of rough and tumble play",
+      "volume": "229",
+      "issue": "1",
+      "pages": "138-44",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "8004872",
+      "issn": "0166-4328",
+      "essn": "1872-7549",
+      "pubtype": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "22266925"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.bbr.2012.01.012"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0166-4328(12)00030-7"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2011/07/08 00:00"
+        },
+        {
+          "pubstatus": "revised",
+          "date": "2011/11/29 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2012/01/04 00:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2012/01/24 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2012/01/24 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2012/06/27 06:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Behavioural brain research",
+      "elocationid": "doi: 10.1016/j.bbr.2012.01.012",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2012/04/01 00:00",
+      "sortfirstauthor": "Webber ES",
+      "vernaculartitle": ""
+    },
+    "19014259": {
+      "uid": "19014259",
+      "pubdate": "2008 Nov",
+      "epubdate": "",
+      "source": "J Comp Psychol",
+      "authors": [
+        {
+          "name": "Burgdorf J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Kroes RA",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Moskal JR",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Pfaus JG",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Brudzynski SM",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Panksepp J",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Panksepp J",
+      "title": "Ultrasonic vocalizations of rats (Rattus norvegicus) during mating, play, and aggression: Behavioral concomitants, relationship to reward, and self-administration of playback.",
+      "sorttitle": "ultrasonic vocalizations of rats rattus norvegicus during mating play and aggression behavioral concomitants relationship to reward and self administration of playback",
+      "volume": "122",
+      "issue": "4",
+      "pages": "357-67",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "8309850",
+      "issn": "0735-7036",
+      "essn": "0021-9940",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "4",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "19014259"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1037/a0012889"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "2008-16314-003"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "pubmed",
+          "date": "2008/11/19 09:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2009/02/03 09:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2008/11/19 09:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Journal of comparative psychology (Washington, D.C. : 1983)",
+      "elocationid": "doi: 10.1037/a0012889",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2008/11/01 00:00",
+      "sortfirstauthor": "Burgdorf J",
+      "vernaculartitle": ""
+    }
+  }
+}

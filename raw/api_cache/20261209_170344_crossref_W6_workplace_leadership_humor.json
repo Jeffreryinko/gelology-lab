@@ -1,0 +1,1446 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 6985442,
+    "items": [
+      {
+        "institution": [
+          {
+            "name": "American Psychological Association",
+            "acronym": [
+              "APA"
+            ]
+          }
+        ],
+        "indexed": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              14
+            ]
+          ],
+          "date-time": "2024-02-14T00:37:05Z",
+          "timestamp": 1707871025277
+        },
+        "reference-count": 0,
+        "publisher": "American Psychological Association (APA)",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2010
+            ]
+          ]
+        },
+        "DOI": "10.1037/e518392013-820",
+        "type": "dataset",
+        "created": {
+          "date-parts": [
+            [
+              2013,
+              5,
+              20
+            ]
+          ],
+          "date-time": "2013-05-20T16:01:16Z",
+          "timestamp": 1369065676000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "The role of humor in the workplace: A meta-analysis"
+        ],
+        "prefix": "10.1037",
+        "author": [
+          {
+            "given": "David J.",
+            "family": "Glew",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Jessica",
+            "family": "Mesmer-Magnus",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Chockalingam",
+            "family": "Viswesvaran",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Alexandra N.",
+            "family": "Horowitz",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Chak Fu",
+            "family": "Lam",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "15",
+        "container-title": [
+          "PsycEXTRA Dataset"
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              13
+            ]
+          ],
+          "date-time": "2024-02-13T20:40:58Z",
+          "timestamp": 1707856858000
+        },
+        "score": 47.754784,
+        "resource": {
+          "primary": {
+            "URL": "https://doi.apa.org/doi/10.1037/e518392013-820"
+          }
+        },
+        "subtitle": [
+          "(518392013-820)"
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2010
+            ]
+          ]
+        },
+        "references-count": 0,
+        "alternative-id": [
+          "518392013-820"
+        ],
+        "URL": "https://doi.org/10.1037/e518392013-820",
+        "published": {
+          "date-parts": [
+            [
+              2010
+            ]
+          ]
+        }
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              6
+            ]
+          ],
+          "date-time": "2026-12-06T04:11:04Z",
+          "timestamp": 1796530264350,
+          "version": "4.11.3"
+        },
+        "reference-count": 205,
+        "publisher": "Emerald",
+        "issue": "2",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2012,
+                  2,
+                  10
+                ]
+              ],
+              "date-time": "2012-02-10T00:00:00Z",
+              "timestamp": 1328832000000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.emerald.com/insight/site-policies"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2012,
+              2,
+              10
+            ]
+          ]
+        },
+        "abstract": "<jats:sec><jats:title content-type=\"abstract-heading\">Purpose</jats:title><jats:p>The benefits of humor for general well‐being have long been touted. Past empirical research has suggested that some of these benefits also exist in the work domain. However, there is little shared understanding as to the role of humor in the workplace. The purpose of this paper is to address two main gaps in the humor literature. First, the authors summarize several challenges researchers face in defining and operationalizing humor, and offer an integrative conceptualization which may be used to consolidate and interpret seemingly disparate research streams. Second, meta‐analysis is used to explore the possibility that positive humor is associated with: employee health (e.g. burnout, health) and work‐related outcomes (e.g. performance, job satisfaction, withdrawal); with perceived supervisor/leader effectiveness (e.g. perceived leader performance, follower approval); and may mitigate the deleterious effects of workplace stress on employee burnout.</jats:p></jats:sec><jats:sec><jats:title content-type=\"abstract-heading\">Design/methodology/approach</jats:title><jats:p>The authors examine the results of prior research using meta‐analysis (<jats:italic>k</jats:italic>=49,<jats:italic>n</jats:italic>=8,532) in order to explore humor's potential role in organizational and employee effectiveness.</jats:p></jats:sec><jats:sec><jats:title content-type=\"abstract-heading\">Findings</jats:title><jats:p>Results suggest employee humor is associated with enhanced work performance, satisfaction, workgroup cohesion, health, and coping effectiveness, as well as decreased burnout, stress, and work withdrawal. Supervisor use of humor is associated with enhanced subordinate work performance, satisfaction, perception of supervisor performance, satisfaction with supervisor, and workgroup cohesion, as well as reduced work withdrawal.</jats:p></jats:sec><jats:sec><jats:title content-type=\"abstract-heading\">Research limitations/implications</jats:title><jats:p>Profitable avenues for future research include: clarifying the humor construct and determining how current humor scales tap this construct; exploring the role of negative forms of humor, as they likely have different workplace effects; the role of humor by coworkers; a number of potential moderators of the humor relationships, including type of humor, job level and industry type; and personality correlates of humor use and appreciation.</jats:p></jats:sec><jats:sec><jats:title content-type=\"abstract-heading\">Practical implications</jats:title><jats:p>The authors recommend caution be exercised when attempting to cultivate humor in the workplace, as this may raise legal concerns (e.g. derogatory or sexist humor), but efforts aimed at encouraging self‐directed/coping humor may have the potential to innocuously buffer negative effects of workplace stress.</jats:p></jats:sec><jats:sec><jats:title content-type=\"abstract-heading\">Originality/value</jats:title><jats:p>Although psychologists have long recognized the value of humor for general well‐being, organizational scholars have devoted comparatively little research to exploring benefits of workplace humor. Results underscore benefits of humor for work outcomes, encourage future research, and offer managerial insights on the value of creating a workplace context supportive of positive forms of humor.</jats:p></jats:sec>",
+        "DOI": "10.1108/02683941211199554",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2012,
+              2,
+              11
+            ]
+          ],
+          "date-time": "2012-02-11T07:13:01Z",
+          "timestamp": 1328944381000
+        },
+        "page": "155-190",
+        "source": "Crossref",
+        "is-referenced-by-count": 344,
+        "title": [
+          "A meta‐analysis of positive humor in the workplace"
+        ],
+        "prefix": "10.1108",
+        "volume": "27",
+        "author": [
+          {
+            "given": "Jessica",
+            "family": "Mesmer‐Magnus",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "David J.",
+            "family": "Glew",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Chockalingam",
+            "family": "Viswesvaran",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "140",
+        "reference": [
+          {
+            "key": "key2022021419540552200_b1",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Abel, M.H. (2002), “Humor, stress, and coping strategies”, HUMOR: International Journal of Humor Research, Vol. 15 No. 4, pp. 365‐81.",
+            "DOI": "10.1515/humr.15.4.365"
+          },
+          {
+            "key": "key2022021419540552200_b2",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Abel, M.H. and Maxwell, D. (2002), “Humor and affective consequences of a stressful task”, Journal of Social & Clinical Psychology, Vol. 21 No. 2, pp. 165‐90.",
+            "DOI": "10.1521/jscp.21.2.165.22516"
+          },
+          {
+            "key": "key2022021419540552200_b3",
+            "unstructured": "Allport, G.W. (1961), Patterns and Growth in Personality, Hold, Rinehart & Winston, New York, NY."
+          },
+          {
+            "key": "key2022021419540552200_b4",
+            "unstructured": "Alvarado, I.A. (2000), “Psychological well‐being in pediatric professionals”, Dissertation Abstracts International, Section B: Sciences and Engineering, Vol. 61, p. 4386."
+          },
+          {
+            "key": "key2022021419540552200_b5",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Avolio, B.J., Howell, J.M. and Sosik, J.J. (1999), “A funny thing happened on the way to the bottom line: humor as a moderator of leadership style”, Academy of Management Journal, Vol. 42 No. 2, pp. 219‐27.",
+            "DOI": "10.5465/257094"
+          },
+          {
+            "key": "key2022021419540552200_b6",
+            "unstructured": "Barbour, G. (1998), “Want to be a successful manager? Now that's a laughing matter!” PM: Public Management, Vol. 80 No. 7, pp. 6‐9."
+          },
+          {
+            "key": "key2022021419540552200_b8",
+            "unstructured": "Barth, R.S. (1990), Improving Schools from Within, Jossey‐Bass, San Francisco, CA."
+          },
+          {
+            "key": "key2022021419540552200_b9",
+            "unstructured": "Bass, B.M. (1990), Bass & Stogdill's Handbook of Leadership, 3rd ed., Free Press, New York, NY."
+          },
+          {
+            "key": "key2022021419540552200_b10",
+            "unstructured": "Bentley, L.A. (1991), “The use of humor as a stress coping mechanism for college student perceived stresses in the college environment”, Dissertation Abstracts International, Vol. 52, p. 1218."
+          },
+          {
+            "key": "key2022021419540552200_b11",
+            "unstructured": "Berg, D.H. (1990), “Let's get serious … about humor”, Journal for Quality & Participation, Vol. 1, pp. 80‐3."
+          },
+          {
+            "key": "key2022021419540552200_b12",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Berger, A.A. (1976), “Laughing matter: a symposium: anatomy of the joke”, Journal of Communication, Vol. 26 No. 3, pp. 113‐5.",
+            "DOI": "10.1111/j.1460-2466.1976.tb01913.x"
+          },
+          {
+            "key": "key2022021419540552200_b13",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Berry, C.M., Sackett, P.R. and Wiemann, S. (2007), “A review of recent developments in integrity test research”, Personnel Psychology, Vol. 60 No. 2, pp. 271‐301.",
+            "DOI": "10.1111/j.1744-6570.2007.00074.x"
+          },
+          {
+            "key": "key2022021419540552200_b14",
+            "unstructured": "Bischoff, R.A. (1990), “Humor, stress, and coping: does laughing mean living?”, Dissertation Abstracts International, Vol. 51, p. 3547."
+          },
+          {
+            "key": "key2022021419540552200_b15",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Bizi, S., Keinan, G. and Beit‐Hallahmi, B. (1988), “Humor and coping with stress: a test under real‐life conditions”, Personality & Individual Differences, Vol. 9 No. 6, pp. 951‐6.",
+            "DOI": "10.1016/0191-8869(88)90128-6"
+          },
+          {
+            "key": "key2022021419540552200_b16",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Booth‐Butterford, M. and Booth‐Butterford, S. (1991), “Individual differences in the communication of humorous messages”, Southern Communication Journal, Vol. 56 No. 3, pp. 32‐40.",
+            "DOI": "10.1080/10417949109372831"
+          },
+          {
+            "key": "key2022021419540552200_b17",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Booth‐Butterfield, M., Booth‐Butterfield, S. and Wanzer, M. (2007), “Funny students cope better: patterns of humor enactment and coping effectiveness”, Communication Quarterly, Vol. 55 No. 3, pp. 299‐315.",
+            "DOI": "10.1080/01463370701490232"
+          },
+          {
+            "key": "key2022021419540552200_b18",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Bowling, N.A., Beehr, T.A., Johnson, A.L., Semmer, N.K., Hendricks, E.A. and Webster, H.A. (2004), “Explaining potential antecedents of workplace social support: reciprocity or attractiveness?”, Journal of Occupational Health Psychology, Vol. 9 No. 4, pp. 339‐50.",
+            "DOI": "10.1037/1076-8998.9.4.339"
+          },
+          {
+            "key": "key2022021419540552200_b19",
+            "unstructured": "Brief, A.P. (1998), Attitudes In and Around Organizations, Sage, Thousand Oaks, CA."
+          },
+          {
+            "key": "key2022021419540552200_b20",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Brief, A.P. and Weiss, H.M. (2002), “Organizational behavior: affect at work”, Annual Review of Psychology, Vol. 53, pp. 279‐307.",
+            "DOI": "10.1146/annurev.psych.53.100901.135156"
+          },
+          {
+            "key": "key2022021419540552200_b21",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Bruehl, S., Carlson, C.R. and McCubbin, J.A. (1993), “Two brief interventions for acute pain”, Pain, Vol. 54 No. 1, pp. 29‐36.",
+            "DOI": "10.1016/0304-3959(93)90096-8"
+          },
+          {
+            "key": "key2022021419540552200_b22",
+            "unstructured": "Burford, C.T. (1985), “The relationship of principals' sense of humor and job robustness to school environment”, Dissertation Abstracts International, Vol. 46, p. 2865."
+          },
+          {
+            "key": "key2022021419540552200_b23",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Burford, C. (1987), “Humor of principals and its impact on teachers and the school”, Journal of Educational Administration, Vol. 25 No. 1, pp. 29‐54.",
+            "DOI": "10.1108/eb009924"
+          },
+          {
+            "key": "key2022021419540552200_b24",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Byrne, D. and Neuman, J.H. (1992), “The implications of attraction research for organizational issues”, in Kelley, K. (Ed.), Issues, Theory, and Research in Industrial/Organizational Psychology, North Holland, Amsterdam, pp. 29‐70.",
+            "DOI": "10.1016/S0166-4115(08)62598-4"
+          },
+          {
+            "key": "key2022021419540552200_b26",
+            "unstructured": "Campbell, K. (2000), “Chuckle while you work: subordinates' perceptions of superiors' humor orientation, assertiveness, responsiveness, approach/avoidance strategies, and satisfaction”, Dissertation Abstracts International, Vol. 39, p. 418."
+          },
+          {
+            "key": "key2022021419540552200_b29",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Celso, B.G., Ebener, D.J. and Burkhead, E.J. (2003), “Humor coping, health status, and life satisfaction among older adults residing in assisted living facilities”, Aging Mental Health, Vol. 7, pp. 438‐45.",
+            "DOI": "10.1080/13607860310001594691"
+          },
+          {
+            "key": "key2022021419540552200_b30",
+            "unstructured": "Clouse, R.W. and Spurgeon, K.L. (1995), “Corporate analysis of humor”, Psychology: A Journal of Human Behavior, Vol. 32 Nos 3/4, pp. 1‐24."
+          },
+          {
+            "key": "key2022021419540552200_b32",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Collinson, D.L. (1988), “Engineering humour, masculinity, joking and conflict in shop‐floor relations”, Organization Studies, Vol. 9 No. 2, pp. 181‐99.",
+            "DOI": "10.1177/017084068800900203"
+          },
+          {
+            "key": "key2022021419540552200_b33",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Colquitt, J.A., Conlon, D.E., Wesson, M.J., Porter, C.O.L.H. and Ng, K.Y. (2001), “Justice at the millennium: a meta‐analytic review of 25 years of organizational justice research”, Journal of Applied Psychology, Vol. 86 No. 3, pp. 425‐45.",
+            "DOI": "10.1037/0021-9010.86.3.425"
+          },
+          {
+            "key": "key2022021419540552200_b34",
+            "unstructured": "Cooper, C.D. (2002), “No laughing matter: the impact of supervisor humor on leader‐member exchange quality”, Dissertation Abstracts International, Vol. 64, p. 2161."
+          },
+          {
+            "key": "key2022021419540552200_b35",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Cooper, C.D. (2005), “Just joking around? Employee humor expression as an ingratiatory behavior”, Academy of Management Review, Vol. 30 No. 4, pp. 765‐76.",
+            "DOI": "10.5465/amr.2005.18378877"
+          },
+          {
+            "key": "key2022021419540552200_b36",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Cooper, C.D. (2008), “Elucidating the bonds of workplace humor: a relational process model”, Human Relations, Vol. 61 No. 8, pp. 1087‐115.",
+            "DOI": "10.1177/0018726708094861"
+          },
+          {
+            "key": "key2022021419540552200_b37",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Cortina, L.M. and Magley, V.J. (2009), “Patterns and profiles of responses to incivility in the workplace”, Journal of Occupational Health Psychology, Vol. 14 No. 3, pp. 272‐88.",
+            "DOI": "10.1037/a0014934"
+          },
+          {
+            "key": "key2022021419540552200_b38",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Coser, R. (1960), “Some social functions of laughter: a study of humor in a hospital setting”, Human Relations, Vol. 12 No. 2, pp. 171‐81.",
+            "DOI": "10.1177/001872675901200205"
+          },
+          {
+            "key": "key2022021419540552200_b39",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Craik, K.H., Lampert, M.D. and Nelson, A.J. (1996), “Sense of humor and styles of everyday humorous conduct”, HUMOR: International Journal of Humor Research, Vol. 9 Nos 3/4, pp. 273‐302.",
+            "DOI": "10.1515/humr.1996.9.3-4.273"
+          },
+          {
+            "key": "key2022021419540552200_b40",
+            "unstructured": "Crandall, K.R. (2002), “The stress‐moderating effect of productive humor”, Dissertation Abstracts International, Vol. 64, p. 1485."
+          },
+          {
+            "key": "key2022021419540552200_b41",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Crawford, C.B. (1994), “Theory and implications regarding the utilization of strategic humor by leaders”, Journal of Leadership Studies, Vol. 1 No. 4, pp. 53‐67.",
+            "DOI": "10.1177/107179199400100406"
+          },
+          {
+            "key": "key2022021419540552200_b42",
+            "unstructured": "Cross, M.J. (1989), “Leadership perceptions: the role of humor”, Dissertation Abstracts International, Vol. 51, p. 1038."
+          },
+          {
+            "key": "key2022021419540552200_b44",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Decker, W.H. (1987), “Managerial humor and subordinate satisfaction”, Social Behavior and Personality, Vol. 15 No. 2, pp. 225‐32.",
+            "DOI": "10.2224/sbp.1987.15.2.225"
+          },
+          {
+            "key": "key2022021419540552200_b45",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Decker, W.H. and Rotondo, D.M. (1999), “Use of humor at work: predictors and implications”, Psychological Reports, Vol. 84 No. 3, pp. 961‐8.",
+            "DOI": "10.2466/pr0.1999.84.3.961"
+          },
+          {
+            "key": "key2022021419540552200_b46",
+            "unstructured": "Decker, W.H. and Rotondo, D.M. (2001), “Relationships among gender, type of humor, and perceived leader effectiveness”, Journal of Managerial Issues, Vol. 13 No. 4, pp. 450‐65."
+          },
+          {
+            "key": "key2022021419540552200_b47",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Derks, P., Gardner, J.B. and Agarwal, R. (1998), “Recall of innocent and tendentious humorous material”, HUMOR: International Journal of Humor Research, Vol. 11 No. 1, pp. 5‐19.",
+            "DOI": "10.1515/humr.1998.11.1.5"
+          },
+          {
+            "key": "key2022021419540552200_b50",
+            "unstructured": "Dixon, N.F. (1980), “Humor: a cognitive alternative to stress?”, in Sarason, I.G. and Spielburger, C.D. (Eds), Stress and Anxiety, Vol. 7, Hemisphere, Washington, DC, pp. 281‐9."
+          },
+          {
+            "key": "key2022021419540552200_b51",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Dubinsky, A.J., Yammarino, F.J. and Jolson, M.A. (1995), “An examination of linkages between personal characteristics and dimensions of transformational leadership”, Journal of Business and Psychology, Vol. 9 No. 3, pp. 315‐35.",
+            "DOI": "10.1007/BF02230972"
+          },
+          {
+            "key": "key2022021419540552200_b52",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Duncan, W.J. (1984), “Perceived humor and social network patterns in a sample of task‐oriented groups: a reexamination of prior research”, Human Relations, Vol. 37 No. 11, pp. 895‐907.",
+            "DOI": "10.1177/001872678403701102"
+          },
+          {
+            "key": "key2022021419540552200_b53",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Duncan, W.J. (1985), “The superiority theory of humor at work: joking relationships as indicators of formal and informal status patters in small, task‐oriented groups”, Small Group Behavior, Vol. 16 No. 4, pp. 556‐64.",
+            "DOI": "10.1177/104649648501600412"
+          },
+          {
+            "key": "key2022021419540552200_b54",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Duncan, W.J. (1982), “Humor in management: prospects for administrative practice and research”, Academy of Management Review, Vol. 7 No. 1, pp. 136‐42.",
+            "DOI": "10.5465/amr.1982.4285511"
+          },
+          {
+            "key": "key2022021419540552200_b55",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Duncan, W.J. and Feisal, J.P. (1989), “No laughing matter: patterns of humor in the workplace”, Organizational Dynamics, Vol. 17 No. 4, pp. 18‐30.",
+            "DOI": "10.1016/S0090-2616(89)80024-5"
+          },
+          {
+            "key": "key2022021419540552200_b56",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Duncan, W.J., Smeltzer, L.R. and Leap, T.L. (1990), “Humor and work: applications of joking behavior to management”, Journal of Management, Vol. 16 No. 2, pp. 255‐78.",
+            "DOI": "10.1177/014920639001600203"
+          },
+          {
+            "key": "key2022021419540552200_b57",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Ehrenberg, T. (1995), “Female differences in creation of humor relating to work”, HUMOR: International Journal of Humor Research, Vol. 8 No. 4, pp. 349‐62.",
+            "DOI": "10.1515/humr.1995.8.4.349"
+          },
+          {
+            "key": "key2022021419540552200_b58",
+            "unstructured": "Ellis, A.P. (1991), “The relationship between nursing education administrators' use of humor and their leadership effectiveness as perceived by faculty”, Dissertation Abstracts International, Vol. 53, p. 31."
+          },
+          {
+            "key": "key2022021419540552200_b59",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Evans, C.R. and Dion, K.L. (1991), “Group cohesion and performance: a meta‐analysis”, Small Group Research, Vol. 22 No. 2, pp. 175‐86.",
+            "DOI": "10.1177/1046496491222002"
+          },
+          {
+            "key": "key2022021419540552200_b60",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Eysenck, H.J. (1972), “Foreword”, in Goldstein, J.H. and McGhee, P.E. (Eds), The Psychology of Humor, Academic Press, New York, NY, pp. 13‐17.",
+            "DOI": "10.1016/B978-0-12-288950-9.50005-5"
+          },
+          {
+            "key": "key2022021419540552200_b62",
+            "unstructured": "Factor, M.H. (1997), “Sense of humor and social support as moderators of the occupational stressor‐strain relationship: an exploratory field investigation”, Dissertation Abstracts International, Vol. 58, p. 6264."
+          },
+          {
+            "key": "key2022021419540552200_b63",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Feingold, A. (1983), “Measuring humor perception: revision and construction validation of the Humor Perceptiveness Test”, Perceptual and Motor Skills, Vol. 56 No. 1, pp. 159‐66.",
+            "DOI": "10.2466/pms.1983.56.1.159"
+          },
+          {
+            "key": "key2022021419540552200_b64",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Feingold, A. and Mazzella, R. (1993), “Preliminary validation of a multidimensional model of wittiness”, Journal of Personality, Vol. 61 No. 3, pp. 439‐56.",
+            "DOI": "10.1111/j.1467-6494.1993.tb00288.x"
+          },
+          {
+            "key": "key2022021419540552200_b65",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Fine, G.A. and DeSoucey, G.A. (2005), “Joking cultures: humor themes as social regulation in group life”, HUMOR: International Journal of Humor Research, Vol. 18 No. 1, pp. 1‐22.",
+            "DOI": "10.1515/humr.2005.18.1.1"
+          },
+          {
+            "key": "key2022021419540552200_b66",
+            "unstructured": "Fluegge, E.R. (2008), “Who put the fun in functional? Fun at work and its effects on job performance”, PhD thesis, ProQuest UMI, Vol. 3322919."
+          },
+          {
+            "key": "key2022021419540552200_b68",
+            "unstructured": "Foot, H. (1991), “The psychology of humor and laughter”, in Cochrane, R. and Caroll, D. (Eds), Psychology and Social Issues, Falmer Press, London, pp. 1‐14."
+          },
+          {
+            "key": "key2022021419540552200_b69",
+            "unstructured": "Ford, R.C., McLaughlin, F.S. and Newstrom, J.W. (2003), “Questions and answers about fun at work”, Human Resource Planning, Vol. 26 No. 4, pp. 18‐33."
+          },
+          {
+            "key": "key2022021419540552200_b70",
+            "unstructured": "Freud, S. (1928), “Humour”, International Journal of Psychoanalysis, Vol. 9, pp. 1‐6."
+          },
+          {
+            "key": "key2022021419540552200_b71",
+            "unstructured": "Fry, P.S. (1995), “Perfectionism, humor, and optimism as moderators of health outcomes and determinants of coping styles of women executives”, Genetic, Social, and General Psychology Monographs, Vol. 121 No. 2, pp. 211‐45."
+          },
+          {
+            "key": "key2022021419540552200_b72",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Fry, W. (1994), “The biology of humor”, HUMOR: International Journal of Humor Research, Vol. 7 No. 2, pp. 111‐26.",
+            "DOI": "10.1515/humr.1994.7.2.111"
+          },
+          {
+            "key": "key2022021419540552200_b74",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Gaines, J. and Jermier, J.M. (1983), “Emotional exhaustion in a high stress organization”, Academy of Management Journal, Vol. 26 No. 4, pp. 567‐86.",
+            "DOI": "10.2307/255907"
+          },
+          {
+            "key": "key2022021419540552200_b75",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Gallagher v. CH Robinson Worldwide (2009), 567 F. 3d 263 (6th Cir. 2009).",
+            "DOI": "10.1177/0969733009102854"
+          },
+          {
+            "key": "key2022021419540552200_b76",
+            "unstructured": "Goleman, D. (1994), Emotional Intelligence: Why It Can Matter More Than IQ, Bantam Books, New York, NY."
+          },
+          {
+            "key": "key2022021419540552200_b77",
+            "unstructured": "Golembiewski, R. (1984), “Perspectives on burnout: seven views of the construct, its character and costs”, Journal of Health and Human Resource Administration, Vol. 7 No. 2, pp. 142‐52."
+          },
+          {
+            "key": "key2022021419540552200_b78",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Goodman, J. (1983), “How to get more smileage out of your life: making sense of humor, then serving it”, in McGhee, P.H. and Goldstein, J.H. (Eds), Handbook of Research in Humor: Vol II. Applied Studies, Springer‐Verlag, New York, NY, pp. 1‐21.",
+            "DOI": "10.1007/978-1-4613-8236-2_1"
+          },
+          {
+            "key": "key2022021419540552200_b79",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Graham, E.E. (1995), “The involvement of sense of humor in the development of social relationships”, Communication Reports, Vol. 8 No. 2, pp. 158‐70.",
+            "DOI": "10.1080/08934219509367622"
+          },
+          {
+            "key": "key2022021419540552200_b80",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Graham, E., Papa, M. and Brooks, G. (1992), “Functions of humor in conversation: conceptualization and measurement”, Western Journal of Communication, Vol. 56 No. 2, pp. 161‐83.",
+            "DOI": "10.1080/10570319209374409"
+          },
+          {
+            "key": "key2022021419540552200_b82",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Gully, S.M., Devine, D.J. and Whitney, D.J. (1995), “A meta‐analysis of cohesion and performance: effects of levels of analysis and task interdependence”, Small Group Research, Vol. 26 No. 4, pp. 497‐520.",
+            "DOI": "10.1177/1046496495264003"
+          },
+          {
+            "key": "key2022021419540552200_b83",
+            "unstructured": "Haas, W.M. (1990), “Sense of humor as a coping strategy for stress created by the person‐environment incongruence”, Dissertation Abstracts International, Vol. 50, pp. 2845‐6."
+          },
+          {
+            "key": "key2022021419540552200_b84",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Hampes, W.P. (1999), “The relationship between humor and trust”, HUMOR: International Journal of Humor Research, Vol. 12 No. 3, pp. 253‐9.",
+            "DOI": "10.1515/humr.1999.12.3.253"
+          },
+          {
+            "key": "key2022021419540552200_b85",
+            "unstructured": "Hansel, J.E. (2006), “The effects of supervisee humor style on supervision process and outcome”, Dissertation Abstracts International, Vol. 68, p. 2696."
+          },
+          {
+            "key": "key2022021419540552200_b86",
+            "unstructured": "Hawkins, D.A. (2008), “Comparing the use of humor to other coping mechanisms in relation to Maslach's theory of burnout”, Dissertation Abstracts International, Vol. 67, p. 2543."
+          },
+          {
+            "key": "key2022021419540552200_b87",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Holmes, J. (2000), “Politeness, power and provocation: how humor functions in the workplace”, Discourse Studies, Vol. 2, pp. 159‐85.",
+            "DOI": "10.1177/1461445600002002002"
+          },
+          {
+            "key": "key2022021419540552200_b88",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Holmes, J. (2006), “Sharing a laugh: pragmatic aspects of humor and gender in the workplace”, Journal of Pragmatics, Vol. 38 No. 1, pp. 26‐50.",
+            "DOI": "10.1016/j.pragma.2005.06.007"
+          },
+          {
+            "key": "key2022021419540552200_b89",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Holmes, J. (2007), “Making humour work: creativity on the job”, Applied Linguistics, Vol. 28 No. 4, pp. 518‐37.",
+            "DOI": "10.1093/applin/amm048"
+          },
+          {
+            "key": "key2022021419540552200_b90",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Holmes, J. and Marra, M. (2002), “Having a laugh at work: how humour contributes to workplace culture”, Journal of Pragmatics, Vol. 34 No. 2, pp. 1683‐710.",
+            "DOI": "10.1016/S0378-2166(02)00032-2"
+          },
+          {
+            "key": "key2022021419540552200_b91",
+            "unstructured": "Horowitz, C.J. (2001), “Hospice volunteers' duration of service and measured sense of humor: a correlational study”, Dissertation Abstracts International, Vol. 62, p. 1082."
+          },
+          {
+            "key": "key2022021419540552200_b92",
+            "unstructured": "Howell, J.M. and Avolio, B.J. (1988), Final Report Submitted to London Life Corporation, London Life, London."
+          },
+          {
+            "key": "key2022021419540552200_b93",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Humke, C. and Schaefer, C.E. (1996), “Sense of humor and creativity”, Perceptual and Motor Skills, Vol. 82 No. 2, pp. 544‐6.",
+            "DOI": "10.2466/pms.1996.82.2.544"
+          },
+          {
+            "key": "key2022021419540552200_b94",
+            "unstructured": "Hunter, J.E. and Schmidt, F.L. (2004), Methods of Meta‐analysis: Correcting Error and Bias in Research Findings, 2nd ed., Sage, New York, NY."
+          },
+          {
+            "key": "key2022021419540552200_b95",
+            "unstructured": "Hurren, B.L. (2001), “The effects of principals' humor on teachers' job satisfaction”, Dissertation Abstracts International, Vol. 63, p. 443."
+          },
+          {
+            "key": "key2022021419540552200_b97",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Kalliny, M., Cruthirds, K.W. and Minor, M.S. (2006), “Differences between American, Egyptian and Lebanese humor styles”, International Journal of Cross Cultural Management, Vol. 6 No. 1, pp. 121‐34.",
+            "DOI": "10.1177/1470595806062354"
+          },
+          {
+            "key": "key2022021419540552200_b98",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Kane, T.R., Suls, J. and Tedeschi, J.T. (1977), “Humor as a tool of social interaction”, in Chapman, A.J. and Foot, H.C. (Eds), It's a Funny Thing, Humor, Pergamon, Oxford, pp. 13‐16.",
+            "DOI": "10.1016/B978-0-08-021376-7.50007-3"
+          },
+          {
+            "key": "key2022021419540552200_b99",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Kerkkänen, P., Kuiper, N.A. and Martin, R.A. (2004), “Sense of humor, physical health, and well‐being at work: a three‐year longitudinal study of Finnish police officers”, HUMOR: International Journal of Humor Research, Vol. 17 Nos 1/2, pp. 21‐35.",
+            "DOI": "10.1515/humr.2004.006"
+          },
+          {
+            "key": "key2022021419540552200_b101",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Kuiper, N.A. and Martin, R.A. (1998), “Is sense of humor a positive personality characteristic?”, in Ruch, W. (Ed.), The Sense of Humor: Explorations of a Personality Characteristic, Mouton de Gruyter, New York, NY, pp. 159‐78.",
+            "DOI": "10.1515/9783110804607.159"
+          },
+          {
+            "key": "key2022021419540552200_b102",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Kuiper, N.A., McKenzie, S.D. and Belanger, K.A. (1995), “Cognitive appraisals and individual differences in sense of humor: motivational and affective implications”, Personality and Individual Differences, Vol. 19 No. 3, pp. 359‐72.",
+            "DOI": "10.1016/0191-8869(95)00072-E"
+          },
+          {
+            "key": "key2022021419540552200_b104",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Kuiper, N.A. and Nicholl, S. (2004), “Thoughts of feeling better? Sense of humor and physical health”, HUMOR: International Journal of Humor Research, Vol. 17 Nos 1/2, pp. 37‐66.",
+            "DOI": "10.1515/humr.2004.007"
+          },
+          {
+            "key": "key2022021419540552200_b105",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Lamm, E. and Meeks, M.D. (2009), “Workplace fun: the moderating effects of generational differences”, Employee Relations, Vol. 31 No. 6, pp. 613‐31.",
+            "DOI": "10.1108/01425450910991767"
+          },
+          {
+            "key": "key2022021419540552200_b107",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Lee, R.T. and Ashforth, B.E. (1996), “A meta‐analytic examination of the correlates of the three dimensions of burnout”, Journal of Applied Psychology, Vol. 81 No. 2, pp. 123‐33.",
+            "DOI": "10.1037/0021-9010.81.2.123"
+          },
+          {
+            "key": "key2022021419540552200_b108",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Lefcourt, H. (2001), HUMOR: The Psychology of Living Buoyantly, Academic/Plenum Publishers, New York, NY.",
+            "DOI": "10.1093/oso/9780195135336.003.0045"
+          },
+          {
+            "key": "key2022021419540552200_b110",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Lefcourt, H.M. and Martin, R.A. (1986), Humor and Life Stress: Anicdote to Adversity, Springer, New York, NY.",
+            "DOI": "10.1007/978-1-4612-4900-9"
+          },
+          {
+            "key": "key2022021419540552200_b112",
+            "unstructured": "Lippitt, G.L. (1982), “Humor: a laugh a day keeps the incongruities at bay”, Training and Development Journal, Vol. 36 No. 11, pp. 98‐100."
+          },
+          {
+            "key": "key2022021419540552200_b113",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Lynch, O. (2002), “Humorous communication: finding a place for humor in communication research”, Communication Theory, Vol. 12 No. 4, pp. 423‐46.",
+            "DOI": "10.1111/j.1468-2885.2002.tb00277.x"
+          },
+          {
+            "key": "key2022021419540552200_b114",
+            "unstructured": "McDowell, T. (2004), “Fun at work: scale development, confirmatory factor analysis, and links to organizational outcomes”, PhD thesis, ProQuest UMI, Vol. 3155834."
+          },
+          {
+            "key": "key2022021419540552200_b115",
+            "unstructured": "McGhee, P.E. (1999), Health, Healing, and the Amuse System: Humor as Survival Training, Kendall/Hunt, Dubuque, IA."
+          },
+          {
+            "key": "key2022021419540552200_b116",
+            "unstructured": "MacHovec, F.J. (1988), Humor, Charles Thomas Publisher, Springfield, IL."
+          },
+          {
+            "key": "key2022021419540552200_b117",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Malone, P.B. (1980), “Humor: a double‐edged tool for today's managers?”, Academy of Management Review, Vol. 5 No. 3, pp. 357‐60.",
+            "DOI": "10.5465/amr.1980.4288842"
+          },
+          {
+            "key": "key2022021419540552200_b118",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Marks, M.A., Mathieu, J.E. and Zaccaro, S.J. (2001), “A temporally based framework and taxonomy of team processes”, Academy of Management Review, Vol. 26 No. 3, pp. 356‐76.",
+            "DOI": "10.5465/amr.2001.4845785"
+          },
+          {
+            "key": "key2022021419540552200_b119",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Martin, R.A. (1996), “The Situational Humor Response Questionnaire (SHRQ) and Coping Humor Scale (CHS): a decade of research findings”, HUMOR: International Journal of Humor Research, Vol. 9 Nos 3/4, pp. 251‐72.",
+            "DOI": "10.1515/humr.1996.9.3-4.251"
+          },
+          {
+            "key": "key2022021419540552200_b120",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Martin, R.A. (2001), “Humor, laughter, and physical health: methodological issues and research findings”, Psychological Bulletin, Vol. 127 No. 4, pp. 504‐19.",
+            "DOI": "10.1037/0033-2909.127.4.504"
+          },
+          {
+            "key": "key2022021419540552200_b121",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Martin, R.A. and Dobbins, J.P. (1988), “Sense of humor, hassles, and immunoglobulin A: evidence for stress‐moderating effects of humor”, International Journal of Psychiatry in Medicine, Vol. 18 No. 2, pp. 93‐105.",
+            "DOI": "10.2190/724B-3V06-QC5N-6587"
+          },
+          {
+            "key": "key2022021419540552200_b122",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Martin, R.A. and Lefcourt, H.M. (1983), “Sense of humor as a moderator of the relation between stressors and moods”, Journal of Personality and Social Psychology, Vol. 45 No. 6, pp. 1313‐24.",
+            "DOI": "10.1037/0022-3514.45.6.1313"
+          },
+          {
+            "key": "key2022021419540552200_b123",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Martin, R.A. and Lefcourt, H.M. (1984), “Situational humor response questionnaire: quantitative measure of sense of humor”, Journal of Personality and Social Psychology, Vol. 47 No. 1, pp. 145‐55.",
+            "DOI": "10.1037/0022-3514.47.1.145"
+          },
+          {
+            "key": "key2022021419540552200_b124",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Martin, R.A., Puhlik‐Doris, P., Larsen, G., Gray, J. and Weir, K. (2003), “Individual differences in uses of humor and their relation to psychological well‐being: development of the Humor Styles Questionnaire”, Journal of Research in Personality, Vol. 37 No. 1, pp. 48‐75.",
+            "DOI": "10.1016/S0092-6566(02)00534-2"
+          },
+          {
+            "key": "key2022021419540552200_b125",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Martineau, W.H. (1972), “A model of the social functions of humor”, in Goldstein, J. and McGhee, P. (Eds), The Psychology of Humor, Academic Press, New York, NY, pp. 101‐25.",
+            "DOI": "10.1016/B978-0-12-288950-9.50011-0"
+          },
+          {
+            "key": "key2022021419540552200_b126",
+            "unstructured": "Maslach, C. (1982), Burnout: The Cost of Caring, Prentice Hall, Englewood Cliffs, NJ."
+          },
+          {
+            "key": "key2022021419540552200_b128",
+            "unstructured": "Maslow, A.H. (1954), Motivation and Personality, Harper & Row, New York, NY."
+          },
+          {
+            "key": "key2022021419540552200_b129",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Masten, A.S. (1986), “Humor and competence in school‐aged children”, Child Development, Vol. 57 No. 2, pp. 461‐73.",
+            "DOI": "10.2307/1130601"
+          },
+          {
+            "key": "key2022021419540552200_b130",
+            "unstructured": "Meritor Savings Bank (1986), FSB v. Vinson, 477 US 57."
+          },
+          {
+            "key": "key2022021419540552200_b131",
+            "unstructured": "Mesmer, P.J. (2000), “Use of humor as a stress coping strategy by para‐professional youth care workers employed in residential group care facilities”, Dissertation Abstracts International, Vol. 62, p. 587."
+          },
+          {
+            "key": "key2022021419540552200_b132",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Mesmer‐Magnus, J.R. and DeChurch, L.A. (2009), “Information sharing and team performance: a meta‐analysis”, Journal of Applied Psychology, Vol. 94, pp. 535‐46.",
+            "DOI": "10.1037/a0013773"
+          },
+          {
+            "key": "key2022021419540552200_b134",
+            "unstructured": "Messer, B. and Harter, S. (1986), Manual for the Adult Self‐Perception Profile, University of Denver, Denver, CO."
+          },
+          {
+            "key": "key2022021419540552200_b135",
+            "unstructured": "Messmer, M. (2006), Human Resources Kit for Dummies, 2nd ed., John Wiley & Sons, Chichester."
+          },
+          {
+            "key": "key2022021419540552200_b136",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Meyer, J.C. (1997), “Humor in member narratives: uniting and dividing at work”, Western Journal of Communication, Vol. 61 No. 2, pp. 188‐208.",
+            "DOI": "10.1080/10570319709374571"
+          },
+          {
+            "key": "key2022021419540552200_b137",
+            "unstructured": "Minasian, B.J. (1990), “Investigating the use of humor as a stress moderator”, Dissertation Abstracts International, Vol. 51, p. 3549."
+          },
+          {
+            "key": "key2022021419540552200_b138",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Moran, C.C. and Hughes, L.P. (2006), “Coping with stress: social work students and humour”, Social Work Education, Vol. 25 No. 5, pp. 501‐17.",
+            "DOI": "10.1080/02615470600738890"
+          },
+          {
+            "key": "key2022021419540552200_b139",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Morkes, J., Kernal, H.K. and Nass, C. (1999), “Effects of humor in task‐oriented human‐computer interaction and computer‐mediated communication: a direct test of SRCT theory”, Human‐Computer Interaction, Vol. 14 No. 4, pp. 395‐435.",
+            "DOI": "10.1207/S15327051HCI1404_2"
+          },
+          {
+            "key": "key2022021419540552200_b140",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Morreall, J. (1991), “Humor and work”, HUMOR: International Journal of Humor Research, Vol. 4 No. 4, pp. 359‐73.",
+            "DOI": "10.1515/humr.1991.4.3-4.359"
+          },
+          {
+            "key": "key2022021419540552200_b141",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Mullen, B. and Copper, C. (1994), “The relation between group cohesiveness and performance: an integration”, Psychological Bulletin, Vol. 115 No. 2, pp. 210‐27.",
+            "DOI": "10.1037/0033-2909.115.2.210"
+          },
+          {
+            "key": "key2022021419540552200_b142",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Newman, M.G. and Stone, A.A. (1996), “Does humor moderate the effects of experimentally induced stress?”, Annals of Behavioral Medicine, Vol. 18 No. 2, pp. 101‐9.",
+            "DOI": "10.1007/BF02909582"
+          },
+          {
+            "key": "key2022021419540552200_b143",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Nezu, A.M., Nezu, C.M. and Blissett, S.E. (1988), “Sense of humor as a moderator of the relation between stressful events and psychological distress: a prospective analysis”, Journal of Personality and Social Psychology, Vol. 54, pp. 520‐5.",
+            "DOI": "10.1037/0022-3514.54.3.520"
+          },
+          {
+            "key": "key2022021419540552200_b144",
+            "unstructured": "Niedzwiecki, M.J. (1997), “Humor and its relationship to cohesion of work group members in the acute care setting”, (unpublished doctoral dissertation), Grand Valley State University, Allendale, MI."
+          },
+          {
+            "key": "key2022021419540552200_b145",
+            "unstructured": "Oertel, M.J. (1989), ““The relationship between stress and humor in mental health professionals”, Dissertation Abstracts International, Vol. 50, p. 3171."
+          },
+          {
+            "key": "key2022021419540552200_b146",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Ogunalana, S., Niwawate, C., Quang, T. and Thang, L.C. (2006), “Effect of humor usage by engineers at construction sites”, Journal of Management in Engineering, Vol. 22 No. 2, pp. 81‐8.",
+            "DOI": "10.1061/(ASCE)0742-597X(2006)22:2(81)"
+          },
+          {
+            "key": "key2022021419540552200_b148",
+            "unstructured": "O'Quin, K. and Derks, P. (1997), “Humor and creativity: a review of the empirical literature”, in Runco, M.A. (Ed.), The Creativity Research Handbook, Hampton Press, Cresskill, NJ, pp. 227‐56."
+          },
+          {
+            "key": "key2022021419540552200_b149",
+            "unstructured": "O'Reilly, C. and Pfeffer, J. (1995), “Southwest Airlines: using human resources for a competitive advantage (A)”, Case No. HR‐1A, Stanford University, Palo Alto, CA."
+          },
+          {
+            "key": "key2022021419540552200_b150",
+            "unstructured": "Oncale v. Sundowner Offshore Services (1998), 523 US 75."
+          },
+          {
+            "key": "key2022021419540552200_b151",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Ones, D.S., Dilchert, S., Viswesvaran, C. and Judge, T. (2007), “In support of personality assessments in organizational settings”, Personnel Psychology, Vol. 60 No. 4, pp. 995‐1027.",
+            "DOI": "10.1111/j.1744-6570.2007.00099.x"
+          },
+          {
+            "key": "key2022021419540552200_b152",
+            "unstructured": "Parsons, N.P. (1988), “An exploration of the relationship between occupational stress and sense of humor among middle‐level managers”, Dissertation Abstracts International, Vol. 49, pp. 2119‐20."
+          },
+          {
+            "key": "key2022021419540552200_b153",
+            "unstructured": "Peterson, A.K. (2004), “Gallows humor usage by crisis mental health clinicians: a funny way to cope with stress”, Dissertation Abstracts International, Vol. 65, p. 6669."
+          },
+          {
+            "key": "key2022021419540552200_b154",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Podsakoff, N.P., LePine, J.A. and LePine, M.A. (2007), “Differential challenge stressor‐hindrance stressor relationships with job attitudes, turnover intentions, turnover, and withdrawal behavior: a meta‐analysis”, Journal of Applied Psychology, Vol. 92 No. 2, pp. 438‐54.",
+            "DOI": "10.1037/0021-9010.92.2.438"
+          },
+          {
+            "key": "key2022021419540552200_b155",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Priest, R.F. and Swain, J.E. (2002), “Humor and its implications for leadership effectiveness”, HUMOR: International Journal of Humor Research, Vol. 15 No. 2, pp. 169‐89.",
+            "DOI": "10.1515/humr.2002.010"
+          },
+          {
+            "key": "key2022021419540552200_b156",
+            "unstructured": "Pryor, M.G., Singleton, L.P., Taneja, S. and Humphreys, J.H. (2010), “Workplace fun and its correlates: a conceptual inquiry”, International Journal of Management, Vol. 27 No. 2, pp. 294‐302."
+          },
+          {
+            "key": "key2022021419540552200_b157",
+            "unstructured": "Remington, M.A.W. (1985), “Relationship between the use of humor by nursing education administrators and organizational climate”, Dissertation Abstracts International, Vol. 47, pp. 1561‐2."
+          },
+          {
+            "key": "key2022021419540552200_b159",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Robert, C. and Yan, W. (2007), “The case for developing new research on humor and culture in organizations: toward a higher grade of manure”, Research in Personnel and Human Resource Management, Vol. 26, pp. 205‐67.",
+            "DOI": "10.1016/S0742-7301(07)26005-0"
+          },
+          {
+            "key": "key2022021419540552200_b160",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Romero, E.J. and Cruthirds, K.W. (2006), “The use of humor in the workplace”, Academy of Management Perspectives, Vol. 20 No. 2, pp. 58‐69.",
+            "DOI": "10.5465/amp.2006.20591005"
+          },
+          {
+            "key": "key2022021419540552200_b161",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Romero, E.J. and Pescosolido, A. (2008), “Humor and group effectiveness”, Human Relations, Vol. 61 No. 3, pp. 395‐418.",
+            "DOI": "10.1177/0018726708088999"
+          },
+          {
+            "key": "key2022021419540552200_b162",
+            "unstructured": "Rosenberg, L. (1989), “An exploratory investigation of the use of humor as a coping strategy for dealing with stress among paramedics”, Dissertation Abstracts International, Vol. 51, p. 1738."
+          },
+          {
+            "key": "key2022021419540552200_b163",
+            "unstructured": "Rosenberg, L. (1998), “A qualitative investigation of the use of humor by emergency personnel as a strategy for coping with stress”, Journal of Emergency Nursing, Vol. 17 No. 4, pp. 197‐202."
+          },
+          {
+            "key": "key2022021419540552200_b165",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Roy, D.F. (1960), “Banana time: job satisfaction and informal interaction”, Human Organization, Vol. 18 No. 4, pp. 158‐68.",
+            "DOI": "10.17730/humo.18.4.07j88hr1p4074605"
+          },
+          {
+            "key": "key2022021419540552200_b166",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Ruch, W. (1994), “Temperament, Eysenck's PEN system, and humor‐related traits”, HUMOR: International Journal of Humor Research, Vol. 7 No. 3, pp. 209‐44.",
+            "DOI": "10.1515/humr.1994.7.3.209"
+          },
+          {
+            "key": "key2022021419540552200_b167",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Ruch, W. (1996), “Measurement approaches to the sense of humor: introduction and overview”, HUMOR: International Journal of Humor Research, Vol. 9 Nos 3/4, pp. 239‐50.",
+            "DOI": "10.1515/humr.1996.9.3-4.239"
+          },
+          {
+            "key": "key2022021419540552200_b168",
+            "unstructured": "Ruch, W. (1998), The Sense of Humor: Explorations of a Personality Characteristic, Mouton de Gruyter, New York, NY."
+          },
+          {
+            "key": "key2022021419540552200_b169",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Ruch, W. and Hehl, F.J. (1998), “A two‐mode model of humor appreciation: its relation to aesthetic appreciation and simplicity‐complexity of personality”, in Ruch, W. (Ed.), The Sense of Humor: Explorations of a Personality Characteristic, Mouton de Gruyter, New York, NY, pp. 109‐42.",
+            "DOI": "10.1515/9783110804607.109"
+          },
+          {
+            "key": "key2022021419540552200_b170",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Ruch, W. and Kohler, G. (1998), “A temperament approach to humor”, in Ruch, W. (Ed.), The Sense of Humor: Explorations of a Personality Characteristic, Mouton de Gruyter, New York, NY, pp. 203‐30.",
+            "DOI": "10.1515/9783110804607.203"
+          },
+          {
+            "key": "key2022021419540552200_b171",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Rupert, P.A. and Kent, J.S. (2007), “Gender and work setting differences in career‐sustaining behaviors and burnout among professional psychologists”, Professional Psychology: Research and Practice, Vol. 38 No. 1, pp. 88‐96.",
+            "DOI": "10.1037/0735-7028.38.1.88"
+          },
+          {
+            "key": "key2022021419540552200_b172",
+            "unstructured": "Sala, F. (2000), “Relationship between executives' spontaneous use of humor and effective leadership”, Dissertation Abstracts International, Vol. 61, p. 1683."
+          },
+          {
+            "key": "key2022021419540552200_b173",
+            "unstructured": "Schickedanz, J.A. (1973), “The relationship of sex‐typing of reading to reading achievement and reading choice behavior in elementary school boys”, Dissertation Abstracts International, Vol. 34, pp. 7645‐6."
+          },
+          {
+            "key": "key2022021419540552200_b174",
+            "unstructured": "Schickedanz, L.L. (1993), “The relationship of humor to job satisfaction in oncology nurses”, Masters Abstracts International, Vol. 31, p. 1752."
+          },
+          {
+            "key": "key2022021419540552200_b175",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Sherman, L.W. (1988), “Humor and social distance in elementary school children”, HUMOR: International Journal of Humor Research, Vol. 1 No. 4, pp. 389‐404.",
+            "DOI": "10.1515/humr.1988.1.4.389"
+          },
+          {
+            "key": "key2022021419540552200_b176",
+            "unstructured": "Sidle, S.D. (2000), “Humor as emotional labor”, Dissertation Abstracts International, Vol. 61, p. 1123."
+          },
+          {
+            "key": "key2022021419540552200_b177",
+            "unstructured": "Spruill, T.E. (1992), “Sense of humor as a mediator of the effects of stress on physical health and psychological well‐being”, Dissertation Abstracts International, Vol. 53, p. 6575."
+          },
+          {
+            "key": "key2022021419540552200_b178",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Stogdill, R.M. (1972), “Group productivity, drive, and cohesiveness”, Organizational Behavior and Human Performance, Vol. 8 No. 1, pp. 26‐43.",
+            "DOI": "10.1016/0030-5073(72)90035-9"
+          },
+          {
+            "key": "key2022021419540552200_b179",
+            "unstructured": "Susa, A.M. (2002), “Humor type, organizational climate, and outcomes: the shortest distance between an organization's environment and the bottom line is laughter”, Dissertation Abstracts International, Vol. 63, p. 6131."
+          },
+          {
+            "key": "key2022021419540552200_b180",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Svebak, S. (1974), “Revised questionnaire on the sense of humor”, Scandinavian Journal of Psychology, Vol. 15, pp. 99‐107.",
+            "DOI": "10.1111/j.1467-9450.1974.tb00561.x"
+          },
+          {
+            "key": "key2022021419540552200_b181",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Svebak, S. (1996), “The development of the sense of humor questionnaire: from SHQ to SHQ‐6”, HUMOR: International Journal of Humor Research, Vol. 9 Nos 3/4, pp. 341‐61.",
+            "DOI": "10.1515/humr.1996.9.3-4.341"
+          },
+          {
+            "key": "key2022021419540552200_b182",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Svebak, S. (2010), “The sense of humor questionnaire: Conceptualization and review of 40 years of findings in empirical research”, Europe's Journal of Psychology, Vol. 6 No. 3, pp. 288‐310.",
+            "DOI": "10.5964/ejop.v6i3.218"
+          },
+          {
+            "key": "key2022021419540552200_b183",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Sykes, A.J.M. (1966), “Joking relationships in an industrial setting”, American Anthroplogist, Vol. 68 No. 1, pp. 188‐93.",
+            "DOI": "10.1525/aa.1966.68.1.02a00250"
+          },
+          {
+            "key": "key2022021419540552200_b184",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Talbot, L.A. and Lumden, D.B. (2000), “On the association between humor and burnout”, HUMOR: International Journal of Humor Research, Vol. 13 No. 4, pp. 419‐28.",
+            "DOI": "10.1515/humr.2000.13.4.419"
+          },
+          {
+            "key": "key2022021419540552200_b185",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Tett, R.P. and Meyer, J.P. (1993), “Job satisfaction, organizational commitment, turnover intention, and turnover: path analyses based on meta‐analytic findings”, Personnel Psychology, Vol. 46 No. 2, pp. 259‐93.",
+            "DOI": "10.1111/j.1744-6570.1993.tb00874.x"
+          },
+          {
+            "key": "key2022021419540552200_b186",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Thorson, J.A. and Powell, F.C. (1993a), “Sense of humor and dimensions of personality”, Journal of Clinical Psychology, Vol. 49 No. 6, pp. 799‐809.",
+            "DOI": "10.1002/1097-4679(199311)49:6<799::AID-JCLP2270490607>3.0.CO;2-P"
+          },
+          {
+            "key": "key2022021419540552200_b187",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Thorson, J.A. and Powell, F.C. (1993b), “Development and validation of a multidimensional sense of humor scale”, Journal of Clinical Psychology, Vol. 49 No. 1, pp. 13‐23.",
+            "DOI": "10.1002/1097-4679(199301)49:1<13::AID-JCLP2270490103>3.0.CO;2-S"
+          },
+          {
+            "key": "key2022021419540552200_b188",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Ullian, J.A. (1976), “Joking at work”, Journal of Communication, Vol. 26 No. 3, pp. 129‐33.",
+            "DOI": "10.1111/j.1460-2466.1976.tb01916.x"
+          },
+          {
+            "key": "key2022021419540552200_b189",
+            "unstructured": "Vaillant, G.E. (1977), Adaptation to Life, Brown, & Co., Toronto."
+          },
+          {
+            "key": "key2022021419540552200_b190",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Vinton, K.L. (1989), “Humor in the workplace: it is more than telling jokes”, Small Group Behavior, Vol. 20 No. 2, pp. 151‐66.",
+            "DOI": "10.1177/104649648902000202"
+          },
+          {
+            "key": "key2022021419540552200_b191",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Viswesvaran, C. and Ones, D. (1995), “Theory testing: combining psychometric meta‐analysis and structural equation modeling”, Personnel Psychology, Vol. 48 No. 4, pp. 865‐85.",
+            "DOI": "10.1111/j.1744-6570.1995.tb01784.x"
+          },
+          {
+            "key": "key2022021419540552200_b192",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Viswesvaran, C., Sanchez, J. and Fisher, J. (1999), “The role of social support in the process of work stress: a meta‐analysis”, Journal of Vocational Behavior, Vol. 54 No. 2, pp. 314‐34.",
+            "DOI": "10.1006/jvbe.1998.1661"
+          },
+          {
+            "key": "key2022021419540552200_b193",
+            "unstructured": "Von Kirchenheim, C. (1996), “Predictors and outcomes of adjustment in individuals moving internationally for vocational purposes”, Dissertation Abstracts International, Vol. 57, p. 7262."
+          },
+          {
+            "key": "key2022021419540552200_b194",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Wanzer, M., Booth‐Butterfield, M. and Booth‐Butterfield, S. (2005), “If we didn't use humor, we'd cry: humorous coping communication in health care settings”, Journal of Health Communication, Vol. 10 No. 2, pp. 105‐25.",
+            "DOI": "10.1080/10810730590915092"
+          },
+          {
+            "key": "key2022021419540552200_b195",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Warnars‐Kleverlaan, N., Oppenheimer, L. and Sherman, L. (1996), “To be or not to be humorous: does it make a difference?”, HUMOR: International Journal of Humor Research, Vol. 9 No. 2, pp. 117‐41.",
+            "DOI": "10.1515/humr.1996.9.2.117"
+          },
+          {
+            "key": "key2022021419540552200_b196",
+            "unstructured": "Weick, K. and Westley, F. (1996), “Organizational learning: affirming an oxymoron”, in Clegg, S., Hardy, C. and Nord, W. (Eds), Handbook of Organizational Studies, Sage, Thousand Oaks, CA, pp. 440‐58."
+          },
+          {
+            "key": "key2022021419540552200_b197",
+            "unstructured": "Wells, R.E. (2008), “Managers' affective expressions as determinants of employee responses to change: valence, inappropriateness and authenticity”, Dissertation Abstracts International, Vol. 69, p. 1883."
+          },
+          {
+            "key": "key2022021419540552200_b198",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Whitener, E.M. (1990), “Confusion of confidence intervals and credibility intervals in meta‐analysis”, Journal of Applied Psychology, Vol. 75 No. 3, pp. 315‐21.",
+            "DOI": "10.1037/0021-9010.75.3.315"
+          },
+          {
+            "key": "key2022021419540552200_b199",
+            "unstructured": "Williams, R.S.T. (2000), “Use of humor in coping with stress”, Dissertation Abstracts International, Vol. 61, p. 3349."
+          },
+          {
+            "key": "key2022021419540552200_b200",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Winick, C. (1976), “The social contexts of humor”, Journal of Communication, Vol. 26 No. 3, pp. 124‐8.",
+            "DOI": "10.1111/j.1460-2466.1976.tb01915.x"
+          },
+          {
+            "key": "key2022021419540552200_b201",
+            "unstructured": "Witham, T. (2007), “HR in brief”, Credit Union Management, October, p. 36."
+          },
+          {
+            "key": "key2022021419540552200_b204",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Zimmerman, R.D. (2008), “Understanding the impact of personality traits on individuals' turnover decisions: a meta‐analytic path model”, Personnel Psychology, Vol. 61 No. 2, pp. 309‐48.",
+            "DOI": "10.1111/j.1744-6570.2008.00115.x"
+          },
+          {
+            "key": "key2022021419540552200_b205",
+            "unstructured": "Ziv, A. (1981), Psychology of Humor (Hebrew), Yahdav, Tel‐Aviv."
+          },
+          {
+            "key": "key2022021419540552200_frg1",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Barney, J.B. (2001), “Resourced based theories of competitive advantage: a ten‐year retrospective on the resource‐based view”, Journal of Management, Vol. 27 No. 6, pp. 643‐50.",
+            "DOI": "10.1177/014920630102700602"
+          },
+          {
+            "key": "key2022021419540552200_frg2",
+            "unstructured": "Cammann, C., Fichman, M., Jenkins, D. and Klesh, J. (1983), “Assessing the attitudes and perceptions of organizational members”, in Seashore, S., Lawler, E., Mirvis, P. and Camman, C. (Eds), Assessing Organizational Change: A Guide to Methods, Measures, and Practices, John Wiley, New York, NY, pp. 71‐138."
+          },
+          {
+            "key": "key2022021419540552200_frg3",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Cann, A., Holt, K. and Calhoun, L.G. (1999), “The roles of humor and sense of humor in response to stressors”, Humor: The International Journal of Humor Research, Vol. 12 No. 2, pp. 177‐94.",
+            "DOI": "10.1515/humr.1999.12.2.177"
+          },
+          {
+            "key": "key2022021419540552200_frg4",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Caroll, J.L. and Shmidt, J.L. (1992), “Correlation between humorous coping style and health”, Psychological Reports, Vol. 70 No. 2, p. 402.",
+            "DOI": "10.2466/pr0.1992.70.2.402"
+          },
+          {
+            "key": "key2022021419540552200_frg5",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Cohen, S., Kamarack, T. and Mermelstein, R. (1983), “A global measure of perceived stress”, Journal of Health and Social Behavior, Vol. 24 No. 4, pp. 382‐96.",
+            "DOI": "10.2307/2136404"
+          },
+          {
+            "key": "key2022021419540552200_frg6",
+            "unstructured": "Davies, A.R. and Ware, J.E. Jr. (1981), Measuring Health Perceptions in the Health Insurance Experiment, The Rand Corporation, Santa Monica, CA."
+          },
+          {
+            "key": "key2022021419540552200_frg7",
+            "unstructured": "Derogatis, L.R. (1980), The Derogatis Stress Profile DSP®, Clinical Psychometric Research, Baltimore, MD."
+          },
+          {
+            "key": "key2022021419540552200_frg8",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Deutsch, C.J. (1985), “A survey of therapists' personal problems and treatment”, Professional Psychology: Research and Practice, Vol. 16 No. 2, pp. 305‐15.",
+            "DOI": "10.1037/0735-7028.16.2.305"
+          },
+          {
+            "key": "key2022021419540552200_frg9",
+            "unstructured": "Fabrizi, M.S. and Pollio, H.R. (1987), “A naturalistic study of humorous activity in a third, seventh, and eleventh grade classroom”, Merrill‐Palmer Quarterly, Vol. 33 No. 1, pp. 107‐28."
+          },
+          {
+            "key": "key2022021419540552200_frg10",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Folkman, S., Lazarus, R.S., Dunkel‐Schetter, C., DeLongis, A. and Gruen, R.J. (1986), “Dynamics of a stressful encounter: cognitive appraisal, coping, and encounter outcomes”, Journal of Personality and Social Psychology, Vol. 50 No. 5, pp. 992‐1003.",
+            "DOI": "10.1037/0022-3514.50.5.992"
+          },
+          {
+            "key": "key2022021419540552200_frg11",
+            "unstructured": "Fry, W.F. (1977), “The respiratory components of mirthful laughter”, Journal of Biological Psychology, Vol. 19 No. 2, pp. 39‐50."
+          },
+          {
+            "key": "key2022021419540552200_frg12",
+            "unstructured": "Greenberg, J. (1987), Comprehensive Stress Management, William C. Brown, Dubuque, IA."
+          },
+          {
+            "key": "key2022021419540552200_frg13",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Janes, L.M. and Olson, J.M. (2000), “Jeer pressure: the behavioral effects of observing ridicule of others”, Personality and Social Psychology Bulletin, Vol. 26 No. 4, pp. 474‐85.",
+            "DOI": "10.1177/0146167200266006"
+          },
+          {
+            "key": "key2022021419540552200_frg14",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Klapp, O.E. (1949), “The fool as a social type”, American Journal of Sociology, Vol. 55 No. 2, pp. 157‐62.",
+            "DOI": "10.1086/220485"
+          },
+          {
+            "key": "key2022021419540552200_frg15",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Kuiper, N.A., Martin, R.A. and Olinger, L.J. (1993), “Coping humour, stress, and cognitive appraisals”, Canadian Journal of Behavioural Science, Vol. 25 No. 1, pp. 81‐96.",
+            "DOI": "10.1037/h0078791"
+          },
+          {
+            "key": "key2022021419540552200_frg16",
+            "unstructured": "Langan‐Fox, J. (2001), “Women's careers and occupational stress”, in Cooper, C.L. and Robertson, I.T. (Eds), Well‐Being in Organizations, John Wiley & Sons, Chichester, pp. 177‐208."
+          },
+          {
+            "key": "key2022021419540552200_frg17",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Lefcourt, H.M., Davidson‐Katz, K. and Kueneman, K. (1990), “Humor and immune‐system functioning”, Humor, Vol. 3 No. 3, pp. 305‐21.",
+            "DOI": "10.1515/humr.1990.3.3.305"
+          },
+          {
+            "key": "key2022021419540552200_frg18",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Lin, C., Standing, C. and Liu, Y.C. (2008), “A model to develop effective virtual teams”, Decision Support Systems, Vol. 45 No. 4, pp. 1031‐45.",
+            "DOI": "10.1016/j.dss.2008.04.002"
+          },
+          {
+            "key": "key2022021419540552200_frg19",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Maslach, C. and Jackson, S.E. (1981), “The measurement of experienced burnout”, Journal of Occupational Behavior, Vol. 2 No. 2, pp. 99‐113.",
+            "DOI": "10.1002/job.4030020205"
+          },
+          {
+            "key": "key2022021419540552200_frg20",
+            "doi-asserted-by": "crossref",
+            "unstructured": "O'Quin, K. and Aronoff, J. (1981), “Humor as a technique of social influence”, Social Psychology Quarterly, Vol. 44 No. 4, pp. 349‐57.",
+            "DOI": "10.2307/3033903"
+          },
+          {
+            "key": "key2022021419540552200_frg21",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Rizzo, J.R., House, R.J. and Litzman, S.I. (1970), “Role conflict and ambiguity in complex organizations”, Administrative Science Quarterly, Vol. 15 No. 2, pp. 150‐63.",
+            "DOI": "10.2307/2391486"
+          },
+          {
+            "key": "key2022021419540552200_frg22",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Rosenthal, R. (1979), “The ‘file drawer problem’ and tolerance for null results”, Psychological Bulletin, Vol. 86 No. 3, pp. 638‐41.",
+            "DOI": "10.1037/0033-2909.86.3.638"
+          },
+          {
+            "key": "key2022021419540552200_frg23",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Wolfgang, A.P. (1988), “The health professions stress inventory”, Psychological Reports, Vol. 62 No. 1, pp. 220‐2.",
+            "DOI": "10.2466/pr0.1988.62.1.220"
+          },
+          {
+            "key": "key2022021419540552200_frg24",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Zillman, D. (1983), “Disparagement humor”, in McGhee, P.E. and Goldstein, J.H. (Eds), Handbook of Humor Research, Vol. 1, Springer, New York, NY, pp. 85‐108).",
+            "DOI": "10.1007/978-1-4612-5572-7_5"
+          },
+          {
+            "key": "key2022021419540552200_frg25",
+            "unstructured": "Ziv, A. (1984), Personality and Sense of Humor, Springer, New York, NY."
+          }
+        ],
+        "container-title": [
+          "Journal of Managerial Psychology"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "http://www.emeraldinsight.com/doi/full-xml/10.1108/02683941211199554",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.emerald.com/insight/content/doi/10.1108/02683941211199554/full/xml",
+            "content-type": "application/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.emerald.com/insight/content/doi/10.1108/02683941211199554/full/html",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2025,
+              7,
+              24
+            ]
+          ],
+          "date-time": "2025-07-24T23:54:41Z",
+          "timestamp": 1753401281000
+        },
+        "score": 47.269806,
+        "resource": {
+          "primary": {
+            "URL": "http://www.emerald.com/jmp/article/27/2/155-190/233050"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2012,
+              2,
+              10
+            ]
+          ]
+        },
+        "references-count": 205,
+        "journal-issue": {
+          "issue": "2",
+          "published-print": {
+            "date-parts": [
+              [
+                2012,
+                2,
+                10
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "10.1108/02683941211199554"
+        ],
+        "URL": "https://doi.org/10.1108/02683941211199554",
+        "ISSN": [
+          "0268-3946"
+        ],
+        "issn-type": [
+          {
+            "value": "0268-3946",
+            "type": "print"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2012,
+              2,
+              10
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 2,
+    "query": {
+      "start-index": 0,
+      "search-terms": "Mesmer-Magnus workplace humor meta-analysis"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "38351806"
+    ],
+    "38351806": {
+      "uid": "38351806",
+      "pubdate": "2024 Feb 14",
+      "epubdate": "2024 Feb 14",
+      "source": "Proc Biol Sci",
+      "authors": [
+        {
+          "name": "Laumer IB",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Winkler SL",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Rossano F",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Cartmill EA",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Cartmill EA",
+      "title": "Spontaneous playful teasing in four great ape species.",
+      "sorttitle": "spontaneous playful teasing in four great ape species",
+      "volume": "291",
+      "issue": "2016",
+      "pages": "20232345",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "101245157",
+      "issn": "0962-8452",
+      "essn": "1471-2954",
+      "pubtype": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "38351806"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC10864999"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC10864999;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1098/rspb.2023.2345"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "medline",
+          "date": "2024/02/15 06:43"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2024/02/14 06:43"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2024/02/14 03:10"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2024/02/14 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 70,
+      "fulljournalname": "Proceedings. Biological sciences",
+      "elocationid": "doi: 10.1098/rspb.2023.2345",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2024/02/14 00:00",
+      "sortfirstauthor": "Laumer IB",
+      "vernaculartitle": ""
+    }
+  }
+}

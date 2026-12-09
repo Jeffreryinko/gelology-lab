@@ -1,0 +1,274 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "21920973",
+      "19755532"
+    ],
+    "21920973": {
+      "uid": "21920973",
+      "pubdate": "2012 Mar 22",
+      "epubdate": "2011 Sep 14",
+      "source": "Proc Biol Sci",
+      "authors": [
+        {
+          "name": "Dunbar RI",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Baron R",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Frangou A",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Pearce E",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "van Leeuwen EJ",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Stow J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Partridge G",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "MacDonald I",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Barra V",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "van Vugt M",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "van Vugt M",
+      "title": "Social laughter is correlated with an elevated pain threshold.",
+      "sorttitle": "social laughter is correlated with an elevated pain threshold",
+      "volume": "279",
+      "issue": "1731",
+      "pages": "1161-7",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "101245157",
+      "issn": "0962-8452",
+      "essn": "1471-2954",
+      "pubtype": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "21920973"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC3267132"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC3267132;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1098/rspb.2011.1373"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "rspb.2011.1373"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "entrez",
+          "date": "2011/09/17 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2011/09/17 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2012/10/04 06:00"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2013/03/22 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 56,
+      "fulljournalname": "Proceedings. Biological sciences",
+      "elocationid": "doi: 10.1098/rspb.2011.1373",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2012/03/22 00:00",
+      "sortfirstauthor": "Dunbar RI",
+      "vernaculartitle": ""
+    },
+    "19755532": {
+      "uid": "19755532",
+      "pubdate": "2010 Feb 23",
+      "epubdate": "2009 Sep 15",
+      "source": "Biol Lett",
+      "authors": [
+        {
+          "name": "Cohen EE",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Ejsmond-Frey R",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Knight N",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Dunbar RI",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Dunbar RI",
+      "title": "Rowers' high: behavioural synchrony is correlated with elevated pain thresholds.",
+      "sorttitle": "rowers high behavioural synchrony is correlated with elevated pain thresholds",
+      "volume": "6",
+      "issue": "1",
+      "pages": "106-8",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "101247722",
+      "issn": "1744-9561",
+      "essn": "1744-957X",
+      "pubtype": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "19755532"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC2817271"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC2817271;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1098/rsbl.2009.0670"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "rsbl.2009.0670"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "entrez",
+          "date": "2009/09/17 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2009/09/17 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2010/05/01 06:00"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2011/02/23 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 27,
+      "fulljournalname": "Biology letters",
+      "elocationid": "doi: 10.1098/rsbl.2009.0670",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2010/02/23 00:00",
+      "sortfirstauthor": "Cohen EE",
+      "vernaculartitle": ""
+    }
+  }
+}

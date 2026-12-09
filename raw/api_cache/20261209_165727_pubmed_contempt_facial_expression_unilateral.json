@@ -1,0 +1,265 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "40762653",
+      "41576838"
+    ],
+    "40762653": {
+      "uid": "40762653",
+      "pubdate": "2026 Jan-Feb 01",
+      "epubdate": "2025 Aug 5",
+      "source": "J Craniofac Surg",
+      "authors": [
+        {
+          "name": "Raman J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Lehn J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Samuel M",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Besonen C",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Murugan V",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Varman R",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "DiBlasi M",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "DiBlasi M",
+      "title": "Characterization of Snarl Types in Healthy Individuals: Establishing a Comparative Baseline for Nonflaccid Facial Paralysis.",
+      "sorttitle": "characterization of snarl types in healthy individuals establishing a comparative baseline for nonflaccid facial paralysis",
+      "volume": "37",
+      "issue": "1-2",
+      "pages": "244-249",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "9010410",
+      "issn": "1049-2275",
+      "essn": "1536-3732",
+      "pubtype": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "40762653"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1097/SCS.0000000000011753"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "00001665-202601000-00052"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2025/03/24 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2025/07/08 00:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2026/11/09 11:43"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2025/08/05 12:35"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2025/08/05 11:03"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "The Journal of craniofacial surgery",
+      "elocationid": "doi: 10.1097/SCS.0000000000011753",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2026/01/01 00:00",
+      "sortfirstauthor": "Raman J",
+      "vernaculartitle": ""
+    },
+    "41576838": {
+      "uid": "41576838",
+      "pubdate": "2026 Mar",
+      "epubdate": "2026 Jan 22",
+      "source": "Epilepsy Behav",
+      "authors": [
+        {
+          "name": "Amlerova J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Pytelova V",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Angelucci F",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Andel R",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Hort J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Javurkova A",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Marusic P",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Marusic P",
+      "title": "Emotion recognition deficits in temporal lobe epilepsy are non-lateralized and independent of surgery.",
+      "sorttitle": "emotion recognition deficits in temporal lobe epilepsy are non lateralized and independent of surgery",
+      "volume": "176",
+      "issue": "",
+      "pages": "110906",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "100892858",
+      "issn": "1525-5050",
+      "essn": "1525-5069",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "41576838"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.yebeh.2026.110906"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S1525-5050(26)00027-2"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2025/11/02 00:00"
+        },
+        {
+          "pubstatus": "revised",
+          "date": "2026/01/13 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2026/01/14 00:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2026/02/15 00:31"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2026/01/24 00:32"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2026/01/23 18:09"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Epilepsy & behavior : E&B",
+      "elocationid": "doi: 10.1016/j.yebeh.2026.110906",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2026/03/01 00:00",
+      "sortfirstauthor": "Amlerova J",
+      "vernaculartitle": ""
+    }
+  }
+}

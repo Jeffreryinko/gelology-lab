@@ -1,0 +1,572 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "42696821",
+      "22012411",
+      "34914482",
+      "21668102",
+      "41343369"
+    ],
+    "42696821": {
+      "uid": "42696821",
+      "pubdate": "2026 Oct",
+      "epubdate": "2026 Sep 4",
+      "source": "Res Dev Disabil",
+      "authors": [
+        {
+          "name": "Debraise M",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Mathy F",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Mathy F",
+      "title": "Understanding positive affect in Angelman syndrome: Smiling and laughter across comparison groups.",
+      "sorttitle": "understanding positive affect in angelman syndrome smiling and laughter across comparison groups",
+      "volume": "177",
+      "issue": "",
+      "pages": "105368",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "8709782",
+      "issn": "0891-4222",
+      "essn": "1873-3379",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "42696821"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.ridd.2026.105368"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0891-4222(26)00163-0"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2025/12/29 00:00"
+        },
+        {
+          "pubstatus": "revised",
+          "date": "2026/07/10 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2026/08/24 00:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2026/10/05 23:29"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2026/09/04 23:36"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2026/09/04 18:01"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Research in developmental disabilities",
+      "elocationid": "doi: 10.1016/j.ridd.2026.105368",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2026/10/01 00:00",
+      "sortfirstauthor": "Debraise M",
+      "vernaculartitle": ""
+    },
+    "22012411": {
+      "uid": "22012411",
+      "pubdate": "2012 Jun",
+      "epubdate": "",
+      "source": "Cerebellum",
+      "authors": [
+        {
+          "name": "Frank B",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Propson B",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Göricke S",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Jacobi H",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Wild B",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Timmann D",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Timmann D",
+      "title": "Humor and laughter in patients with cerebellar degeneration.",
+      "sorttitle": "humor and laughter in patients with cerebellar degeneration",
+      "volume": "11",
+      "issue": "2",
+      "pages": "564-73",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "101089443",
+      "issn": "1473-4222",
+      "essn": "1473-4230",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "4",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "22012411"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1007/s12311-011-0320-z"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "entrez",
+          "date": "2011/10/21 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2011/10/21 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2012/09/20 06:00"
+        }
+      ],
+      "references": [
+        {
+          "refsource": "Cerebellum. 2012 Jun;11(2):574",
+          "reftype": "Erratum in",
+          "pmid": "",
+          "note": ""
+        }
+      ],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Cerebellum (London, England)",
+      "elocationid": "doi: 10.1007/s12311-011-0320-z",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2012/06/01 00:00",
+      "sortfirstauthor": "Frank B",
+      "vernaculartitle": ""
+    },
+    "34914482": {
+      "uid": "34914482",
+      "pubdate": "2021 Nov",
+      "epubdate": "",
+      "source": "Health Psychol",
+      "authors": [
+        {
+          "name": "Monin JK",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Feeney BC",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Tomlinson J",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Levy B",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Clark MS",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Duker A",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Gruber J",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Gruber J",
+      "title": "Laughter and short-term blood pressure reactivity in middle-aged and older adult spousal support interactions.",
+      "sorttitle": "laughter and short term blood pressure reactivity in middle aged and older adult spousal support interactions",
+      "volume": "40",
+      "issue": "11",
+      "pages": "764-773",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "8211523",
+      "issn": "0278-6133",
+      "essn": "1930-7810",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "4",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "34914482"
+        },
+        {
+          "idtype": "mid",
+          "idtypen": 8,
+          "value": "NIHMS1853965"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC9791938"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC9791938;manuscript-id: NIHMS1853965;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1037/hea0001136"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "2022-14136-003"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "entrez",
+          "date": "2021/12/16 17:15"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2021/12/17 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2021/12/21 06:00"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2022/12/26 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 37,
+      "fulljournalname": "Health psychology : official journal of the Division of Health Psychology, American Psychological Association",
+      "elocationid": "doi: 10.1037/hea0001136",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2021/11/01 00:00",
+      "sortfirstauthor": "Monin JK",
+      "vernaculartitle": ""
+    },
+    "21668102": {
+      "uid": "21668102",
+      "pubdate": "2011 Jun",
+      "epubdate": "",
+      "source": "Emotion",
+      "authors": [
+        {
+          "name": "Beermann U",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Ruch W",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Ruch W",
+      "title": "Can people really \"laugh at themselves?\"--experimental and correlational evidence.",
+      "sorttitle": "can people really laugh at themselves experimental and correlational evidence",
+      "volume": "11",
+      "issue": "3",
+      "pages": "492-501",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "101125678",
+      "issn": "1528-3542",
+      "essn": "1931-1516",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "4",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "21668102"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1037/a0023444"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "2011-11794-003"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "entrez",
+          "date": "2011/06/15 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2011/06/15 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2011/11/01 06:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Emotion (Washington, D.C.)",
+      "elocationid": "doi: 10.1037/a0023444",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2011/06/01 00:00",
+      "sortfirstauthor": "Beermann U",
+      "vernaculartitle": ""
+    },
+    "41343369": {
+      "uid": "41343369",
+      "pubdate": "2026 Dec",
+      "epubdate": "2025 Dec 4",
+      "source": "Psychol Addict Behav",
+      "authors": [
+        {
+          "name": "Echeverri CC",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Creswell KG",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Wright AGC",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Wright AGC",
+      "title": "Drinking motives and alcohol's acute effects in a social laboratory setting.",
+      "sorttitle": "drinking motives and alcohol s acute effects in a social laboratory setting",
+      "volume": "40",
+      "issue": "8",
+      "pages": "871-884",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "8802734",
+      "issn": "0893-164X",
+      "essn": "1939-1501",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "41343369"
+        },
+        {
+          "idtype": "mid",
+          "idtypen": 8,
+          "value": "NIHMS2118944"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC12695015"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC12695015;manuscript-id: NIHMS2118944;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1037/adb0001112"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "2026-98817-001"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "medline",
+          "date": "2026/12/06 17:34"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2025/12/04 19:37"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2025/12/04 13:23"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2025/12/11 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 62,
+      "fulljournalname": "Psychology of addictive behaviors : journal of the Society of Psychologists in Addictive Behaviors",
+      "elocationid": "doi: 10.1037/adb0001112",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2026/12/01 00:00",
+      "sortfirstauthor": "Echeverri CC",
+      "vernaculartitle": ""
+    }
+  }
+}

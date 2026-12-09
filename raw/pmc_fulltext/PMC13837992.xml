@@ -1,0 +1,806 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="cogs70290" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Cogn Sci</journal-id><journal-id journal-id-type="iso-abbrev">Cogn Sci</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">7708195</journal-id><journal-id journal-id-type="publisher-id">COGS</journal-id><journal-title-group><journal-title>Cognitive Science</journal-title></journal-title-group><issn pub-type="ppub">0364-0213</issn><issn pub-type="epub">1551-6709</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13837992</article-id><article-id pub-id-type="pmcid-ver">PMC13837992.1</article-id><article-id pub-id-type="pmcaid">13837992</article-id><article-id pub-id-type="pmcaiid">13837992</article-id><article-id pub-id-type="pmid">43138024</article-id><article-id pub-id-type="doi">10.1111/cogs.70290</article-id><article-id pub-id-type="publisher-id">COGS70290</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Regular Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Regular Article</subject></subj-group></article-categories><title-group><article-title>A Funny Companion: Distinct Neural Responses to AI‐ Versus Human‐Attributed Humor</article-title><alt-title alt-title-type="left-running-head">X. Rao, H. Wu, Z. G. Cai</alt-title></title-group><contrib-group><contrib id="cogs70290-cr-0001" contrib-type="author"><name name-style="western"><surname>Rao</surname><given-names initials="X">Xiaohui</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-3848-1510</contrib-id><xref rid="cogs70290-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cogs70290-cr-0002" contrib-type="author"><name name-style="western"><surname>Wu</surname><given-names initials="H">Hanlin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-4476-051X</contrib-id><xref rid="cogs70290-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cogs70290-cr-0003" contrib-type="author" corresp="yes"><name name-style="western"><surname>Cai</surname><given-names initials="ZG">Zhenguang G.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4097-6038</contrib-id><xref rid="cogs70290-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="cogs70290-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>zhenguangcai@cuhk.edu.hk</email></address></contrib></contrib-group><aff id="cogs70290-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Linguistics and Modern Languages</named-content>
+<institution>The Chinese University of Hong Kong</institution>
+</aff><aff id="cogs70290-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Brain and Mind Institute</named-content>
+<institution>The Chinese University of Hong Kong</institution>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>Correspondence should be sent to Zhenguang G. Cai, Department of Linguistics and Modern Languages, The Chinese University of Hong Kong, Leung Kau Kui Building, Shatin, N.T., Hong Kong, China. E‐mail: <email>zhenguangcai@cuhk.edu.hk</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>04</day><month>12</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2026</year></pub-date><volume>50</volume><issue seq="40">12</issue><issue-id pub-id-type="pmc-issue-id">526538</issue-id><issue-id pub-id-type="doi">10.1111/cogs.v50.12</issue-id><elocation-id>e70290</elocation-id><history><date date-type="rev-recd"><day>07</day><month>5</month><year>2026</year></date><date date-type="received"><day>12</day><month>10</month><year>2025</year></date><date date-type="accepted"><day>16</day><month>11</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>04</day><month>12</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>05</day><month>12</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-05 15:26:42.593"><day>05</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Cognitive Science</italic> published by Wiley Periodicals LLC on behalf of Cognitive Science Society (CSS).</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="COGS-50-e70290.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:COGS-50-e70290.pdf"/><abstract><title>Abstract</title><p>As artificial intelligence (AI) companions become capable of human‐like communication, including telling jokes, understanding how people cognitively and affectively respond to AI‐attributed humor becomes increasingly important. This study used electroencephalography to compare how people process culturally embedded puns versus controls attributed to either an AI agent or a human. In an interaction task, participants guessed punchlines based on joke setups before they were disclosed by the interlocutor. Behavioral analysis revealed that participants rated AI‐ and human‐attributed humor as comparably funny. However, neurophysiological data showed that AI‐attributed humor elicited a reduced and sustained N400 effect compared to human‐attributed humor, suggesting reduced cognitive effort in semantic conflict detection and resolution, or attenuated feedback‐related processing. This was also accompanied by a larger late positive potential (LPP), reflecting intensified late‐stage affective and evaluative processing. This likely reflects a process where the brain reconciles AI's delivery of culturally embedded puns with prior low expectations, leading to intensified affective engagement and interlocutor model updating. Individual differences in social perceptions further influenced neural responses. Higher perceived AI sincerity and trustworthiness were associated with a globally reduced N400, facilitating semantic integration for both humorous and nonhumorous AI language. Additionally, increased AI trustworthiness predicted an enhanced LPP, indicating more intensified updating of the interlocutor model during humor comprehension. These findings indicate that the brain's neural sensitivity to AI‐attributed humor bypasses biases like algorithm aversion. This highlights the brain's adaptation to humor from a novel source and underscores humor's potential for fostering genuine engagement in human−AI social interaction.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="cogs70290-kwd-0001">Human−AI social interaction</kwd><kwd id="cogs70290-kwd-0002">Humor processing</kwd><kwd id="cogs70290-kwd-0003">Cognitive adaptation</kwd><kwd id="cogs70290-kwd-0004">Affective processing</kwd><kwd id="cogs70290-kwd-0005">Language comprehension</kwd><kwd id="cogs70290-kwd-0006">Event‐related potential (ERP)</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>University Grants Committee</institution><institution-id institution-id-type="doi">10.13039/501100001839</institution-id></institution-wrap>
+</funding-source><award-id>14601525</award-id></award-group></funding-group><counts><fig-count count="7"/><table-count count="2"/><page-count count="25"/><word-count count="10679"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:04.12.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="cogs70290-sec-0010"><label>1</label><title>Introduction</title><p>The rise of large language models (LLMs) has marked a leap in artificial intelligence (AI), creating social agents capable of human‐like language communication (e.g., Cai, Duan, Haslett, Wang, &amp; Pickering, <xref rid="cogs70290-bib-0006" ref-type="bibr">2024</xref>). These models are no longer just tools for text generation; they are increasingly integrated into social contexts, serving as psychological chatbots for mental health support (Casu, Triscari, Battiato, Guarnera, &amp; Caponnetto, <xref rid="cogs70290-bib-0011" ref-type="bibr">2024</xref>), virtual tutors in educational settings (García‐Méndez, de Arriba‐Pérez, &amp; Somoza‐López, <xref rid="cogs70290-bib-0026" ref-type="bibr">2024</xref>), reading companions for children (Liu, Liao, Chang, &amp; Lin, <xref rid="cogs70290-bib-0039" ref-type="bibr">2022</xref>), and AI friends (Maples, Cerit, Vishwanath, &amp; Pea, <xref rid="cogs70290-bib-0044" ref-type="bibr">2024</xref>). This integration raises questions about the nature of human−AI social interaction and the cognitive and affective processes at play when humans engage with content traditionally considered the exclusive domain of human expression.</p><p>One of the most complicated forms of human expression is humor. Its comprehension and appreciation are not just about understanding words, requiring the ability to detect and resolve incongruity, social cognition, and the interplay of various individual factors (Canal et al., <xref rid="cogs70290-bib-0009" ref-type="bibr">2019</xref>). Traditionally viewed as a unique human trait and a social glue that fosters cooperation and reduces social distance (Sherman, <xref rid="cogs70290-bib-0066" ref-type="bibr">1988</xref>), humor's landscape is evolving. Notably, AI companions are now capable of generating humor, such as puns (Chen et al., <xref rid="cogs70290-bib-0014" ref-type="bibr">2024</xref>), with some AI‐generated jokes even indistinguishable from those created by humans (Gorenz &amp; Schwarz, <xref rid="cogs70290-bib-0028" ref-type="bibr">2024</xref>; Joshi, <xref rid="cogs70290-bib-0031" ref-type="bibr">2025</xref>). However, the social functions of humor may hinge not only on its quality but also on the perceived source and intent (Martin &amp; Ford, <xref rid="cogs70290-bib-0046" ref-type="bibr">2018</xref>). This leads to a question: when humans encounter high‐quality AI‐attributed humor, does the brain's processing differ based on whether the source is perceived as artificial?</p><p>A challenge for AI companions is <italic toggle="yes">algorithm aversion</italic>, defined as the human tendency to prefer human over algorithmic judgment (Castelo, Bos, &amp; Lehmann, <xref rid="cogs70290-bib-0010" ref-type="bibr">2019</xref>; Mahmud, Islam, Ahmed, &amp; Smolander, <xref rid="cogs70290-bib-0043" ref-type="bibr">2022</xref>). This aversion frequently occurs in social interaction, as it is a domain requiring human traits like personal taste, intuition, and experience (Bower &amp; Steyvers, <xref rid="cogs70290-bib-0004" ref-type="bibr">2021</xref>). The findings from a series of nine studies by Rubin et al. (<xref rid="cogs70290-bib-0062" ref-type="bibr">2025</xref>) illustrate this challenge: responses believed to be AI‐generated were perceived to be less empathetic and supportive, and more affectively negative, than those believed to be human‐generated. This bias is largely driven by knowing the source of the response. For example, Yin, Jia, and Wakslak (<xref rid="cogs70290-bib-0077" ref-type="bibr">2024</xref>) had participants describe a complex personal situation and receive support. When participants did not know who wrote the response, they actually felt “heard” more often by AI than by humans. However, once the source was labeled, the effect reversed, and participants preferred the human responses. While AI produced some effective expressions of empathy, these responses may have been seen as simulated once their AI origin was disclosed. AI models are perceived as lacking a genuine cognitive, affective, or motivational state (Chen, Koegel, Hannon, &amp; Ciriello, <xref rid="cogs70290-bib-0013" ref-type="bibr">2023</xref>; Rao, Wu, &amp; Cai, <xref rid="cogs70290-bib-0057" ref-type="bibr">2026</xref>; Rubin, Arnon, Huppert, &amp; Perry, <xref rid="cogs70290-bib-0061" ref-type="bibr">2024</xref>). They do not share our pain or joy, and their output requires no effort on their part (Li, Folk, Singh, Ungar, &amp; Dunn, <xref rid="cogs70290-bib-0036" ref-type="bibr">2026</xref>; Perry, <xref rid="cogs70290-bib-0053" ref-type="bibr">2023</xref>; Shteynberg et al., <xref rid="cogs70290-bib-0068" ref-type="bibr">2024</xref>). This lack of authentic caring, a key component of human empathy, may be why disclosing AI involvement diminishes the perceived social and emotional benefits of an interaction (Rubin et al., <xref rid="cogs70290-bib-0062" ref-type="bibr">2025</xref>).</p><p>Interestingly, while human−AI interaction requiring empathy suffers from a critical “caring” deficit, this bias is not absolute in the domain of humor. Bower and Steyvers (<xref rid="cogs70290-bib-0004" ref-type="bibr">2021</xref>) found that, when asked to rate jokes and guess their likeliest source, participants rated jokes they thought were human‐generated as the funniest, while those thought to be AI‐generated ranked the lowest; they tended to believe a human‐generated joke to be AI‐generated when the joke was low in quality. However, when joke sources were disclosed, this aversion disappeared: identical jokes received similar funniness ratings regardless of whether they were labeled as human‐ or AI‐created. This indicates that even if there is an aversion toward AI in this domain, it can be overcome when people encounter counterevidence such as well‐received jokes framed as AI‐created (Bower &amp; Steyvers, <xref rid="cogs70290-bib-0004" ref-type="bibr">2021</xref>). Furthermore, people's appreciation for AI‐generated humor increases with repeated exposure (Joshi, <xref rid="cogs70290-bib-0031" ref-type="bibr">2025</xref>), indicating that evaluations of AI‐generated humor are malleable. One possible reason for such malleability is that biases against AI can be countered by evidence of its competence (Bower &amp; Steyvers, <xref rid="cogs70290-bib-0004" ref-type="bibr">2021</xref>). Additionally, humor appreciation may be driven more by the cognitive surprise of the joke's resolution (Suls, <xref rid="cogs70290-bib-0070" ref-type="bibr">1972</xref>) than by an empathetic bond with the source. Consequently, humor may be a domain where AI can achieve social success, offering a pathway to mitigate algorithm aversion and reduce social distance between AI companions and humans.</p><p>Early research found that machine joke‐telling differs from human joke‐telling on two key dimensions: joke quality and perceived sociability. Binsted and Ritchie (<xref rid="cogs70290-bib-0003" ref-type="bibr">1994</xref>) found that jokes produced by AI of the time were rated low in humorous quality by schoolchildren. Concurrently, Morkes, Kernal, and Nass (<xref rid="cogs70290-bib-0050" ref-type="bibr">1999</xref>) reported that people felt less sociable and experienced less mirth in response to humor when interacting with a computer than when communicating with another human via a computer, suggesting that low machine sociability hindered effective joke‐telling. However, as AI has evolved into a more advanced social agent, a shift accelerated by the emergence of LLMs, recent studies indicate that the gap between human and machine joke‐telling is narrowing. Avetisyan, Safikhani, and Broneske (<xref rid="cogs70290-bib-0001" ref-type="bibr">2023</xref>) demonstrated AI's capacity to generate humorous and novel content. This is further supported by Gorenz and Schwarz (<xref rid="cogs70290-bib-0028" ref-type="bibr">2024</xref>), who found that jokes generated by ChatGPT 3.5 were rated as humorous as (and sometimes even more humorous than) human‐generated jokes in a masked evaluation. Similarly, Joshi (<xref rid="cogs70290-bib-0031" ref-type="bibr">2025</xref>) reported that participants struggled to differentiate between human‐ and AI‐generated jokes.</p><p>Despite the development of LLM‐powered AI in generating humorous content, how people cognitively and affectively comprehend AI‐attributed humor compared to human‐attributed one remains unexplored. Suls's (<xref rid="cogs70290-bib-0070" ref-type="bibr">1972</xref>) two‐stage model of humor comprehension, supported by electroencephalography (EEG) studies on human−human interaction (e.g., Canal et al., <xref rid="cogs70290-bib-0009" ref-type="bibr">2019</xref>), provides a useful framework. The first stage is related to incongruity detection. Take, for instance, the pun <italic toggle="yes">A bicycle cannot stand on its own because it is two‐tired</italic> (Zheng &amp; Wang, <xref rid="cogs70290-bib-0079" ref-type="bibr">2023</xref>). Comprehenders simultaneously activate the pun's literal meaning, which is congruent with the bicycle's two wheels, and its homophonic counterpart, “too tired.” This second meaning, though literally incongruous for an inanimate object, humorously applies a human state to the bicycle. The second stage involves semantic conflict resolution, which integrates cognitive, affective, and evaluative components. The cognitive process involves incongruity resolution and integration (Ku, Feng, Chan, Wu, &amp; Chen, <xref rid="cogs70290-bib-0033" ref-type="bibr">2017</xref>; Shibata et al., <xref rid="cogs70290-bib-0067" ref-type="bibr">2017</xref>). This is followed by affective and evaluative processes whereby comprehenders experience mirth and form a subjective appraisal of the joke's delivery (Chang, Ku, &amp; Chen, <xref rid="cogs70290-bib-0012" ref-type="bibr">2018</xref>; Du et al., <xref rid="cogs70290-bib-0019" ref-type="bibr">2013</xref>; Ku et al., <xref rid="cogs70290-bib-0033" ref-type="bibr">2017</xref>).</p><p>Building on this framework, the present study targets a specific type of humor: homophonic/character‐substitution puns in Chinese (Feng, Chan, &amp; Chen, <xref rid="cogs70290-bib-0021" ref-type="bibr">2014</xref>; Li, Wang, Liu, Liu, &amp; Wang, <xref rid="cogs70290-bib-0037" ref-type="bibr">2025</xref>). These puns are operationally defined by the necessary features of phonological similarity and orthographic substitution and often include the optional feature of relying on idiomatic expressions and/or internet slang (see the Methods section for examples). Comprehending this specific humor type requires a sequence of cognitive processes. First, comprehenders need to detect phonological/orthographic ambiguity and activate competing lexical candidates; this process is usually indexed by the N400, a negative‐going event‐related potential (ERP) component that peaks around 400 ms post‐stimulus. The N400 is sensitive to predictability and semantic congruence (Kutas &amp; Federmeier, <xref rid="cogs70290-bib-0035" ref-type="bibr">2011</xref>), reflecting the brain's initial response to the semantic incongruity within the pun (Coulson &amp; Kutas, <xref rid="cogs70290-bib-0015" ref-type="bibr">2001</xref>; Ku et al., <xref rid="cogs70290-bib-0033" ref-type="bibr">2017</xref>). Second, comprehenders need to retrieve the relevant idiom or slang form to resolve the intended expression, and reinterpret the setup to integrate competing interpretations; such semantic conflict resolution is often associated with the P600, a positive‐going wave reflecting late‐stage reanalysis (Mayerhofer &amp; Schacht, <xref rid="cogs70290-bib-0048" ref-type="bibr">2015</xref>). While this stage is often indexed by the P600, some studies have observed a sustained N400. The prolonged negativity is thought to reflect extended semantic conflict processing, during which the brain continues to recruit cognitive resources to integrate competing interpretations (Coulson &amp; Kutas, <xref rid="cogs70290-bib-0015" ref-type="bibr">2001</xref>; Mayerhofer &amp; Schacht, <xref rid="cogs70290-bib-0048" ref-type="bibr">2015</xref>). Finally, as comprehenders successfully integrate competing interpretations (e.g., resolving the incongruity created by character substitution in a Chinese pun), the resulting affective and evaluative processing during humor appreciation is typically reflected by the late positive potential (LPP; Chang et al., <xref rid="cogs70290-bib-0012" ref-type="bibr">2018</xref>; Du et al., <xref rid="cogs70290-bib-0019" ref-type="bibr">2013</xref>; Ku et al., <xref rid="cogs70290-bib-0033" ref-type="bibr">2017</xref>).</p><p>Importantly, humor comprehension is likely influenced by expectations about the joke‐teller. Johnson and Mistry (<xref rid="cogs70290-bib-0030" ref-type="bibr">2013</xref>) found that, when a joke was attributed to a named comedian, prior exposure to that individual primed an expectation of humor, which enhanced subsequent humor ratings compared to jokes attributed to noncomedians. This aligns with the theory of interlocutor modeling, where people construct a model of their conversation partner to adjust their language production (Cai, Sun, &amp; Zhao, <xref rid="cogs70290-bib-0008" ref-type="bibr">2021</xref>; Shen &amp; Wang, <xref rid="cogs70290-bib-0065" ref-type="bibr">2023</xref>; Zhang &amp; Cai, <xref rid="cogs70290-bib-0078" ref-type="bibr">2026</xref>) and comprehension (Cai, <xref rid="cogs70290-bib-0005" ref-type="bibr">2022</xref>; Cai et al., <xref rid="cogs70290-bib-0007" ref-type="bibr">2017</xref>; Wu &amp; Cai, <xref rid="cogs70290-bib-0073" ref-type="bibr">2026</xref>; Wu, Duan, &amp; Cai, <xref rid="cogs70290-bib-0075" ref-type="bibr">2024</xref>). Interlocutor modeling, or the integration of the speaker identity into language comprehension, may be relevant for human−AI interaction. Rao, Wu, and Cai (<xref rid="cogs70290-bib-0058" ref-type="bibr">2025</xref>) found that people processed AI‐attributed semantic and syntactic anomalies differently from those attributed to humans. This difference appears to stem from the perception that AI excels at grammatical competence but is prone to semantic hallucination. Consequently, readers exhibited a reduced N400 effect for semantic anomalies and an enhanced P600 effect for syntactic anomalies in texts believed to be AI‐generated. These findings suggest that the human brain engages distinct expectations when processing language produced by AI. Extending this insight, it is plausible that humor comprehension involving an AI agent also recruits unique cognitive pathways. Understanding these neural distinctions is essential for designing AI companions capable of fostering meaningful human connection.</p><p>To move beyond subjective funniness ratings, which are susceptible to reporting biases (Silvia, Greengross, Cotter, Christensen, &amp; Gredlein, <xref rid="cogs70290-bib-0069" ref-type="bibr">2021</xref>; Suls, <xref rid="cogs70290-bib-0071" ref-type="bibr">1983</xref>), our study utilizes EEG to examine the cognitive and affective processes when comprehending AI‐ versus human‐attributed humor. Based on the established two‐stage model of humor processing (Suls, <xref rid="cogs70290-bib-0070" ref-type="bibr">1972</xref>) and the theory of interlocutor modeling (Cai et al., <xref rid="cogs70290-bib-0007" ref-type="bibr">2017</xref>; Wu &amp; Cai, <xref rid="cogs70290-bib-0073" ref-type="bibr">2026</xref>; Wu et al., <xref rid="cogs70290-bib-0075" ref-type="bibr">2024</xref>), we hypothesize that the brain's cognitive responses to humor will differ depending on whether the joke is attributed to humans or AI. In particular, recent research shows that people's expectations of AI capabilities, such as its propensity for semantic hallucination (Maynez, Narayan, Bohnet, &amp; McDonald, <xref rid="cogs70290-bib-0049" ref-type="bibr">2020</xref>; Rawte et al., <xref rid="cogs70290-bib-0059" ref-type="bibr">2023</xref>) and syntactic proficiency, modulate their language processing (Rao et al., <xref rid="cogs70290-bib-0058" ref-type="bibr">2025</xref>). Applying these findings to humor, we predict that people are less sensitive to semantic incongruity in AI‐attributed humor, given that they may have lower expectations for AI's semantic and logical consistency (Rao et al., <xref rid="cogs70290-bib-0058" ref-type="bibr">2025</xref>) or for its competence in generating humor with complex culturally embedded puns, leading to a smaller N400 for AI‐attributed humor compared to human‐attributed humor. We also predict that people exert less cognitive effort during conflict resolution, indexed by a smaller P600 or an attenuated long‐lasting N400 in response to AI humor than to human humor, as people may not be as engaged in fully processing the joke's intended meaning when they know it comes from a nonsentient AI. We anticipate that the LPP, a marker of late‐stage affective and evaluative processing, will be larger for AI‐attributed humor, as the brain may reconcile AI's successful delivery of these puns with its prior low expectations of the agent. Finally, we explore whether people's social perceptions of AI, such as perceived trustworthiness (Flanagin &amp; Metzger, <xref rid="cogs70290-bib-0024" ref-type="bibr">2003</xref>) and sincerity (Liu &amp; Sundar, <xref rid="cogs70290-bib-0038" ref-type="bibr">2018</xref>), modulate these neural responses.</p></sec><sec id="cogs70290-sec-0020"><label>2</label><title>Methods</title><sec id="cogs70290-sec-0030"><label>2.1</label><title>Participants</title><p>Sixty‐four neurologically healthy, native Mandarin speakers (28 males; mean age 23.0 years, range 18–35) were initially recruited. Seven participants were excluded from data analyses: one for failing the manipulation check and six due to excessive EEG artifacts (see Sections <xref rid="cogs70290-sec-0050" ref-type="sec">2.3</xref> and <xref rid="cogs70290-sec-0090" ref-type="sec">2.4</xref> for details). This resulted in a final sample of 57 participants (25 males; mean age 22.6 years, range 18–35). All participants gave informed written consent before participation. The study protocol was approved by the Joint Chinese University of Hong Kong‐New Territories East Cluster Clinical Research Ethics Committee.</p></sec><sec id="cogs70290-sec-0040"><label>2.2</label><title>Design and materials</title><p>We adopted a 2 (Stimulus: humor vs. control) × 2 (Attribution: AI vs. human) factorial design. Stimulus was manipulated within both participants and items, while Attribution was manipulated between participants and within items.</p><p>Ninety Mandarin homophonic/character‐substitution puns were developed for the humor condition. These were either sourced from online sources and books or adapted from prior research (e.g., Feng et al., <xref rid="cogs70290-bib-0021" ref-type="bibr">2014</xref>; Li et al., <xref rid="cogs70290-bib-0037" ref-type="bibr">2025</xref>). Each stimulus followed a question‐and‐answer format: a setup and a punchline. This design is similar to that of some English homophonic puns where a word in the setup primes the reinterpretation of the punchline; for instance, a setup asking why a knight stays awake triggers the substituted punchline, “to enjoy the night life.” Similarly, our stimuli utilized Mandarin phonological similarity and orthographic substitution to trigger incongruity. The setups contained 10–17 characters, and punchlines containing exactly four characters. As shown in Table <xref rid="cogs70290-tbl-0001" ref-type="table">1</xref>, the punchline is a well‐known idiom (e.g., 归心似箭, <italic toggle="yes">gui<sub>1</sub>xin<sub>1</sub>si<sub>4</sub>jian<sub>4</sub>
+</italic>, meaning “yearning to return home immediately”). In the control condition, the setup leads to this standard idiomatic meaning. However, in the humor condition, the setup introduces a phonological bias; for instance, by mentioning a “turtle” (乌龟, <italic toggle="yes">wu<sub>1</sub>gui<sub>1</sub>
+</italic>), the setup forces the reader to reinterpret the first character of the idiom (归, <italic toggle="yes">gui<sub>1</sub>
+</italic>, return) as its homophone (龟, <italic toggle="yes">gui<sub>1</sub>
+</italic>, turtle). This transforms the idiom's meaning into a literal, absurd statement: “The heart of a turtle is shaped like an arrow.” This design requires comprehenders to detect the phonological/orthographic ambiguity, activate competing lexical candidates, retrieve a relevant idiom or slang form, and reinterpret the setup to integrate the competing interpretations. We excluded aggressive and dark humors from the materials, reducing the elicited negative connotations and emotions. In a pretest, 100 puns were rated by 20 participants who were not involved in the main experiment on a 5‐point Likert scale regarding the extent to which they thought a pun was comprehensible and funny (1: not at all; 5: very much). Puns with an average rating below 3 in either comprehensibility (<italic toggle="yes">How comprehensible is the joke?</italic>) or funniness (<italic toggle="yes">How funny is the joke?</italic>) were discarded. We selected 90 puns for the experiment (see Table <xref rid="cogs70290-tbl-0001" ref-type="table">1</xref> for example), with an average rating of 4.26 (<italic toggle="yes">SD</italic> = 0.45) for comprehensibility and an average of 3.69 for funniness (<italic toggle="yes">SD</italic> = 0.37).</p><table-wrap position="float" id="cogs70290-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Examples of the experimental materials</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Stimulus</th><th align="left" rowspan="1" colspan="1">Setup sentence</th><th align="left" rowspan="1" colspan="1">Punchline</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Humor</td><td align="left" rowspan="1" colspan="1">
+<p>乌龟 的 心 是 弓箭 形状 的。</p>
+<p>
+<italic toggle="yes">Wu<sub>1</sub>gui<sub>1</sub> de xin<sub>1</sub> shi<sub>4</sub> gong<sub>1</sub>jian<sub>4</sub> xing<sub>2</sub>zhuang<sub>4</sub> de</italic>.</p>
+<p>The heart of a turtle is shaped like an arrow.</p>
+</td><td align="left" rowspan="1" colspan="1">
+<p>归心似箭</p>
+<p>
+<italic toggle="yes">gui<sub>1</sub>xin<sub>1</sub>si<sub>4</sub>jian<sub>4</sub>
+</italic>
+</p>
+<p>yearn to return home immediately</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Control</td><td align="left" rowspan="1" colspan="1">
+<p>渴望 回家 的 心 非常 强烈。</p>
+<p>
+<italic toggle="yes">Ke<sub>3</sub>wang<sub>4</sub> hui<sub>2</sub>jia<sub>1</sub> de xin<sub>1</sub> fei<sub>1</sub>chang<sub>2</sub> qiang<sub>2</sub>lie<sub>4</sub>
+</italic>.</p>
+<p>The longing for home is incredibly strong.</p>
+</td><td align="left" rowspan="1" colspan="1">
+<p>归心似箭</p>
+<p>
+<italic toggle="yes">gui<sub>1</sub>xin<sub>1</sub>si<sub>4</sub>jian<sub>4</sub>
+</italic>
+</p>
+<p>yearn to return home immediately</p>
+</td></tr></tbody></table><table-wrap-foot><fn id="cogs70290-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>. 归 (return, <italic toggle="yes">gui</italic>
+<sub>1</sub>) is phonetically identical to 龟 (turtle, <italic toggle="yes">gui</italic>
+<sub>1</sub>). Combined with 心 (heart, <italic toggle="yes">xin<sub>1</sub>
+</italic>) and 似箭 (be like an arrow, <italic toggle="yes">si<sub>4</sub>jian<sub>4</sub>
+</italic>), the expression yields a homophonic alternative meaning that “The heart of a turtle is shaped like an arrow.”</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="cogs70290-sec-0050"><label>2.3</label><title>Procedure</title><sec id="cogs70290-sec-0060"><label>2.3.1</label><title>Questionnaires</title><p>Participants reported their general perceptions of AI chatbots in terms of trustworthiness and sincerity on a 1−7 semantic differential scale (i.e., a type of rating scale that uses bipolar adjectives) based on their previous experience. First, in line with previous studies (e.g., Flanagin &amp; Metzger, <xref rid="cogs70290-bib-0024" ref-type="bibr">2003</xref>; Rheu, Dai, Meng, &amp; Peng, <xref rid="cogs70290-bib-0060" ref-type="bibr">2024</xref>), three items (dishonest to honest, untrustworthy to trustworthy, unreliable to reliable) were used to measure participants’ perceptions of AI chatbots' trustworthiness. Second, three items (insincere to sincere, artificial to genuine, performed to heartfelt) were used to evaluate participants’ perceptions of AI chatbots' sincerity (see also Liu &amp; Sundar, <xref rid="cogs70290-bib-0038" ref-type="bibr">2018</xref>; Rheu et al., <xref rid="cogs70290-bib-0060" ref-type="bibr">2024</xref>). Participants in the AI condition completed these measures before the EEG experiment to capture initial perceptions, while those in the human condition completed them post‐experiment to avoid compromising interaction authenticity.</p></sec><sec id="cogs70290-sec-0070"><label>2.3.2</label><title>EEG experiment</title><p>We employed the Wizard‐of‐Oz method to mitigate the influence of confounding factors (Kelley, <xref rid="cogs70290-bib-0032" ref-type="bibr">1984</xref>): participants were introduced to believe that they were interacting with an AI chatbot or a human peer, which was, in fact, a procedure via E‐Prime 3.0 controlled by the experimenter. Participants, fitted with an EEG cap, were placed in a soundproof booth. They were assigned to either the AI condition or the human condition. Those in the AI condition were informed that they would read jokes told by an AI companion (chatbot), and, to reinforce this, first interacted with the AI companion (i.e., an in‐house interface with GPT‐4 API) in Mandarin Chinese for 3 min. Participants in the human condition, conversely, were told that they would read jokes told by a human peer. As illustrated in Fig. <xref rid="cogs70290-fig-0001" ref-type="fig">1</xref>, a fixation first appeared for 1 s, during which participants were told that their partner was typing; then, a picture of an AI companion or a human appeared, which reinforced participants’ impression of their interlocutor. The human interlocutor shown was either a male or a female to ensure a balanced design. At the same time, a setup sentence “sent by the interlocutor” appeared for 10 s, during which participants needed to guess a four‐character expression based on the joke setup. They were required to press the spacebar as soon as they had formulated a covert guess. After a response or time‐out, the punchline (a four‐character expression in Microsoft YaHei in size 36) would be “disclosed by the interlocutor” and displayed for 3 s at the center of the screen. The punchline was the critical word and the main focus of the EEG analyses. Participants read the punchline and then indicated whether their prior guess was correct, incorrect, or if they had failed to make a guess. They then rated to what extent they thought this joke was funny and comprehensible (on two separate ratings) on a 5‐point Likert scale.</p><fig position="float" fig-type="Fig." id="cogs70290-fig-0001" orientation="portrait"><label>Fig. 1</label><caption><p>The paradigm of the EEG experiment.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="COGS-50-e70290-g001.webp"/></fig></sec><sec id="cogs70290-sec-0080"><label>2.3.3</label><title>Manipulation check for interlocutor</title><p>To check whether participants believed that they were interacting with an AI companion or a person, after the EEG experiment, we asked them to recall and report their belief about the identity of the joke‐teller they had interacted with (Rheu et al., <xref rid="cogs70290-bib-0060" ref-type="bibr">2024</xref>). Sixty‐three participants’ responses aligned with the experimental condition (i.e., they identified their interlocutor as a human or an AI companion as intended), confirming the success of the manipulation; data from one participant in the human condition, who provided an irrelevant response (“a PC”), were excluded from data analyses.</p></sec></sec><sec id="cogs70290-sec-0090"><label>2.4</label><title>EEG recording and preprocessing</title><p>EEG was recorded from participants using 128 active Ag/AgCl electrodes, following an extended 10–20 system and online‐referenced to the left earlobe. Signals were recorded with a g.HIamp amplifier and digitized at 512 Hz, with electrode impedances kept below 30 kΩ. Preprocessing involved customized scripts and the FieldTrip toolbox (Oostenveld, Fries, Maris, &amp; Schoffelen, <xref rid="cogs70290-bib-0051" ref-type="bibr">2011</xref>) in MATLAB. Raw data were bandpass‐filtered (0.1−30 Hz) and re‐referenced to the average of both earlobes (Luck, <xref rid="cogs70290-bib-0041" ref-type="bibr">2014</xref>). For our high‐density EEG data, independent component analysis was applied to the 1–30 Hz filtered data with dimensionality reduction to 30 components to identify and remove ocular artifacts (Ghandeharion &amp; Erfanian, <xref rid="cogs70290-bib-0027" ref-type="bibr">2010</xref>; Winkler, Haufe, &amp; Tangermann, <xref rid="cogs70290-bib-0072" ref-type="bibr">2011</xref>). Data were then epoched from 200 ms before to 1800 ms after critical word onset, with a baseline correction by subtracting the mean amplitude from 200 to 0 ms before critical word onset. Epochs exceeding ±150 µV were excluded (5.59% of trials). Following this procedure, six participants were excluded from subsequent data analyses because more than 30% of their trials contained excessive artifacts. Combined with the one participant who failed the manipulation check, the final sample comprised 57 participants (32 females, 25 males; mean age 22.6 years). In the primary analysis, trials where participants’ guesses matched the punchline (31.26% of trials) were excluded, as the cognitive mechanisms for correctly guessing a punchline (likely involving predictive processing) are different from the incongruity‐related process central to humor comprehension (Suls, <xref rid="cogs70290-bib-0070" ref-type="bibr">1972</xref>). Funniness ratings of the humorous stimuli also varied significantly between correct guesses (<italic toggle="yes">M</italic> = 3.11, <italic toggle="yes">SD</italic> = 1.25) and others (<italic toggle="yes">M</italic> = 3.33, <italic toggle="yes">SD</italic> = 1.32; <italic toggle="yes">t</italic> = −3.52, <italic toggle="yes">p</italic> &lt; .001). Additionally, to evaluate the generalizability of our ERP findings, we conducted a follow‐up robustness check by refitting the linear‐mixed‐effects (LME) models on the full dataset, including trials where participants made incorrect guesses, correct guesses, or no guess at all.</p></sec></sec><sec id="cogs70290-sec-0100"><label>3</label><title>Results</title><sec id="cogs70290-sec-0110"><label>3.1</label><title>Behavioral results</title><p>We first conducted LME modeling on funniness ratings, with Stimulus (control = −0.5, humor = 0.5) and Attribution (human = −0.5, AI = 0.5) as interacting fixed effects. Participant and Item were included as random effects (see Table <xref rid="cogs70290-supinfo-0001" ref-type="">S1</xref> for model structures). For all LME analyses, we used the maximal random‐effect structure justified by the data and determined by forward model comparison (<italic toggle="yes">α</italic> = 0.2, see Matuschek, Kliegl, Vasishth, Baayen, &amp; Bates, <xref rid="cogs70290-bib-0047" ref-type="bibr">2017</xref>). The results showed a significant main effect of Stimulus (<italic toggle="yes">β</italic> = 1.80, <italic toggle="yes">SE</italic> = 0.11, <italic toggle="yes">t</italic> = 16.29, <italic toggle="yes">p &lt; </italic>.001). As shown in Fig. <xref rid="cogs70290-fig-0002" ref-type="fig">2</xref>, humorous stimuli (<italic toggle="yes">M</italic> = 3.33, <italic toggle="yes">SD</italic> = 1.32) were rated as significantly funnier than control stimuli (<italic toggle="yes">M</italic> = 1.54, <italic toggle="yes">SD</italic> = 0.89). The interaction between Stimulus and Attribution was not significant (<italic toggle="yes">β</italic> = 0.36, <italic toggle="yes">SE</italic> = 0.20, <italic toggle="yes">t</italic> = 1.74, <italic toggle="yes">p =</italic> .088), indicating that the Stimulus effects (Humor minus Control) on funniness ratings were comparable across the human (1.63) and AI (1.94) conditions; see Fig. <xref rid="cogs70290-fig-0002" ref-type="fig">2A</xref>.</p><fig position="float" fig-type="Fig." id="cogs70290-fig-0002" orientation="portrait"><label>Fig. 2</label><caption><p>(A) Mean funniness ratings across Stimulus (humor vs. control) and Attribution (human vs. AI); (B) mean comprehensibility ratings across Stimulus and Attribution. Error bars represent ±1 standard error of the mean (SEM).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="COGS-50-e70290-g005.webp"/></fig><p>We also carried out LME modeling on comprehensibility ratings, with Stimulus (control = −0.5, humor = 0.5) and Attribution (human = −0.5, AI = 0.5) as interacting fixed effects. Participant and Item served as random effects (see Table <xref rid="cogs70290-supinfo-0001" ref-type="">S1</xref> for model structures). The results showed no significant main effect of Stimulus (<italic toggle="yes">β</italic> = 0.08, <italic toggle="yes">SE</italic> = 0.07, <italic toggle="yes">t</italic> = 1.11, <italic toggle="yes">p = </italic>.272), indicating that humorous stimuli (<italic toggle="yes">M</italic> = 4.17, <italic toggle="yes">SD</italic> = 1.18) were rated as similarly comprehensible to control stimuli (<italic toggle="yes">M</italic> = 4.04, <italic toggle="yes">SD</italic> = 1.26). Additionally, the interaction between Stimulus and Attribution was not significant (<italic toggle="yes">β</italic> = 0.04, <italic toggle="yes">SE</italic> = 0.11, <italic toggle="yes">t</italic> = 0.34, <italic toggle="yes">p</italic> = .735), suggesting that participants were able to comprehend both humorous and control stimuli well, with no significant differences across the human (0.118) and AI (0.147) conditions (see Fig. <xref rid="cogs70290-fig-0002" ref-type="fig">2B</xref>).</p></sec><sec id="cogs70290-sec-0120"><label>3.2</label><title>Overview of EEG results</title><p>Our analyses of ERP amplitudes focused on two key time windows after critical word onset: 300–900 ms and 1000–1800 ms. These windows were selected based on visual inspection of grand average ERP data (Fig. <xref rid="cogs70290-fig-0003" ref-type="fig">3</xref>) and the established literature on the N400 (e.g., Kutas &amp; Federmeier, <xref rid="cogs70290-bib-0035" ref-type="bibr">2011</xref>) and LPP (e.g., Dennis &amp; Hajcak, <xref rid="cogs70290-bib-0017" ref-type="bibr">2009</xref>; Ku et al., <xref rid="cogs70290-bib-0033" ref-type="bibr">2017</xref>), respectively. The extended 300–900 ms window of the N400 captures the sustained negativity commonly observed in humor processing, reflecting prolonged cognitive effort during semantic conflict detection and resolution (Coulson &amp; Kutas, <xref rid="cogs70290-bib-0015" ref-type="bibr">2001</xref>; Mayerhofer &amp; Schacht, <xref rid="cogs70290-bib-0048" ref-type="bibr">2015</xref>). LME models were applied to the mean amplitudes within these windows for each trial, as LME methods are considered more robust than traditional ANOVA‐based approaches in amplitude analyses (Frömer, Maier, &amp; Abdel Rahman, <xref rid="cogs70290-bib-0025" ref-type="bibr">2018</xref>).</p><fig position="float" fig-type="Fig." id="cogs70290-fig-0003" orientation="portrait"><label>Fig. 3</label><caption><p>(A) Amplitudes of humors and controls; (B) amplitudes of humors and controls in the human and AI conditions.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="COGS-50-e70290-g007.webp"/></fig></sec><sec id="cogs70290-sec-0130"><label>3.3</label><title>Topography analyses</title><p>To investigate the topographical distribution of Stimulus (humor vs. control) effects on ERP amplitudes, we conducted posteriority and laterality analyses following earlier practice (e.g., Martin, Garcia, Potter, Melinger, &amp; Costa, <xref rid="cogs70290-bib-0045" ref-type="bibr">2016</xref>; Wu &amp; Cai, <xref rid="cogs70290-bib-0074" ref-type="bibr">2026b</xref>). Scalp sites were divided into four regions: left‐anterior, right‐anterior, left‐posterior, and right‐posterior, with each region comprising 17 sites (see Table <xref rid="cogs70290-supinfo-0001" ref-type="">S2</xref>). Mean amplitudes were collapsed across all sites within each region.</p><p>For the posteriority analysis, we fit LME models with Stimulus, Attribution, and Posteriority (anterior = −0.5, posterior = 0.5) as interacting fixed effects (see Table <xref rid="cogs70290-supinfo-0001" ref-type="">S3</xref> for model structures). In the 300–900 ms time window, neither the three‐way interaction of Stimulus × Attribution × Posteriority (<italic toggle="yes">β</italic> = −0.71, <italic toggle="yes">SE</italic> = 0.59, <italic toggle="yes">t</italic> = −1.21, <italic toggle="yes">p</italic> = .225) nor the two‐way interaction of Stimulus × Posteriority (<italic toggle="yes">β</italic> = −0.05, <italic toggle="yes">SE</italic> = 0.29, <italic toggle="yes">t</italic> = −0.19, <italic toggle="yes">p</italic> = .853) reached significance. However, in the 1000–1800 ms window, a significant Stimulus × Posteriority interaction emerged (<italic toggle="yes">β</italic> = −1.31, <italic toggle="yes">SE</italic> = 0.40, <italic toggle="yes">t</italic> = −3.30, <italic toggle="yes">p</italic> &lt; .001), indicating differential scalp topographies for the Stimulus effects (Humor minus Control). Subsequent analyses revealed a significant main effect of Stimulus (<italic toggle="yes">β</italic> = 1.27, <italic toggle="yes">SE</italic> = 0.51, <italic toggle="yes">t</italic> = 2.47, <italic toggle="yes">p</italic> = .016) and a significant Stimulus × Attribution interaction over anterior sites (<italic toggle="yes">β</italic> = 2.61, <italic toggle="yes">SE</italic> = 1.10, <italic toggle="yes">t</italic> = 2.36, <italic toggle="yes">p</italic> = .021). The interaction reflected a larger Stimulus effect for AI‐attributed humor (2.48 µV) than for human‐attributed humor (0.04 µV). Conversely, over posterior sites, neither the main effect of Stimulus (<italic toggle="yes">β</italic> = −0.06, <italic toggle="yes">SE</italic> = 0.55, <italic toggle="yes">t</italic> = −0.12, <italic toggle="yes">p</italic> = .907) nor the interaction between Stimulus and Attribution (<italic toggle="yes">β</italic> = 1.68, <italic toggle="yes">SE</italic> = 1.10, <italic toggle="yes">t</italic> = 1.52, <italic toggle="yes">p</italic> = .132) reached significance, suggesting comparable Stimulus effects across AI and human conditions.</p><p>Similarly, a laterality analysis was performed, using LME models with Stimulus, Attribution, and Laterality (right = −0.5, left = 0.5) as interacting fixed effects (see Table <xref rid="cogs70290-supinfo-0001" ref-type="">S3</xref>). In both the 300–900 ms and 1000–1800 ms windows, neither the three‐way interaction of Stimulus × Attribution × Laterality (300−900 ms: <italic toggle="yes">β</italic> = 0.09, <italic toggle="yes">SE</italic> = 0.59, <italic toggle="yes">t</italic> = 0.16, <italic toggle="yes">p</italic> = .874; 1000–1800 ms: <italic toggle="yes">β</italic> = 0.00, <italic toggle="yes">SE</italic> = 0.79, <italic toggle="yes">t</italic> = 0.00, <italic toggle="yes">p</italic> = 1.000) nor the two‐way interaction of Stimulus × Laterality (300−900 ms: <italic toggle="yes">β</italic> = −0.09, <italic toggle="yes">SE</italic> = 0.30, <italic toggle="yes">t</italic> = −0.31, <italic toggle="yes">p</italic> = .759; 1000–1800 ms: <italic toggle="yes">β</italic> = −0.75, <italic toggle="yes">SE</italic> = 0.40, <italic toggle="yes">t</italic> = −1.88, <italic toggle="yes">p</italic> = .060) reached significance.</p><p>Collectively, topography analyses showed that the Stimulus effect was more pronounced over anterior sites than posterior sites in the 1000–1800 ms window, but not the 300–900 ms window, and exhibited no hemispheric asymmetry.</p></sec><sec id="cogs70290-sec-0140"><label>3.4</label><title>Region of interest analyses</title><p>Based on the topography analyses, we selected two distinct ROIs (region of interest) for subsequent amplitude analyses. For the 300–900 ms window, the ROI comprised 49 whole‐brain sites, while for the 1000–1800 ms window, the ROI consisted of 41 anterior sites (see Fig. <xref rid="cogs70290-fig-0004" ref-type="fig">4</xref>). In both cases, instead of collapsing the data within each ROI, we kept the individual channel data. This let us include Channel as a random effect in our LME models, consistent with the methods used by Ryskin et al. (<xref rid="cogs70290-bib-0063" ref-type="bibr">2021</xref>) and Wu and Cai (<xref rid="cogs70290-bib-0074" ref-type="bibr">2026b</xref>).</p><fig position="float" fig-type="Fig." id="cogs70290-fig-0004" orientation="portrait"><label>Fig. 4</label><caption><p>(A) The region used in the ROI analysis during 300–900 ms after critical word onset; (B) the region used in the ROI analysis during 1000–1800 ms after the critical stimulus onset; (C, D) topographies of the stimulus effects (humor minus control) during 300–900 ms and 1000–1800 ms after critical word onset. See Table <xref rid="cogs70290-supinfo-0001" ref-type="">S2</xref> for a detailed list of channels.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="COGS-50-e70290-g004.webp"/></fig><p>Our primary focus was to compare participants’ neural responses to AI‐ versus human‐attributed humor. We fit LME models with Stimulus and Attribution as interacting fixed effects for the mean amplitudes, and Participant, Item, and Channel as random effects within each time window (see Table <xref rid="cogs70290-tbl-0002" ref-type="table">2</xref> for model structures). The results revealed a significant interaction between Stimulus and Attribution during 300–900 ms (<italic toggle="yes">β</italic> = 1.24, <italic toggle="yes">SE</italic> = 0.10, <italic toggle="yes">t</italic> = 12.18, <italic toggle="yes">p &lt;</italic> .001) and during 1000–1800 ms (<italic toggle="yes">β</italic> = 2.51, <italic toggle="yes">SE</italic> = 0.17, <italic toggle="yes">t</italic> = 14.76, <italic toggle="yes">p &lt;</italic> .001). In the 300–900 ms window, separate analyses showed a significant main effect of Stimulus in both the human (<italic toggle="yes">β</italic> = −1.36, <italic toggle="yes">SE</italic> = 0.07, <italic toggle="yes">t</italic> = −18.39, <italic toggle="yes">p &lt;</italic> .001) and AI conditions (<italic toggle="yes">β</italic> = −0.22, <italic toggle="yes">SE</italic> = 0.08, <italic toggle="yes">t</italic> = −2.75, <italic toggle="yes">p =</italic> .007), such that humorous stimuli elicited more negative deflections compared to control stimuli (the N400 effect) in both conditions, while the N400 effect for AI‐attributed humor (−0.26 µV) was smaller than that for human‐attributed humor (−1.31 µV). In the 1000–1800 ms window, separate analyses showed significant main effects of Stimulus in both the human (<italic toggle="yes">β</italic> = 0.25, <italic toggle="yes">SE</italic> = 0.12, <italic toggle="yes">t</italic> = 2.02, <italic toggle="yes">p =</italic> .044) and AI conditions (<italic toggle="yes">β</italic> = 2.34, <italic toggle="yes">SE</italic> = 0.12, <italic toggle="yes">t</italic> = 19.05, <italic toggle="yes">p &lt;</italic> .001), such that humorous stimuli elicited positive deflections compared to control stimuli (the LPP effect) in the later time window in both conditions, while the LPP effect for AI‐attributed humor (2.68 µV) was significantly larger compared to that for human‐attributed humor (0.27 µV).</p><table-wrap position="float" id="cogs70290-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>LME models for main ROI analyses</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Fixed effects</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Β</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">SE</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">t</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">N400 (300−900 ms)</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Intercept</td><td align="center" rowspan="1" colspan="1">4.08</td><td align="center" rowspan="1" colspan="1">0.54</td><td align="center" rowspan="1" colspan="1">7.53</td><td align="center" rowspan="1" colspan="1">&lt; .001</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Stimulus</td><td align="center" rowspan="1" colspan="1">−0.74</td><td align="center" rowspan="1" colspan="1">0.05</td><td align="center" rowspan="1" colspan="1">−13.54</td><td align="center" rowspan="1" colspan="1">&lt; .001</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Attribution</td><td align="center" rowspan="1" colspan="1">0.70</td><td align="center" rowspan="1" colspan="1">1.00</td><td align="center" rowspan="1" colspan="1">0.70</td><td align="center" rowspan="1" colspan="1">.485</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Stimulus: Attribution</td><td align="center" rowspan="1" colspan="1">1.24</td><td align="center" rowspan="1" colspan="1">0.10</td><td align="center" rowspan="1" colspan="1">12.18</td><td align="center" rowspan="1" colspan="1">&lt; .001</td></tr><tr><td align="left" rowspan="1" colspan="1">LPP (1000−1800 ms)</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Intercept</td><td align="center" rowspan="1" colspan="1">1.12</td><td align="center" rowspan="1" colspan="1">0.55</td><td align="center" rowspan="1" colspan="1">2.03</td><td align="center" rowspan="1" colspan="1">.046</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Stimulus</td><td align="center" rowspan="1" colspan="1">1.30</td><td align="center" rowspan="1" colspan="1">0.09</td><td align="center" rowspan="1" colspan="1">14.92</td><td align="center" rowspan="1" colspan="1">&lt; .001</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Attribution</td><td align="center" rowspan="1" colspan="1">−0.62</td><td align="center" rowspan="1" colspan="1">1.01</td><td align="center" rowspan="1" colspan="1">−0.61</td><td align="center" rowspan="1" colspan="1">.542</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Stimulus: Attribution</td><td align="center" rowspan="1" colspan="1">2.51</td><td align="center" rowspan="1" colspan="1">0.17</td><td align="center" rowspan="1" colspan="1">14.76</td><td align="center" rowspan="1" colspan="1">&lt; .001</td></tr></tbody></table><table-wrap-foot><fn id="cogs70290-tbl2-note-0001"><p>
+<italic toggle="yes">Note</italic>.Model for the main amplitude analysis (300−900 ms): Amplitude ∼ Stimulus * Attribution + (1 | Participant) + (1 | Item) + (Stimulus + 1 | Channel); Model for the main amplitude analysis (1000−1800 ms): Amplitude ∼ Stimulus * Attribution + (1 | Participant) + (1 | Item) + (1 | Channel)</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>To evaluate the generalizability of our ERP findings, we conducted a robustness check by refitting the LME models on the full dataset, including both incorrectly guessed and correctly guessed trials (see Table <xref rid="cogs70290-supinfo-0001" ref-type="">S4</xref> for model structures). The results confirmed our primary findings, particularly regarding the distinct processing of AI‐attributed humor. The results revealed a significant interaction between Stimulus and Attribution during 300–900 ms (<italic toggle="yes">β</italic> = 1.28, <italic toggle="yes">SE</italic> = 0.52, <italic toggle="yes">t</italic> = 2.47, <italic toggle="yes">p</italic> = .016) and during 1000–1800 ms (<italic toggle="yes">β</italic> = 2.18, <italic toggle="yes">SE</italic> = 0.14, <italic toggle="yes">t</italic> = 15.83, <italic toggle="yes">p</italic> &lt; .001) after critical word onset. In the 300–900 ms window, separate analyses showed a significant main effect of Stimulus in both the human (<italic toggle="yes">β</italic> = −1.53, <italic toggle="yes">SE</italic> = 0.06, <italic toggle="yes">t</italic> = −26.35, <italic toggle="yes">p</italic> &lt; .001) and AI conditions (<italic toggle="yes">β</italic> = −0.27, <italic toggle="yes">SE</italic> = 0.07, <italic toggle="yes">t</italic> = −4.09, <italic toggle="yes">p</italic> &lt; .001), confirming that the N400 effect was present in both conditions but remained larger in the human condition. In the 1000–1800 ms window, separate analyses showed a main effect of Stimulus in the AI condition (<italic toggle="yes">β</italic> = 2.07, <italic toggle="yes">SE</italic> = 0.10, <italic toggle="yes">t</italic> = 20.75, <italic toggle="yes">p</italic> &lt; .001), whereas the effect of Stimulus in the human condition was no longer significant (<italic toggle="yes">β</italic> = −0.04, <italic toggle="yes">SE</italic> = 0.10, <italic toggle="yes">t</italic> = −0.44, <italic toggle="yes">p</italic> = .660). These results indicate that the unique neural signature of AI‐attributed humor is robust across different levels of punchline predictability, whereas the late‐stage response to human‐attributed humor appears more contingent on the element of unpredictability (i.e., incorrect guesses).</p><p>As research shows that people dynamically adapt their mental model of the interlocutor (Wu, Rao, &amp; Cai, <xref rid="cogs70290-bib-0076" ref-type="bibr">2025</xref>), we further explored how ERP amplitudes varied over time, by fitting LME models with Stimulus, Attribution, and mean‐centered Trial as interacting fixed effects (see Table <xref rid="cogs70290-supinfo-0001" ref-type="">S5</xref> for model structures). The results showed a significant three‐way interaction in both the 300–900 ms window (<italic toggle="yes">β</italic> = 0.02, <italic toggle="yes">SE</italic> = 0.004, <italic toggle="yes">t</italic> = 5.79, <italic toggle="yes">p &lt; </italic>.001) and the 1000–1800 ms window (<italic toggle="yes">β</italic> = 0.03, <italic toggle="yes">SE</italic> = 0.01, <italic toggle="yes">t</italic> = 4.09, <italic toggle="yes">p &lt; </italic>.001). Separate analyses within the 300–900 ms window showed that the Stimulus effect became significantly more negative over trials for both the AI condition (<italic toggle="yes">β</italic> = −0.01, <italic toggle="yes">SE</italic> = 0.003, <italic toggle="yes">t</italic> = −3.79, <italic toggle="yes">p &lt;</italic> .001) and the human condition (<italic toggle="yes">β</italic> = −0.03, <italic toggle="yes">SE</italic> = 0.003, <italic toggle="yes">t</italic> = −9.04, <italic toggle="yes">p &lt; </italic>.001). Notably, the rate at which the Stimulus effect became negative was more substantial in the human condition than in the AI condition. In the 1000–1800 ms window, the two conditions showed different patterns over time. For the AI condition, the Stimulus effect became significantly more positive as a function of trial (<italic toggle="yes">β</italic> = 0.03, <italic toggle="yes">SE</italic> = 0.005, <italic toggle="yes">t</italic> = 5.70, <italic toggle="yes">p &lt; </italic>.001). In contrast, the Stimulus effect for the human condition remained stable, as the interaction between Stimulus and Trial was not significant (<italic toggle="yes">β</italic> = −0.001, <italic toggle="yes">SE</italic> = 0.005, <italic toggle="yes">t</italic> = −0.32, <italic toggle="yes">p</italic> = .749).</p><p>To investigate whether neural responses in the AI condition were modulated by participants’ perceptions of AI trustworthiness and sincerity, we fit LME models with Stimulus and either Trustworthiness or Sincerity as interacting fixed effects (see Table <xref rid="cogs70290-supinfo-0001" ref-type="">S6</xref> for model structures). Prior to analysis, the individual difference measures (Trustworthiness, Sincerity) were z‐scored. In the 300–900 ms time window, as shown in Fig. <xref rid="cogs70290-fig-0005" ref-type="fig">5</xref>, we found that neural amplitudes in the AI condition significantly increased with perceived AI trustworthiness (<italic toggle="yes">β</italic> = 2.05, <italic toggle="yes">SE</italic> = 0.76, <italic toggle="yes">t</italic> = 2.69, <italic toggle="yes">p</italic> = .012) and sincerity (<italic toggle="yes">β</italic> = 1.43, <italic toggle="yes">SE</italic> = 0.66, <italic toggle="yes">t</italic> = 2.17, <italic toggle="yes">p</italic> = .040). Later, in the 1000–1800 ms time window, we observed a significant interaction between Stimulus and Trustworthiness (<italic toggle="yes">β</italic> = 0.26, <italic toggle="yes">SE</italic> = 0.12, <italic toggle="yes">t</italic> = 2.06, <italic toggle="yes">p</italic> = .039). Specifically, the LPP effect for AI‐attributed humor was significantly larger for participants with high AI trustworthiness (2.81 µV) compared to those with low AI trustworthiness (2.53 µV; see Fig. <xref rid="cogs70290-fig-0006" ref-type="fig">6</xref>). This interaction suggests that the LPP effect increases as a function of perceived AI trustworthiness. Neither the effect of Sincerity (<italic toggle="yes">β</italic> = −0.07, <italic toggle="yes">SE</italic> = 0.77, <italic toggle="yes">t</italic> = −0.09, <italic toggle="yes">p</italic> = .933) nor the two‐way interaction of Stimulus × Sincerity (<italic toggle="yes">β</italic> = 0.28, <italic toggle="yes">SE</italic> = 0.61, <italic toggle="yes">t</italic> = 0.45, <italic toggle="yes">p</italic> = .656) in the 1000–1800 ms time window reached significance.</p><fig position="float" fig-type="Fig." id="cogs70290-fig-0005" orientation="portrait"><label>Fig. 5</label><caption><p>The modulatory effects of Trustworthiness and Sincerity on ERP amplitudes in the 300–900 ms time window in the AI condition. Error bars represent ±1 standard error of the mean (SEM).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="COGS-50-e70290-g003.webp"/></fig><fig position="float" fig-type="Fig." id="cogs70290-fig-0006" orientation="portrait"><label>Fig. 6</label><caption><p>The modulatory effect of Trustworthiness on ERP amplitudes across Stimulus in the 1000–1800 ms time window in the AI condition. Error bars represent ±1 standard error of the mean (SEM).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="COGS-50-e70290-g002.webp"/></fig><p>Moreover, to determine whether the positive deflections in the 1000–1800 ms time window were predicted by the perceived funniness of stimuli, we fit LME models with Attribution and z‐scored Funniness as interacting fixed effects (see Table <xref rid="cogs70290-supinfo-0001" ref-type="">S7</xref> for model structures). The results showed a significant main effect of Funniness in the 1000–1800 time window (<italic toggle="yes">β</italic> = 0.40, <italic toggle="yes">SE</italic> = 0.03, <italic toggle="yes">t</italic> = 12.59, <italic toggle="yes">p &lt; </italic>.001), such that the positive deflections increased as a function of people's feeling of funniness (see Fig. <xref rid="cogs70290-fig-0007" ref-type="fig">7</xref>).</p><fig position="float" fig-type="Fig." id="cogs70290-fig-0007" orientation="portrait"><label>Fig. 7</label><caption><p>The modulatory effect of Funniness on ERP amplitudes in the 1000–1800 ms time window.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="COGS-50-e70290-g006.webp"/></fig></sec><sec id="cogs70290-sec-0150"><label>3.5</label><title>Summary of EEG results</title><p>Overall, AI‐ and human‐attributed humorous stimuli elicited N400 and LPP responses. Nevertheless, the N400 effect for human‐attributed humor was larger than that for AI‐attributed humor, while the LPP effect for human‐attributed humor was smaller than that for AI‐attributed humor. As trials increased, the N400 for human‐attributed humor became more negative, while the LPP remained stable. In contrast, the N400 for AI‐attributed humor also became more negative, but to a lesser extent than the human condition, while the LPP became more positive over time. Furthermore, higher perceived AI trustworthiness and sincerity predicted reduced N400 amplitudes across all stimuli, whereas late‐stage LPP for AI‐attributed humor increased as a function of perceived AI trustworthiness. Additionally, higher funniness ratings predicted increased LPP across all stimuli in the 1000–1800 ms time window.</p></sec></sec><sec id="cogs70290-sec-0160"><label>4</label><title>Discussion</title><p>The present study investigated people's neural responses when comprehending AI‐ versus human‐attributed humor. Behavioral analysis of funniness ratings revealed that humorous stimuli were rated as funnier than control stimuli, validating the effectiveness of our humor manipulation. Notably, there was no significant difference in funniness ratings between AI‐ and human‐attributed humor, indicating that on a conscious level, participants found the humor comparably funny regardless of the attributed source, consistent with previous findings (e.g., Bower &amp; Steyvers, <xref rid="cogs70290-bib-0004" ref-type="bibr">2021</xref>). One possibility is that algorithm aversion is readily countered by direct evidence of the agent's competence (Bower &amp; Steyvers, <xref rid="cogs70290-bib-0004" ref-type="bibr">2021</xref>). Furthermore, this effect may be amplified by a violation of low expectations regarding AI's linguistic and social competence; the delivery of culturally embedded puns likely generates a novelty effect that increases perceived funniness, offsetting potential biases against artificial sources. We observed that the same ERP components were present in both human−AI and human−human humorous interactions, indicating that the brain employs comparable neural mechanisms for semantic conflict processing and affective and evaluative processing regardless of the perceived source. This similarity broadly aligns with recent research suggesting that AI can engage in social and emotional interaction as viable social companions (Inzlicht, Cameron, D'Cruz, &amp; Bloom, <xref rid="cogs70290-bib-0029" ref-type="bibr">2024</xref>; Ovsyannikova, de Mello, &amp; Inzlicht, <xref rid="cogs70290-bib-0052" ref-type="bibr">2025</xref>; Rubin et al., <xref rid="cogs70290-bib-0062" ref-type="bibr">2025</xref>). Despite these similarities, the magnitude and temporal dynamics of these components differed between conditions, suggesting that the perceived source modulates the underlying neurocognitive depth of these processes.</p><p>Our results showed that AI‐attributed humor elicited a smaller N400 effect than human‐attributed humor. As the N400 effect has been suggested to reflect cognitive effort during semantic conflict processing in humor comprehension (Coulson &amp; Kutas, <xref rid="cogs70290-bib-0015" ref-type="bibr">2001</xref>; Du et al., <xref rid="cogs70290-bib-0019" ref-type="bibr">2013</xref>; Ku et al., <xref rid="cogs70290-bib-0033" ref-type="bibr">2017</xref>; Mayerhofer &amp; Schacht, <xref rid="cogs70290-bib-0048" ref-type="bibr">2015</xref>), the reduced N400 indicates that participants processed AI‐attributed humor with lower cognitive demand. The observed sustained N400 likely encompasses both semantic conflict detection and resolution phases (Coulson &amp; Kutas, <xref rid="cogs70290-bib-0015" ref-type="bibr">2001</xref>; Mayerhofer &amp; Schacht, <xref rid="cogs70290-bib-0048" ref-type="bibr">2015</xref>). The reduced N400 for AI‐attributed humor indicates a diminished allocation of cognitive effort toward semantic conflict detection. This reduced effort may stem from two types of expectations. First, participants may have approached AI‐attributed humor with lower expectations for semantic coherence and logical consistency, consistent with previous findings on AI‐attributed semantic anomalies (Rao et al., <xref rid="cogs70290-bib-0058" ref-type="bibr">2025</xref>). Second, participants may have held lower initial expectations for an AI's capacity to deliver culturally embedded humor. This reduction in perceived interlocutor competence likely led to decreased resource allocation during early‐stage semantic conflict detection. This initial reduced effort may have extended into the resolution phase; the attenuated sustained N400 may suggest a tendency toward shallow resolution, wherein participants may have been less motivated to resolve semantic conflict and infer pragmatic meaning when the humor was attributed to an AI agent.</p><p>Complementing this view, the interpretation of these ERP components should also account for the “prediction‐first” nature of our experimental paradigm. Because participants spent up to 10 s actively anticipating the punchline, the N400 likely reflects neurophysiological responses to feedback, such as prediction error and hypothesis updating (Kuperberg &amp; Jaeger, <xref rid="cogs70290-bib-0034" ref-type="bibr">2016</xref>; Rabovsky, Hansen, &amp; McClelland, <xref rid="cogs70290-bib-0056" ref-type="bibr">2018</xref>). In this context, the reduced N400 for AI‐attributed humor may reflect diminished precision‐weighting of prediction errors. Predictive coding accounts posit that the brain weights the importance of prediction errors based on the perceived reliability/competence or precision of the information source (Kuperberg &amp; Jaeger, <xref rid="cogs70290-bib-0034" ref-type="bibr">2016</xref>). Because participants likely perceived AI as less competent than humans in social interaction, the brain may have assigned lower weight to the prediction errors triggered by AI's feedback, leading to an attenuated N400. Similarly, the attenuated N400 may indicate reduced hypothesis updating; specifically, participants may have been less inclined to revise their internal representations when their initial guesses proved incorrect. Taken together, these results suggest that the perceived source may modulate how the brain processes feedback when active predictions fail to materialize. These two perspectives (i.e., semantic conflict processing and predictive feedback) are likely interrelated. It is possible that reduced conflict detection and attenuated feedback‐related processing observed here may be the very mechanisms that lead to a shallower resolution of AI‐attributed humor.</p><p>Conversely, our findings revealed that AI‐attributed humor elicited a larger LPP effect than human‐attributed humor. We observed that perceived funniness positively predicted LPP amplitudes in both the AI and human conditions; this provides evidence that the late‐stage positivity tracks the subjective humor experience. The LPP is often discussed as a marker of the affective response to humor (Chang et al., <xref rid="cogs70290-bib-0012" ref-type="bibr">2018</xref>), but it is also sensitive to nonemotional factors including novelty and surprise (Ferrari et al., <xref rid="cogs70290-bib-0023" ref-type="bibr">2016</xref>), attentional allocation (Ferrari, Codispoti, Cardinale, &amp; Bradley, <xref rid="cogs70290-bib-0022" ref-type="bibr">2008</xref>), social expectancy violations (Bartholow, Fabiani, Gratton, &amp; Bettencourt, <xref rid="cogs70290-bib-0002" ref-type="bibr">2001</xref>), and source‐related social evaluation (Schindler, Vormbrock, &amp; Kissler, <xref rid="cogs70290-bib-0064" ref-type="bibr">2019</xref>). Therefore, the enhanced LPP observed here likely reflects intensified late‐stage affective and evaluative processing during humor appreciation in the AI condition. From an affective perspective, these results suggest that AI‐attributed humor amplifies affective neural engagement, adding a physiological dimension to the study of algorithm aversion (Castelo et al., <xref rid="cogs70290-bib-0010" ref-type="bibr">2019</xref>; Mahmud et al., <xref rid="cogs70290-bib-0043" ref-type="bibr">2022</xref>). While our behavioral findings showed comparable funniness ratings, the larger LPP for AI‐attributed humor may suggest that the brain encodes a distinction between perceived interlocutors, which was not reflected in behavioral reports. From an evaluative perspective, in our “prediction‐first” paradigm, these nonemotional factors likely converge to index the updating of hypotheses regarding the perceived source's capabilities. Specifically, because an AI agent that can deliver culturally embedded jokes may be perceived as novel or expectancy‐violating, this may have triggered a more intensified re‐evaluation of the interlocutor model as the brain reconciled AI's mastery of complex cultural constraints with its prior expectations.</p><p>The dynamic changes observed over the course of the experiment revealed tentative insights into how the brain adapts to different perceived social agents over time. Our exploratory trial‐level analyses revealed two divergent neurocognitive trajectories. In the human−human humorous interaction, while the LPP effect remained stable, the N400 effect became more pronounced over trials. This suggests that as the experiment progressed, participants may have required greater cognitive effort in semantic conflict processing when encountering human‐attributed humor, possibly reflecting a shift in processing efficiency or a change in engagement with a familiar interlocutor. Alternatively, the more pronounced N400 might indicate intensified feedback‐related processing. As the interlocutor model of the human partner stabilized, the brain may have assigned higher precision‐weighting to the human joke‐teller, potentially intensifying the neural responses to prediction errors. In contrast, in response to AI‐attributed jokes, neural responses followed a different trajectory. Here, we observed that although the trajectory of human−AI interaction also trended toward a more negative N400, this change occurred at a smaller rate than during human−human interaction. This may suggest that the cognitive effort allocated to semantic conflict processing increased less steeply for AI‐ than human‐attributed humor, or that the precision‐weighting of the AI joke‐teller did not intensify as rapidly as it did for the human joke‐teller. Furthermore, AI‐attributed humor elicited progressively enhanced LPP effects, possibly indicating intensified late‐stage affective and evaluative processing as the experiment progressed. It is likely that because our stimuli relied on culturally embedded puns, each successful AI‐attributed joke delivery acted as a salient violation of prior low expectations. Cumulative expectancy violations from these unexpected successes may progressively increase the magnitude of the mental model update. Furthermore, it is possible that this repeated violation of low expectations may amplify the affective response over time. Speculatively, this neurophysiological evidence provides a potential mechanistic explanation for previous behavioral findings indicating that people's appreciation for AI‐generated humor increases with repeated exposure (Joshi, <xref rid="cogs70290-bib-0031" ref-type="bibr">2025</xref>). However, these findings are preliminary; further research is required to determine whether these dynamic shifts consistently characterize human−AI social interaction.</p><p>This dynamic adaptation to AI‐attributed humor provides a potential mechanism for mitigating algorithm aversion. While the literature suggests a critical “caring” deficit in human−AI interaction (Rubin et al., <xref rid="cogs70290-bib-0062" ref-type="bibr">2025</xref>), our findings support the idea that humor is a domain where AI's competence can neutralize initial biases (Bower &amp; Steyvers, <xref rid="cogs70290-bib-0004" ref-type="bibr">2021</xref>). Specifically, participants who viewed AI as more trustworthy showed a larger LPP, suggesting that favorable social perceptions toward AI may intensify late‐stage affective and evaluative processing with the attributed agent. For these individuals, AI's successful delivery of culturally embedded puns likely triggered more intensified update of the interlocutor model. This may reflect a process where participants who perceived AI as more trustworthy were more open to recalibrating their perceptions of the agent, allowing AI's success to challenge the “robotic” stereotype and expand the agent's perceived social agency. This phenomenon extends to the processing of AI language more broadly. Our results showed that the N400 effect in response to both AI‐attributed humor and control decreased as a function of perceived AI trustworthiness and sincerity, indicating decreased cognitive effort during semantic integration. This is likely because the participants’ positive social perceptions about an AI agent may have lowered the threshold for semantic integration. With a mental model of an AI agent as a sincere and trustworthy interlocutor, the brain may have been better primed to integrate its language, reducing the cognitive effort required to retrieve and integrate semantic meaning. This pattern indicates that social perceptions about the interlocutor, independent of the communicative content itself, modulate early‐stage semantic conflict processing and late‐stage affective and evaluative processing. This provides concrete evidence for interlocutor modeling effects (Cai et al., <xref rid="cogs70290-bib-0007" ref-type="bibr">2017</xref>; Wu &amp; Cai, <xref rid="cogs70290-bib-0073" ref-type="bibr">2026</xref>; Wu et al., <xref rid="cogs70290-bib-0075" ref-type="bibr">2024</xref>), demonstrating that people's mental models of their conversation partners, even nonhuman ones, influence humor comprehension at the neural level.</p><p>Our findings also align with a broader psychological phenomenon whereby people spontaneously attribute human‐like characteristics to artificial agents. Previous research has documented this anthropomorphic tendency across multiple dimensions, showing that people attribute traits such as age (Dou, Wu, Lin, Gan, &amp; Tseng, <xref rid="cogs70290-bib-0018" ref-type="bibr">2021</xref>; Powers &amp; Kiesler, <xref rid="cogs70290-bib-0054" ref-type="bibr">2006</xref>), gender (Powers &amp; Kiesler, <xref rid="cogs70290-bib-0054" ref-type="bibr">2006</xref>; Powers et al., <xref rid="cogs70290-bib-0055" ref-type="bibr">2005</xref>), language background (Cowan, Doyle, Edwards, &amp; Clark, <xref rid="cogs70290-bib-0016" ref-type="bibr">2019</xref>), language competence (Dunn &amp; Cai, <xref rid="cogs70290-bib-0020" ref-type="bibr">2025</xref>; Shen &amp; Wang, <xref rid="cogs70290-bib-0065" ref-type="bibr">2023</xref>), and perspective taking capabilities (Loy &amp; Demberg, <xref rid="cogs70290-bib-0040" ref-type="bibr">2023</xref>) to AI systems and adjust their interaction accordingly. These attributions suggest that people conceptualize AI as possessing specific knowledge bases and social profiles, which in turn shapes their expectations and processing of AI‐generated content.</p><p>These findings may be particularly salient for culturally embedded humor. As our stimuli often relied on socially shared idiomatic knowledge or online community slang, the observed neural patterns for AI may be driven by the expectancy‐violating nature of an AI delivering such humor. It remains to be seen whether superficial homophonic puns, which require phonological shifts rather than deep cultural retrieval, would elicit a similar magnitude of interlocutor model updating. Also, the “prediction‐first” nature of our active guessing task likely recruited distinct cognitive processes compared to passive humor comprehension. Future studies should employ paradigms with varying predictive demands to further disentangle the neurophysiological responses to task‐related feedback from those associated with humor processing.</p><p>These findings have important implications for human−AI interaction design. Our neural evidence indicates that humorous interaction with an AI agent elicited more intensified late‐stage affective and evaluative processing than human−human humorous interaction, with this effect increasing with repeated exposure. This suggests that humor represents a promising domain for overcoming algorithm aversion, as users exhibit genuine neural engagement with AI despite potential explicit biases. Furthermore, the finding that positive social perceptions of AI facilitate semantic processing offers specific design guidance: AI systems that cultivate positive social perceptions may benefit from enhanced processing efficiency and deeper user engagement by leveraging these top‐down expectations. Nevertheless, the implementation of AI joke‐tellers must also recognize when authentic human connection is paramount. Human‐generated content may be more beneficial in some social situations requiring genuine emotional resonance, shared vulnerability, or personal understanding (Rubin et al., <xref rid="cogs70290-bib-0062" ref-type="bibr">2025</xref>). The challenge lies in identifying these critical moments where human humorous expression carries irreplaceable social and emotional value, allowing AI humor to complement rather than replace meaningful human interaction. This mechanistic understanding facilitates more targeted approaches to developing socially competent AI companions that enhance, rather than supplant, human social bonds.</p></sec><sec id="cogs70290-sec-0170"><label>5</label><title>Conclusion</title><p>While humor elicited similar core neural responses for early‐stage semantic conflict processing and late‐stage affective and evaluative processing regardless of whether it was attributed to an AI agent or a human being, the magnitude and dynamic patterns of these responses differed. AI‐attributed humor evoked a smaller sustained N400 compared to human‐attributed humor, suggesting reduced cognitive effort in conflict detection and resolution, or attenuated feedback‐related processing. Moreover, AI‐attributed humor evoked a larger LPP, indicating intensified late‐stage affective and evaluative processing. This neural‐level sensitivity, which appears to bypass the biases of algorithm aversion, likely reflects the brain's dynamic adaptation and the enhanced saliency of humor from a novel source. This underscores that a person's mental model of their conversation partner, even a nonhuman one such as an AI agent, actively influences humor comprehension at the neural level. Ultimately, our findings suggest that humor is a potent tool for fostering genuine user engagement and serves as a promising domain for mitigating initial algorithmic biases in human−AI social interaction.</p></sec><sec id="cogs70290-sec-0180"><title>Funding</title><p>This work was supported by the General Research Fund to Zhenguang G. Cai (grant number: 14601525), University Grants Committee, Hong Kong.</p></sec><sec sec-type="COI-statement" id="cogs70290-sec-0190"><title>Conflicts of interest</title><p>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="cogs70290-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="cogs70290-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="COGS-50-e70290-s001.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><sec sec-type="data-availability" id="cogs70290-sec-0210"><title>Data availability statement</title><p>We have uploaded all the stimuli, data, and analysis scripts onto Open Science Framework (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://osf.io/8796a" ext-link-type="uri" specific-use="software is-supplemented-by">https://osf.io/8796a</ext-link>).</p></sec><ref-list id="cogs70290-bibl-0001"><title>References</title><ref id="cogs70290-bib-0001"><mixed-citation publication-type="miscellaneous" id="cogs70290-cite-0001">
+<string-name name-style="western">
+<surname>Avetisyan</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Safikhani</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Broneske</surname>, <given-names>D.</given-names>
+</string-name> (<year>2023</year>). <article-title>Laughing out loud–Exploring AI‐generated and human‐generated humor</article-title>. In <article-title>
+4th International Conference on NLP &amp; Artificial Intelligence Techniques (NLAI 2023)
+</article-title>. Retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://ssrn.com/abstract=4707459" ext-link-type="uri">https://ssrn.com/abstract=4707459</ext-link>
+</mixed-citation></ref><ref id="cogs70290-bib-0002"><mixed-citation publication-type="journal" id="cogs70290-cite-0002">
+<string-name name-style="western">
+<surname>Bartholow</surname>, <given-names>B. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fabiani</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gratton</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bettencourt</surname>, <given-names>B. A.</given-names>
+</string-name> (<year>2001</year>). <article-title>A psychophysiological examination of cognitive processing of and affective responses to social expectancy violations</article-title>. <source>Psychological Science</source>, <volume>12</volume>(<issue>3</issue>), <fpage>197</fpage>–<lpage>204</lpage>. <pub-id pub-id-type="doi">10.1111/1467-9280.00336</pub-id>
+<pub-id pub-id-type="pmid">11437301</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0003"><mixed-citation publication-type="book" id="cogs70290-cite-0003">
+<string-name name-style="western">
+<surname>Binsted</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ritchie</surname>, <given-names>G.</given-names>
+</string-name> (<year>1994</year>). <source>An implemented model of punning riddles</source>. <publisher-name>University of Edinburgh, Department of Artificial Intelligence</publisher-name>.</mixed-citation></ref><ref id="cogs70290-bib-0004"><mixed-citation publication-type="journal" id="cogs70290-cite-0004">
+<string-name name-style="western">
+<surname>Bower</surname>, <given-names>A. H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Steyvers</surname>, <given-names>M.</given-names>
+</string-name> (<year>2021</year>). <article-title>Perceptions of AI engaging in human expression</article-title>. <source>Scientific Reports</source>, <volume>11</volume>(<issue>1</issue>), <elocation-id>21181</elocation-id>. <pub-id pub-id-type="doi">10.1038/s41598-021-00426-z</pub-id>
+<pub-id pub-id-type="pmcid">PMC8551225</pub-id><pub-id pub-id-type="pmid">34707148</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0005"><mixed-citation publication-type="journal" id="cogs70290-cite-0005">
+<string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z. G.</given-names>
+</string-name> (<year>2022</year>). <article-title>Interlocutor modelling in comprehending speech from interleaved interlocutors of different dialectic backgrounds</article-title>. <source>Psychonomic Bulletin &amp; Review</source>, <volume>29</volume>(<issue>3</issue>), <fpage>1026</fpage>–<lpage>1034</lpage>. <pub-id pub-id-type="doi">10.3758/s13423-022-02055-7</pub-id>
+<pub-id pub-id-type="pmid">35106731</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0006"><mixed-citation publication-type="miscellaneous" id="cogs70290-cite-0006">
+<string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duan</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haslett</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Pickering</surname>, <given-names>M.</given-names>
+</string-name> (<year>2024</year>). <article-title>Do large language models resemble humans in language use?</article-title> In <article-title>
+Proceedings of the Workshop on Cognitive Modeling and Computational Linguistics
+</article-title> (pp. <fpage>37</fpage>–<lpage>56</lpage>).</mixed-citation></ref><ref id="cogs70290-bib-0007"><mixed-citation publication-type="journal" id="cogs70290-cite-0007">
+<string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilbert</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davis</surname>, <given-names>M. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaskell</surname>, <given-names>M. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farrar</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adler</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Rodd</surname>, <given-names>J. M.</given-names>
+</string-name> (<year>2017</year>). <article-title>Accent modulates access to word meaning: Evidence for a speaker‐model account of spoken word recognition</article-title>. <source>Cognitive Psychology</source>, <volume>98</volume>, <fpage>73</fpage>–<lpage>101</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cogpsych.2017.08.003</pub-id><pub-id pub-id-type="pmcid">PMC6597358</pub-id><pub-id pub-id-type="pmid">28881224</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0008"><mixed-citation publication-type="journal" id="cogs70290-cite-0008">
+<string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>, <given-names>Z.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Zhao</surname>, <given-names>N.</given-names>
+</string-name> (<year>2021</year>). <article-title>Interlocutor modelling in lexical alignment: The role of linguistic competence</article-title>. <source>Journal of Memory and Language</source>, <volume>121</volume>, <elocation-id>104278</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jml.2021.104278</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0009"><mixed-citation publication-type="journal" id="cogs70290-cite-0009">
+<string-name name-style="western">
+<surname>Canal</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bischetti</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Di Paola</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bertini</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ricci</surname>, <given-names>I.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bambini</surname>, <given-names>V.</given-names>
+</string-name> (<year>2019</year>). ‘<article-title>Honey, shall I change the baby?–Well done, choose another one’: ERP and time‐frequency correlates of humor processing</article-title>. <source>Brain and Cognition</source>, <volume>132</volume>, <fpage>41</fpage>–<lpage>55</lpage>. <pub-id pub-id-type="doi">10.1016/j.bandc.2019.02.001</pub-id>
+<pub-id pub-id-type="pmid">30870685</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0010"><mixed-citation publication-type="journal" id="cogs70290-cite-0010">
+<string-name name-style="western">
+<surname>Castelo</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bos</surname>, <given-names>M. W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lehmann</surname>, <given-names>D. R.</given-names>
+</string-name> (<year>2019</year>). <article-title>Task‐dependent algorithm aversion</article-title>. <source>Journal of Marketing Research</source>, <volume>56</volume>(<issue>5</issue>), <fpage>809</fpage>–<lpage>825</lpage>. <pub-id pub-id-type="doi">10.1177/0022243719851788</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0011"><mixed-citation publication-type="journal" id="cogs70290-cite-0011">
+<string-name name-style="western">
+<surname>Casu</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Triscari</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Battiato</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guarnera</surname>, <given-names>L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Caponnetto</surname>, <given-names>P.</given-names>
+</string-name> (<year>2024</year>). <article-title>AI chatbots for mental health: A scoping review of effectiveness, feasibility, and applications</article-title>. <source>Applied Sciences</source>, <volume>14</volume>(<issue>13</issue>), <elocation-id>5889</elocation-id>. <pub-id pub-id-type="doi">10.3390/app14135889</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0012"><mixed-citation publication-type="journal" id="cogs70290-cite-0012">
+<string-name name-style="western">
+<surname>Chang</surname>, <given-names>Y. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ku</surname>, <given-names>L. C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Chen</surname>, <given-names>H. C.</given-names>
+</string-name> (<year>2018</year>). <article-title>Sex differences in humor processing: An event‐related potential study</article-title>. <source>Brain and Cognition</source>, <volume>120</volume>, <fpage>34</fpage>–<lpage>42</lpage>. <pub-id pub-id-type="doi">10.1016/j.bandc.2017.11.002</pub-id>
+<pub-id pub-id-type="pmid">29153344</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0013"><mixed-citation publication-type="miscellaneous" id="cogs70290-cite-0013">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koegel</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hannon</surname>, <given-names>O.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ciriello</surname>, <given-names>R.</given-names>
+</string-name> (<year>2023</year>). <article-title>Feels like empathy: How “emotional” AI challenges human essence</article-title>. In <article-title>
+Australasian Conference on Information Systems
+</article-title>. Retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://ssrn.com/abstract=4763428" ext-link-type="uri">https://ssrn.com/abstract=4763428</ext-link>
+</mixed-citation></ref><ref id="cogs70290-bib-0014"><mixed-citation publication-type="miscellaneous" id="cogs70290-cite-0014">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hu</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lan</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cai</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhuang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>, <given-names>X.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Zhou</surname>, <given-names>A.</given-names>
+</string-name> (<year>2024</year>). <article-title>Are U a joke master? Pun generation via multi‐stage curriculum learning towards a humor LLM</article-title>. In <article-title>
+Findings of the Association for Computational Linguistics ACL 2024
+</article-title> (pp. <fpage>878</fpage>–<lpage>890</lpage>). <pub-id pub-id-type="doi">10.18653/v1/2024.findings-acl.51</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0015"><mixed-citation publication-type="journal" id="cogs70290-cite-0015">
+<string-name name-style="western">
+<surname>Coulson</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kutas</surname>, <given-names>M.</given-names>
+</string-name> (<year>2001</year>). <article-title>Getting it: Human event‐related brain response to jokes in good and poor comprehenders</article-title>. <source>Neuroscience Letters</source>, <volume>316</volume>(<issue>2</issue>), <fpage>71</fpage>–<lpage>74</lpage>. <pub-id pub-id-type="doi">10.1016/S0304-3940(01)02387-4</pub-id>
+<pub-id pub-id-type="pmid">11742718</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0016"><mixed-citation publication-type="miscellaneous" id="cogs70290-cite-0016">
+<string-name name-style="western">
+<surname>Cowan</surname>, <given-names>B. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doyle</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edwards</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garaialde</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hayes‐Brady</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Branigan</surname>, <given-names>H. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cabral</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Clark</surname>, <given-names>L.</given-names>
+</string-name> (<year>2019</year>). <article-title>What's in an accent? The impact of accented synthetic speech on lexical choice in human−machine dialogue</article-title>. In <article-title>
+Proceedings of the 1st International Conference on Conversational User Interfaces
+</article-title> (pp. <fpage>1</fpage>–<lpage>8</lpage>). <pub-id pub-id-type="doi">10.1145/3342775.3342786</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0017"><mixed-citation publication-type="journal" id="cogs70290-cite-0017">
+<string-name name-style="western">
+<surname>Dennis</surname>, <given-names>T. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hajcak</surname>, <given-names>G.</given-names>
+</string-name> (<year>2009</year>). <article-title>The late positive potential: A neurophysiological marker for emotion regulation in children</article-title>. <source>Journal of Child Psychology and Psychiatry</source>, <volume>50</volume>(<issue>11</issue>), <fpage>1373</fpage>–<lpage>1383</lpage>. <pub-id pub-id-type="doi">10.1111/j.1469-7610.2009.02168.x</pub-id>
+<pub-id pub-id-type="pmcid">PMC3019134</pub-id><pub-id pub-id-type="pmid">19754501</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0018"><mixed-citation publication-type="journal" id="cogs70290-cite-0018">
+<string-name name-style="western">
+<surname>Dou</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>C. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>, <given-names>K. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gan</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tseng</surname>, <given-names>T. M.</given-names>
+</string-name> (<year>2021</year>). <article-title>Effects of different types of social robot voices on affective evaluations in different application fields</article-title>. <source>International Journal of Social Robotics</source>, <volume>13</volume>, <fpage>615</fpage>–<lpage>628</lpage>. <pub-id pub-id-type="doi">10.1007/s12369-020-00654-9</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0019"><mixed-citation publication-type="journal" id="cogs70290-cite-0019">
+<string-name name-style="western">
+<surname>Du</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qin</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tu</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yin</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>, <given-names>C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Qiu</surname>, <given-names>J.</given-names>
+</string-name> (<year>2013</year>). <article-title>Differentiation of stages in joke comprehension: Evidence from an ERP study</article-title>. <source>International Journal of Psychology</source>, <volume>48</volume>(<issue>2</issue>), <fpage>149</fpage>–<lpage>157</lpage>. <pub-id pub-id-type="doi">10.1080/00207594.2012.665162</pub-id>
+<pub-id pub-id-type="pmid">22515793</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0020"><mixed-citation publication-type="journal" id="cogs70290-cite-0020">
+<string-name name-style="western">
+<surname>Dunn</surname>, <given-names>M. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z. G.</given-names>
+</string-name> (<year>2025</year>). <article-title>Linguistic alignment of redundancy usage in human−human and human−computer interaction</article-title>. <source>Applied Psycholinguistics</source>, <volume>46</volume>, <elocation-id>e22</elocation-id>. <pub-id pub-id-type="doi">10.1017/S0142716425100118</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0021"><mixed-citation publication-type="journal" id="cogs70290-cite-0021">
+<string-name name-style="western">
+<surname>Feng</surname>, <given-names>Y. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chan</surname>, <given-names>Y. C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Chen</surname>, <given-names>H. C.</given-names>
+</string-name> (<year>2014</year>). <article-title>Specialization of neural mechanisms underlying the three‐stage model in humor processing: An ERP study</article-title>. <source>Journal of Neurolinguistics</source>, <volume>32</volume>, <fpage>59</fpage>–<lpage>70</lpage>. <pub-id pub-id-type="doi">10.1016/j.jneuroling.2014.08.007</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0022"><mixed-citation publication-type="journal" id="cogs70290-cite-0022">
+<string-name name-style="western">
+<surname>Ferrari</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Codispoti</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cardinale</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bradley</surname>, <given-names>M. M.</given-names>
+</string-name> (<year>2008</year>). <article-title>Directed and motivated attention during processing of natural scenes</article-title>. <source>Journal of Cognitive Neuroscience</source>, <volume>20</volume>(<issue>10</issue>), <fpage>1753</fpage>–<lpage>1761</lpage>. <pub-id pub-id-type="doi">10.1162/jocn.2008.20121</pub-id>
+<pub-id pub-id-type="pmid">18370595</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0023"><mixed-citation publication-type="journal" id="cogs70290-cite-0023">
+<string-name name-style="western">
+<surname>Ferrari</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Cesarei</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mastria</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lugli</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baroni</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicoletti</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Codispoti</surname>, <given-names>M.</given-names>
+</string-name> (<year>2016</year>). <article-title>Novelty and emotion: Pupillary and cortical responses during viewing of natural scenes</article-title>. <source>Biological Psychology</source>, <volume>113</volume>, <fpage>75</fpage>–<lpage>82</lpage>. <pub-id pub-id-type="doi">10.1016/j.biopsycho.2015.11.008</pub-id>
+<pub-id pub-id-type="pmid">26631353</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0024"><mixed-citation publication-type="journal" id="cogs70290-cite-0024">
+<string-name name-style="western">
+<surname>Flanagin</surname>, <given-names>A. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Metzger</surname>, <given-names>M. J.</given-names>
+</string-name> (<year>2003</year>). <article-title>The perceived credibility of personal web page information as influenced by the sex of the source</article-title>. <source>Computers in Human Behavior</source>, <volume>19</volume>(<issue>6</issue>), <fpage>683</fpage>–<lpage>701</lpage>. <pub-id pub-id-type="doi">10.1016/S0747-5632(03)00021-9</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0025"><mixed-citation publication-type="journal" id="cogs70290-cite-0025">
+<string-name name-style="western">
+<surname>Frömer</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maier</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Abdel Rahman</surname>, <given-names>R.</given-names>
+</string-name> (<year>2018</year>). <article-title>Group‐level EEG‐processing pipeline for flexible single trial‐based analyses including linear mixed models</article-title>. <source>Frontiers in Neuroscience</source>, <volume>12</volume>, <fpage>1</fpage>–<lpage>15</lpage>. <pub-id pub-id-type="doi">10.3389/fnins.2018.00048</pub-id>
+<pub-id pub-id-type="pmcid">PMC5810264</pub-id><pub-id pub-id-type="pmid">29472836</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0026"><mixed-citation publication-type="journal" id="cogs70290-cite-0026">
+<string-name name-style="western">
+<surname>García‐Méndez</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Arriba‐Pérez</surname>, <given-names>F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Somoza‐López</surname>, <given-names>M. D. C.</given-names>
+</string-name> (<year>2024</year>). <article-title>A review on the use of large language models as virtual tutors</article-title>. <source>Science &amp; Education</source>, <volume>34</volume>, <fpage>1</fpage>–<lpage>16</lpage>. <pub-id pub-id-type="doi">10.1007/s11191-024-00530-2</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0027"><mixed-citation publication-type="journal" id="cogs70290-cite-0027">
+<string-name name-style="western">
+<surname>Ghandeharion</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Erfanian</surname>, <given-names>A.</given-names>
+</string-name> (<year>2010</year>). <article-title>A fully automatic ocular artifact suppression from EEG data using higher order statistics: Improved performance by wavelet analysis</article-title>. <source>Medical Engineering &amp; Physics</source>, <volume>32</volume>(<issue>7</issue>), <fpage>720</fpage>–<lpage>729</lpage>. <pub-id pub-id-type="doi">10.1016/j.medengphy.2010.04.010</pub-id>
+<pub-id pub-id-type="pmid">20466582</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0028"><mixed-citation publication-type="journal" id="cogs70290-cite-0028">
+<string-name name-style="western">
+<surname>Gorenz</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Schwarz</surname>, <given-names>N.</given-names>
+</string-name> (<year>2024</year>). <article-title>How funny is ChatGPT? A comparison of human‐ and AI‐produced jokes</article-title>. <source>PLoS One</source>, <volume>19</volume>(<issue>7</issue>), <elocation-id>e0305364</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0305364</pub-id>
+<pub-id pub-id-type="pmcid">PMC11221738</pub-id><pub-id pub-id-type="pmid">38959273</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0029"><mixed-citation publication-type="journal" id="cogs70290-cite-0029">
+<string-name name-style="western">
+<surname>Inzlicht</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cameron</surname>, <given-names>C. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>D'Cruz</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bloom</surname>, <given-names>P.</given-names>
+</string-name> (<year>2024</year>). <article-title>In praise of empathic AI</article-title>. <source>Trends in Cognitive Sciences</source>, <volume>28</volume>(<issue>2</issue>), <fpage>89</fpage>–<lpage>91</lpage>. <pub-id pub-id-type="doi">10.1016/j.tics.2023.12.003</pub-id>
+<pub-id pub-id-type="pmid">38160068</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0030"><mixed-citation publication-type="journal" id="cogs70290-cite-0030">
+<string-name name-style="western">
+<surname>Johnson</surname>, <given-names>A. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Mistry</surname>, <given-names>K.</given-names>
+</string-name> (<year>2013</year>). <article-title>The effect of joke‐origin‐induced expectancy on cognitive humor</article-title>. <source>Humor</source>, <volume>26</volume>(<issue>2</issue>), <fpage>321</fpage>–<lpage>341</lpage>. <pub-id pub-id-type="doi">10.1515/humor-2013-0011</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0031"><mixed-citation publication-type="miscellaneous" id="cogs70290-cite-0031">
+<string-name name-style="western">
+<surname>Joshi</surname>, <given-names>N. N.</given-names>
+</string-name> (<year>2025</year>). <article-title>Evaluating human perception and bias in AI‐generated humor</article-title>. In <article-title>
+Proceedings of the 1st Workshop on Computational Humor (CHum)
+</article-title> (pp. <fpage>79</fpage>–<lpage>87</lpage>).</mixed-citation></ref><ref id="cogs70290-bib-0032"><mixed-citation publication-type="journal" id="cogs70290-cite-0032">
+<string-name name-style="western">
+<surname>Kelley</surname>, <given-names>J. F.</given-names>
+</string-name> (<year>1984</year>). <article-title>An iterative design methodology for user‐friendly natural language office information applications</article-title>. <source>ACM Transactions on Information Systems</source>, <volume>2</volume>(<issue>1</issue>), <fpage>26</fpage>–<lpage>41</lpage>.</mixed-citation></ref><ref id="cogs70290-bib-0033"><mixed-citation publication-type="journal" id="cogs70290-cite-0033">
+<string-name name-style="western">
+<surname>Ku</surname>, <given-names>L. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feng</surname>, <given-names>Y. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chan</surname>, <given-names>Y. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>C. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Chen</surname>, <given-names>H. C.</given-names>
+</string-name> (<year>2017</year>). <article-title>A re‐visit of three‐stage humor processing with readers' surprise, comprehension, and funniness ratings: An ERP study</article-title>. <source>Journal of Neurolinguistics</source>, <volume>42</volume>, <fpage>49</fpage>–<lpage>62</lpage>. <pub-id pub-id-type="doi">10.1016/j.jneuroling.2016.11.008</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0034"><mixed-citation publication-type="journal" id="cogs70290-cite-0034">
+<string-name name-style="western">
+<surname>Kuperberg</surname>, <given-names>G. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Jaeger</surname>, <given-names>T. F.</given-names>
+</string-name> (<year>2016</year>). <article-title>What do we mean by prediction in language comprehension?</article-title>
+<source>Language, Cognition and Neuroscience</source>, <volume>31</volume>(<issue>1</issue>), <fpage>32</fpage>–<lpage>59</lpage>. <pub-id pub-id-type="doi">10.1080/23273798.2015.1102299</pub-id>
+<pub-id pub-id-type="pmcid">PMC4850025</pub-id><pub-id pub-id-type="pmid">27135040</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0035"><mixed-citation publication-type="journal" id="cogs70290-cite-0035">
+<string-name name-style="western">
+<surname>Kutas</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Federmeier</surname>, <given-names>K. D.</given-names>
+</string-name> (<year>2011</year>). <article-title>Thirty years and counting: Finding meaning in the N400 component of the event‐related brain potential (ERP)</article-title>. <source>Annual Review of Psychology</source>, <volume>62</volume>(<issue>1</issue>), <fpage>621</fpage>–<lpage>647</lpage>. <pub-id pub-id-type="doi">10.1146/annurev.psych.093008.131123</pub-id>
+<pub-id pub-id-type="pmcid">PMC4052444</pub-id><pub-id pub-id-type="pmid">20809790</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0036"><mixed-citation publication-type="journal" id="cogs70290-cite-0036">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>R. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Folk</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ungar</surname>, <given-names>L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Dunn</surname>, <given-names>E.</given-names>
+</string-name> (<year>2026</year>). <article-title>Is a random human peer better than a highly supportive chatbot in reducing loneliness over time?</article-title>
+<source>Journal of Experimental Social Psychology</source>, <volume>125</volume>, <elocation-id>104911</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jesp.2026.104911</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0037"><mixed-citation publication-type="journal" id="cogs70290-cite-0037">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wang</surname>, <given-names>H.</given-names>
+</string-name> (<year>2025</year>). <article-title>Attentional resource consumption of verbal‐humor processing: An ERP study</article-title>. <source>Journal of Neurolinguistics</source>, <volume>73</volume>, <elocation-id>101224</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jneuroling.2024.101224</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0038"><mixed-citation publication-type="journal" id="cogs70290-cite-0038">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sundar</surname>, <given-names>S. S.</given-names>
+</string-name> (<year>2018</year>). <article-title>Should machines express sympathy and empathy? Experiments with a health advice chatbot</article-title>. <source>Cyberpsychology, Behavior and Social Networking</source>, <volume>21</volume>(<issue>10</issue>), <fpage>625</fpage>–<lpage>636</lpage>. <pub-id pub-id-type="doi">10.1089/cyber.2018.0110</pub-id>
+<pub-id pub-id-type="pmid">30334655</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0039"><mixed-citation publication-type="journal" id="cogs70290-cite-0039">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>C. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liao</surname>, <given-names>M. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>, <given-names>C. H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lin</surname>, <given-names>H. M.</given-names>
+</string-name> (<year>2022</year>). <article-title>An analysis of children’ interaction with an AI chatbot and its impact on their interest in reading</article-title>. <source>Computers &amp; Education</source>, <volume>189</volume>, <elocation-id>104576</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.compedu.2022.104576</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0040"><mixed-citation publication-type="journal" id="cogs70290-cite-0040">
+<string-name name-style="western">
+<surname>Loy</surname>, <given-names>J. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Demberg</surname>, <given-names>V.</given-names>
+</string-name> (<year>2023</year>). <article-title>Perspective taking reflects beliefs about partner sophistication: Modern computer partners versus basic computer and human partners</article-title>. <source>Cognitive Science</source>, <volume>47</volume>(<issue>12</issue>), <elocation-id>e13385</elocation-id>. <pub-id pub-id-type="doi">10.1111/cogs.13385</pub-id>
+<pub-id pub-id-type="pmid">38073609</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0041"><mixed-citation publication-type="book" id="cogs70290-cite-0041">
+<string-name name-style="western">
+<surname>Luck</surname>, <given-names>S. J.</given-names>
+</string-name> (<year>2014</year>). <source>An introduction to the ERP technique, second edition</source>. <publisher-name>MIT Press</publisher-name>. Retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://books.google.com.hk/books?id=y4-uAwAAQBAJ" ext-link-type="uri">https://books.google.com.hk/books?id=y4‐uAwAAQBAJ</ext-link>
+</mixed-citation></ref><ref id="cogs70290-bib-0043"><mixed-citation publication-type="journal" id="cogs70290-cite-0043">
+<string-name name-style="western">
+<surname>Mahmud</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Islam</surname>, <given-names>A. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahmed</surname>, <given-names>S. I.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Smolander</surname>, <given-names>K.</given-names>
+</string-name> (<year>2022</year>). <article-title>What influences algorithmic decision‐making? A systematic literature review on algorithm aversion</article-title>. <source>Technological Forecasting and Social Change</source>, <volume>175</volume>, <elocation-id>121390</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.techfore.2021.121390</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0044"><mixed-citation publication-type="journal" id="cogs70290-cite-0044">
+<string-name name-style="western">
+<surname>Maples</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cerit</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vishwanath</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Pea</surname>, <given-names>R.</given-names>
+</string-name> (<year>2024</year>). <article-title>Loneliness and suicide mitigation for students using GPT3‐enabled chatbots</article-title>. <source>npj Mental Health Research</source>, <volume>3</volume>(<issue>1</issue>), <fpage>4</fpage>. <pub-id pub-id-type="doi">10.1038/s44184-023-00047-6</pub-id>
+<pub-id pub-id-type="pmcid">PMC10955814</pub-id><pub-id pub-id-type="pmid">38609517</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0045"><mixed-citation publication-type="journal" id="cogs70290-cite-0045">
+<string-name name-style="western">
+<surname>Martin</surname>, <given-names>C. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garcia</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Potter</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Melinger</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Costa</surname>, <given-names>A.</given-names>
+</string-name> (<year>2016</year>). <article-title>Holiday or vacation? The processing of variation in vocabulary across dialects</article-title>. <source>Language, Cognition and Neuroscience</source>, <volume>31</volume>(<issue>3</issue>), <fpage>375</fpage>–<lpage>390</lpage>. <pub-id pub-id-type="doi">10.1080/23273798.2015.1100750</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0046"><mixed-citation publication-type="book" id="cogs70290-cite-0046">
+<string-name name-style="western">
+<surname>Martin</surname>, <given-names>R. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ford</surname>, <given-names>T.</given-names>
+</string-name> (<year>2018</year>). <source>The psychology of humor: An integrative approach</source>. <publisher-name>Academic Press</publisher-name>.</mixed-citation></ref><ref id="cogs70290-bib-0047"><mixed-citation publication-type="journal" id="cogs70290-cite-0047">
+<string-name name-style="western">
+<surname>Matuschek</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kliegl</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vasishth</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baayen</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bates</surname>, <given-names>D.</given-names>
+</string-name> (<year>2017</year>). <article-title>Balancing Type I error and power in linear mixed models</article-title>. <source>Journal of Memory and Language</source>, <volume>94</volume>, <fpage>305</fpage>–<lpage>315</lpage>. <pub-id pub-id-type="doi">10.1016/j.jml.2017.01.001</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0048"><mixed-citation publication-type="journal" id="cogs70290-cite-0048">
+<string-name name-style="western">
+<surname>Mayerhofer</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Schacht</surname>, <given-names>A.</given-names>
+</string-name> (<year>2015</year>). <article-title>From incoherence to mirth: Neuro‐cognitive processing of garden‐path jokes</article-title>. <source>Frontiers in Psychology</source>, <volume>6</volume>, <elocation-id>550</elocation-id>. <pub-id pub-id-type="doi">10.3389/fpsyg.2015.00550</pub-id>
+<pub-id pub-id-type="pmcid">PMC4429229</pub-id><pub-id pub-id-type="pmid">26029130</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0049"><mixed-citation publication-type="book" id="cogs70290-cite-0049">
+<string-name name-style="western">
+<surname>Maynez</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narayan</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bohnet</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>McDonald</surname>, <given-names>R.</given-names>
+</string-name> (<year>2020</year>). <article-title>On faithfulness and factuality in abstractive summarization</article-title>. In <article-title>
+Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics
+</article-title> (p. <fpage>1906</fpage>). <publisher-name>Association for Computational Linguistics</publisher-name>. Retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://aclanthology.org/2020.acl-main.173/" ext-link-type="uri">https://aclanthology.org/2020.acl‐main.173/</ext-link>
+</mixed-citation></ref><ref id="cogs70290-bib-0050"><mixed-citation publication-type="journal" id="cogs70290-cite-0050">
+<string-name name-style="western">
+<surname>Morkes</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kernal</surname>, <given-names>H. K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nass</surname>, <given-names>C.</given-names>
+</string-name> (<year>1999</year>). <article-title>Effects of humor in task‐oriented human−computer interaction and computer‐mediated communication: A direct test of SRCT theory</article-title>. <source>Human‐Computer Interaction</source>, <volume>14</volume>(<issue>4</issue>), <fpage>395</fpage>–<lpage>435</lpage>. <pub-id pub-id-type="doi">10.1207/S15327051HCI1404_2</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0051"><mixed-citation publication-type="journal" id="cogs70290-cite-0051">
+<string-name name-style="western">
+<surname>Oostenveld</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fries</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maris</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Schoffelen</surname>, <given-names>J. M.</given-names>
+</string-name> (<year>2011</year>). <article-title>FieldTrip: Open source software for advanced analysis of MEG, EEG, and invasive electrophysiological data</article-title>. <source>Computational Intelligence and Neuroscience</source>, <volume>2011</volume>(<issue>1</issue>), <elocation-id>156869</elocation-id>. <pub-id pub-id-type="doi">10.1155/2011/156869</pub-id>
+<pub-id pub-id-type="pmcid">PMC3021840</pub-id><pub-id pub-id-type="pmid">21253357</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0052"><mixed-citation publication-type="journal" id="cogs70290-cite-0052">
+<string-name name-style="western">
+<surname>Ovsyannikova</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Mello</surname>, <given-names>V. O.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Inzlicht</surname>, <given-names>M.</given-names>
+</string-name> (<year>2025</year>). <article-title>Third‐party evaluators perceive AI as more compassionate than expert humans</article-title>. <source>Communications Psychology</source>, <volume>3</volume>(<issue>1</issue>), <fpage>4</fpage>. <pub-id pub-id-type="doi">10.1038/s44271-024-00182-6</pub-id>
+<pub-id pub-id-type="pmcid">PMC11723910</pub-id><pub-id pub-id-type="pmid">39794410</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0053"><mixed-citation publication-type="journal" id="cogs70290-cite-0053">
+<string-name name-style="western">
+<surname>Perry</surname>, <given-names>A.</given-names>
+</string-name> (<year>2023</year>). <article-title>AI will never convey the essence of human empathy</article-title>. <source>Nature Human Behaviour</source>, <volume>7</volume>(<issue>11</issue>), <fpage>1808</fpage>–<lpage>1809</lpage>. <pub-id pub-id-type="doi">10.1038/s41562-023-01675-w</pub-id>
+<pub-id pub-id-type="pmid">37474839</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0054"><mixed-citation publication-type="miscellaneous" id="cogs70290-cite-0054">
+<string-name name-style="western">
+<surname>Powers</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kiesler</surname>, <given-names>S.</given-names>
+</string-name> (<year>2006</year>). <article-title>The advisor robot: Tracing people's mental model from a robot's physical attributes</article-title>. In <article-title>
+Proceedings of the 1st ACM SIGCHI/SIGART Conference on Human−Robot Interaction
+</article-title> (pp. <fpage>218</fpage>–<lpage>225</lpage>). <pub-id pub-id-type="doi">10.1145/1121241.1121280</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0055"><mixed-citation publication-type="miscellaneous" id="cogs70290-cite-0055">
+<string-name name-style="western">
+<surname>Powers</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kramer</surname>, <given-names>A. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lim</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuo</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>S. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kiesler</surname>, <given-names>S.</given-names>
+</string-name> (<year>2005</year>). <article-title>Eliciting information from people with a gendered humanoid robot</article-title>. In <article-title>
+IEEE International Workshop on Robot and Human Interactive Communication
+</article-title> (pp. <fpage>158</fpage>–<lpage>163</lpage>). <pub-id pub-id-type="doi">10.1109/ROMAN.2005.1513773</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0056"><mixed-citation publication-type="journal" id="cogs70290-cite-0056">
+<string-name name-style="western">
+<surname>Rabovsky</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hansen</surname>, <given-names>S. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>McClelland</surname>, <given-names>J. L.</given-names>
+</string-name> (<year>2018</year>). <article-title>Modelling the N400 brain potential as change in a probabilistic representation of meaning</article-title>. <source>Nature Human Behaviour</source>, <volume>2</volume>(<issue>9</issue>), <fpage>693</fpage>–<lpage>705</lpage>. <pub-id pub-id-type="doi">10.1038/s41562-018-0406-4</pub-id>
+<pub-id pub-id-type="pmid">31346278</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0058"><mixed-citation publication-type="journal" id="cogs70290-cite-0058">
+<string-name name-style="western">
+<surname>Rao</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z. G.</given-names>
+</string-name> (<year>2025</year>). <article-title>Comprehending semantic and syntactic anomalies in text attributed to an LLM versus a human: An ERP study</article-title>. <source>Applied Psycholinguistics</source>, <volume>46</volume>, <elocation-id>e51</elocation-id>. <pub-id pub-id-type="doi">10.1017/S0142716425100404</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0057"><mixed-citation publication-type="journal" id="cogs70290-cite-0057">
+<string-name name-style="western">
+<surname>Rao</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z. G.</given-names>
+</string-name> (<year>2026</year>). <article-title>Neural Dynamics of AI‐attributed Irony Reveal a Partial Intentional Stance</article-title>. <source>Communications Psychology</source>. <pub-id pub-id-type="doi">10.1038/s44271-026-00565-x</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0059"><mixed-citation publication-type="miscellaneous" id="cogs70290-cite-0059">
+<string-name name-style="western">
+<surname>Rawte</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sheth</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Das</surname>, <given-names>A.</given-names>
+</string-name> (<year>2023</year>). <article-title>
+A survey of hallucination in large foundation models
+</article-title>. arXiv preprint arXiv:2309.05922.</mixed-citation></ref><ref id="cogs70290-bib-0060"><mixed-citation publication-type="journal" id="cogs70290-cite-0060">
+<string-name name-style="western">
+<surname>Rheu</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dai</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meng</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Peng</surname>, <given-names>W.</given-names>
+</string-name> (<year>2024</year>). <article-title>When a chatbot disappoints you: Expectancy violation in human−chatbot interaction in a social support context</article-title>. <source>Communication Research</source>, <volume>51</volume>(<issue>7</issue>), <fpage>782</fpage>–<lpage>814</lpage>. <pub-id pub-id-type="doi">10.1177/00936502231221669</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0061"><mixed-citation publication-type="journal" id="cogs70290-cite-0061">
+<string-name name-style="western">
+<surname>Rubin</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arnon</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huppert</surname>, <given-names>J. D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Perry</surname>, <given-names>A.</given-names>
+</string-name> (<year>2024</year>). <article-title>Considering the role of human empathy in AI‐driven therapy</article-title>. <source>JMIR Mental Health</source>, <volume>11</volume>(<issue>1</issue>), <elocation-id>e56529</elocation-id>. <pub-id pub-id-type="doi">10.2196/56529</pub-id>
+<pub-id pub-id-type="pmcid">PMC11200042</pub-id><pub-id pub-id-type="pmid">38861302</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0062"><mixed-citation publication-type="journal" id="cogs70290-cite-0062">
+<string-name name-style="western">
+<surname>Rubin</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>J. Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zimmerman</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ong</surname>, <given-names>D. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goldenberg</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Perry</surname>, <given-names>A.</given-names>
+</string-name> (<year>2025</year>). <article-title>Comparing the value of perceived human versus AI‐generated empathy</article-title>. <source>Nature Human Behaviour</source>, <volume>9</volume>(<issue>11</issue>), <fpage>2345</fpage>–<lpage>2359</lpage>. <pub-id pub-id-type="doi">10.1038/s41562-025-02247-w</pub-id>
+<pub-id pub-id-type="pmid">40588597</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0063"><mixed-citation publication-type="journal" id="cogs70290-cite-0063">
+<string-name name-style="western">
+<surname>Ryskin</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stearns</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bergen</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eddy</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fedorenko</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gibson</surname>, <given-names>E.</given-names>
+</string-name> (<year>2021</year>). <article-title>An ERP index of real‐time error correction within a noisy‐channel framework of human communication</article-title>. <source>Neuropsychologia</source>, <volume>158</volume>, <elocation-id>107855</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.neuropsychologia.2021.107855</pub-id>
+<pub-id pub-id-type="pmid">33865848</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0064"><mixed-citation publication-type="journal" id="cogs70290-cite-0064">
+<string-name name-style="western">
+<surname>Schindler</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vormbrock</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kissler</surname>, <given-names>J.</given-names>
+</string-name> (<year>2019</year>). <article-title>Emotion in context: How sender predictability and identity affect processing of words as imminent personality feedback</article-title>. <source>Frontiers in Psychology</source>, <volume>10</volume>, <elocation-id>94</elocation-id>. <pub-id pub-id-type="doi">10.3389/fpsyg.2019.00094</pub-id>
+<pub-id pub-id-type="pmcid">PMC6367230</pub-id><pub-id pub-id-type="pmid">30774611</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0065"><mixed-citation publication-type="journal" id="cogs70290-cite-0065">
+<string-name name-style="western">
+<surname>Shen</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wang</surname>, <given-names>M.</given-names>
+</string-name> (<year>2023</year>). <article-title>Effects of social skills on lexical alignment in human−human interaction and human−computer interaction</article-title>. <source>Computers in Human Behavior</source>, <volume>143</volume>, <elocation-id>107718</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.chb.2023.107718</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0066"><mixed-citation publication-type="journal" id="cogs70290-cite-0066">
+<string-name name-style="western">
+<surname>Sherman</surname>, <given-names>L. W.</given-names>
+</string-name> (<year>1988</year>). <article-title>Humor and social distance in elementary school children</article-title>. <source>Humor</source>, <volume>1</volume>(<issue>4</issue>), <elocation-id>389404</elocation-id>.</mixed-citation></ref><ref id="cogs70290-bib-0067"><mixed-citation publication-type="journal" id="cogs70290-cite-0067">
+<string-name name-style="western">
+<surname>Shibata</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Terasawa</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Osumi</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Masui</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ito</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sato</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Umeda</surname>, <given-names>S.</given-names>
+</string-name> (<year>2017</year>). <article-title>Time course and localization of brain activity in humor comprehension: An ERP/sLORETA study</article-title>. <source>Brain Research</source>, <volume>1657</volume>, <fpage>215</fpage>–<lpage>222</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.brainres.2016.12.010</pub-id><pub-id pub-id-type="pmid">28007611</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0068"><mixed-citation publication-type="journal" id="cogs70290-cite-0068">
+<string-name name-style="western">
+<surname>Shteynberg</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halpern</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sadovnik</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garthoff</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perry</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hay</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montemayor</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olson</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hulsey</surname>, <given-names>T. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Fairweather</surname>, <given-names>A.</given-names>
+</string-name> (<year>2024</year>). <article-title>Does it matter if empathic AI has no empathy?</article-title>
+<source>Nature Machine Intelligence</source>, <volume>6</volume>(<issue>5</issue>), <fpage>496</fpage>–<lpage>497</lpage>. <pub-id pub-id-type="doi">10.1038/s42256-024-00841-7</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0069"><mixed-citation publication-type="journal" id="cogs70290-cite-0069">
+<string-name name-style="western">
+<surname>Silvia</surname>, <given-names>P. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Greengross</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cotter</surname>, <given-names>K. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christensen</surname>, <given-names>A. P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gredlein</surname>, <given-names>J. M.</given-names>
+</string-name> (<year>2021</year>). <article-title>If you're funny and you know it: Personality, gender, and people's ratings of their attempts at humor</article-title>. <source>Journal of Research in Personality</source>, <volume>92</volume>, <elocation-id>104089</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jrp.2021.104089</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0070"><mixed-citation publication-type="book" id="cogs70290-cite-0070">
+<string-name name-style="western">
+<surname>Suls</surname>, <given-names>J. M.</given-names>
+</string-name> (<year>1972</year>). <part-title>A two‐stage model for the appreciation of jokes and cartoons: An information‐processing analysis</part-title>. In <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Goldstein</surname>
+</string-name>
+</person-group> &amp; <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>P. E.</given-names>
+<surname>McGhee</surname>
+</string-name>
+</person-group> (Eds.), <source>The psychology of humor: Theoretical perspectives and empirical issues</source> (vol. <volume>1</volume>, pp. <fpage>81</fpage>–<lpage>100</lpage>).</mixed-citation></ref><ref id="cogs70290-bib-0071"><mixed-citation publication-type="book" id="cogs70290-cite-0071">
+<string-name name-style="western">
+<surname>Suls</surname>, <given-names>J.</given-names>
+</string-name> (<year>1983</year>). <part-title>Cognitive processes in humor appreciation</part-title>. In <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>P. E.</given-names>
+<surname>McGhee</surname>
+</string-name>
+</person-group> &amp; <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Goldstein</surname>
+</string-name>
+</person-group> (Eds.), <source>Handbook of humor research: Volume 1: Basic issues</source> (pp. <fpage>39</fpage>–<lpage>57</lpage>). <pub-id pub-id-type="doi">10.1007/978-1-4612-5572-7_3</pub-id>
+</mixed-citation></ref><ref id="cogs70290-bib-0072"><mixed-citation publication-type="journal" id="cogs70290-cite-0072">
+<string-name name-style="western">
+<surname>Winkler</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haufe</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tangermann</surname>, <given-names>M.</given-names>
+</string-name> (<year>2011</year>). <article-title>Automatic classification of artifactual ICA‐components for artifact removal in EEG signals</article-title>. <source>Behavioral and Brain Functions</source>, <volume>7</volume>(<issue>1</issue>), <elocation-id>30</elocation-id>. <pub-id pub-id-type="doi">10.1186/1744-9081-7-30</pub-id>
+<pub-id pub-id-type="pmcid">PMC3175453</pub-id><pub-id pub-id-type="pmid">21810266</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0073"><mixed-citation publication-type="journal" id="cogs70290-cite-0073">
+<string-name name-style="western">
+<surname>Wu</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z. G.</given-names>
+</string-name> (<year>2026</year>). <article-title>Speaker effects in language comprehension: An integrative model of language and speaker processing</article-title>. <source>Psychonomic Bulletin &amp; Review</source>, <volume>33</volume>(<issue>4</issue>), <elocation-id>138</elocation-id>. <pub-id pub-id-type="doi">10.3758/s13423-026-02896-6</pub-id>
+<pub-id pub-id-type="pmcid">PMC13079513</pub-id><pub-id pub-id-type="pmid">41981357</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0074"><mixed-citation publication-type="journal" id="cogs70290-cite-0074">
+<string-name name-style="western">
+<surname>Wu</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z. G.</given-names>
+</string-name> (<year>2026b</year>). <article-title>When a man says he is pregnant: Event‐related potential evidence for a rational account of speaker‐contextualized language comprehension</article-title>. <source>Journal of Cognitive Neuroscience</source>, <volume>38</volume>(<issue>3</issue>), <fpage>545</fpage>–<lpage>560</lpage>. <pub-id pub-id-type="doi">10.1162/JOCN.a.102</pub-id>
+<pub-id pub-id-type="pmid">40971556</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0075"><mixed-citation publication-type="journal" id="cogs70290-cite-0075">
+<string-name name-style="western">
+<surname>Wu</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duan</surname>, <given-names>X.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z. G.</given-names>
+</string-name> (<year>2024</year>). <article-title>Speaker demographics modulate listeners’ neural correlates of spoken word processing</article-title>. <source>Journal of Cognitive Neuroscience</source>, <volume>36</volume>(<issue>10</issue>), <fpage>2208</fpage>–<lpage>2226</lpage>. <pub-id pub-id-type="doi">10.1162/jocn_a_02225</pub-id>
+<pub-id pub-id-type="pmid">39023368</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0076"><mixed-citation publication-type="journal" id="cogs70290-cite-0076">
+<string-name name-style="western">
+<surname>Wu</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rao</surname>, <given-names>X.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z. G.</given-names>
+</string-name> (<year>2025</year>). <article-title>Probabilistic adaptation of language comprehension for individual speakers: Evidence from neural oscillations</article-title>. <source>Social Cognitive and Affective Neuroscience</source>, <volume>20</volume>(<issue>1</issue>), <elocation-id>nsaf085</elocation-id>. <pub-id pub-id-type="doi">10.1093/scan/nsaf085</pub-id>
+<pub-id pub-id-type="pmcid">PMC12542498</pub-id><pub-id pub-id-type="pmid">40811040</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0077"><mixed-citation publication-type="journal" id="cogs70290-cite-0077">
+<string-name name-style="western">
+<surname>Yin</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jia</surname>, <given-names>N.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wakslak</surname>, <given-names>C. J.</given-names>
+</string-name> (<year>2024</year>). <article-title>AI can help people feel heard, but an AI label diminishes this impact</article-title>. <source>Proceedings of the National Academy of Sciences</source>, <volume>121</volume>(<issue>14</issue>), <elocation-id>e2319112121</elocation-id>. <pub-id pub-id-type="doi">10.1073/pnas.2319112121</pub-id>
+<pub-id pub-id-type="pmcid">PMC10998586</pub-id><pub-id pub-id-type="pmid">38551835</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0078"><mixed-citation publication-type="journal" id="cogs70290-cite-0078">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cai</surname>, <given-names>Z. G.</given-names>
+</string-name> (<year>2026</year>). <article-title>Perspective alignment in dialogue: The role of interlocutor's linguistic competence and communicative goals</article-title>. <source>Cognition</source>, <volume>273</volume>, <elocation-id>106526</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.cognition.2026.106526</pub-id>
+<pub-id pub-id-type="pmid">41850004</pub-id></mixed-citation></ref><ref id="cogs70290-bib-0079"><mixed-citation publication-type="journal" id="cogs70290-cite-0079">
+<string-name name-style="western">
+<surname>Zheng</surname>, <given-names>W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wang</surname>, <given-names>X.</given-names>
+</string-name> (<year>2023</year>). <article-title>Frame‐shifting instead of incongruity is necessary for pun comprehension: Evidence from an ERP study on Chinese homophone puns</article-title>. <source>Language, Cognition and Neuroscience</source>, <volume>38</volume>(<issue>8</issue>), <fpage>1068</fpage>–<lpage>1081</lpage>. <pub-id pub-id-type="doi">10.1080/23273798.2023.2192509</pub-id>
+</mixed-citation></ref></ref-list></back></article></pmc-articleset>

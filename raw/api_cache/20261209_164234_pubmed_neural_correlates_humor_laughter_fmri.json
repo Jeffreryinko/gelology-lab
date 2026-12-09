@@ -1,0 +1,399 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "27940151",
+      "27199791",
+      "26290235"
+    ],
+    "27940151": {
+      "uid": "27940151",
+      "pubdate": "2017 Jan 27",
+      "epubdate": "2016 Dec 9",
+      "source": "Neuropsychologia",
+      "authors": [
+        {
+          "name": "Lavan N",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Rankin G",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Lorking N",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Scott S",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "McGettigan C",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "McGettigan C",
+      "title": "Neural correlates of the affective properties of spontaneous and volitional laughter types.",
+      "sorttitle": "neural correlates of the affective properties of spontaneous and volitional laughter types",
+      "volume": "95",
+      "issue": "",
+      "pages": "30-39",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "0020713",
+      "issn": "0028-3932",
+      "essn": "1873-3514",
+      "pubtype": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "27940151"
+        },
+        {
+          "idtype": "mid",
+          "idtypen": 8,
+          "value": "EMS77793"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC6022808"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC6022808;manuscript-id: EMS77793;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1016/j.neuropsychologia.2016.12.012"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "S0028-3932(16)30450-X"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2016/10/26 00:00"
+        },
+        {
+          "pubstatus": "revised",
+          "date": "2016/12/06 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2016/12/07 00:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2016/12/13 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2017/05/10 06:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2016/12/13 06:00"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2018/06/28 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 42,
+      "fulljournalname": "Neuropsychologia",
+      "elocationid": "doi: 10.1016/j.neuropsychologia.2016.12.012",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2017/01/27 00:00",
+      "sortfirstauthor": "Lavan N",
+      "vernaculartitle": ""
+    },
+    "27199791": {
+      "uid": "27199791",
+      "pubdate": "2016",
+      "epubdate": "2016 Apr 26",
+      "source": "Front Psychol",
+      "authors": [
+        {
+          "name": "Chan YC",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Chan YC",
+      "title": "Neural Correlates of Sex/Gender Differences in Humor Processing for Different Joke Types.",
+      "sorttitle": "neural correlates of sex gender differences in humor processing for different joke types",
+      "volume": "7",
+      "issue": "",
+      "pages": "536",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "101550902",
+      "issn": "1664-1078",
+      "essn": "1664-1078",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed",
+      "pubstatus": "258",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "27199791"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC4844976"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC4844976;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.3389/fpsyg.2016.00536"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2015/09/10 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2016/03/31 00:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2016/05/21 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2016/05/21 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2016/05/21 06:01"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2016/04/26 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 100,
+      "fulljournalname": "Frontiers in psychology",
+      "elocationid": "doi: 10.3389/fpsyg.2016.00536",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2016/04/26 00:00",
+      "sortfirstauthor": "Chan YC",
+      "vernaculartitle": ""
+    },
+    "26290235": {
+      "uid": "26290235",
+      "pubdate": "2015 Aug 19",
+      "epubdate": "",
+      "source": "J Neurosci",
+      "authors": [
+        {
+          "name": "Meletti S",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Vaudano AE",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Pizza F",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Ruggieri A",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Vandi S",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Teggi A",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Franceschini C",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Benuzzi F",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Nichelli PF",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Plazzi G",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Plazzi G",
+      "title": "The Brain Correlates of Laugh and Cataplexy in Childhood Narcolepsy.",
+      "sorttitle": "brain correlates of laugh and cataplexy in childhood narcolepsy",
+      "volume": "35",
+      "issue": "33",
+      "pages": "11583-94",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "8102140",
+      "issn": "0270-6474",
+      "essn": "1529-2401",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "4",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "26290235"
+        },
+        {
+          "idtype": "pmc",
+          "idtypen": 8,
+          "value": "PMC6605239"
+        },
+        {
+          "idtype": "pmcid",
+          "idtypen": 5,
+          "value": "pmc-id: PMC6605239;"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1523/JNEUROSCI.0840-15.2015"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "35/33/11583"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "entrez",
+          "date": "2015/08/21 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2015/08/21 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2015/11/06 06:00"
+        },
+        {
+          "pubstatus": "pmc-release",
+          "date": "2016/02/19 00:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": 56,
+      "fulljournalname": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "elocationid": "doi: 10.1523/JNEUROSCI.0840-15.2015",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2015/08/19 00:00",
+      "sortfirstauthor": "Meletti S",
+      "vernaculartitle": ""
+    }
+  }
+}

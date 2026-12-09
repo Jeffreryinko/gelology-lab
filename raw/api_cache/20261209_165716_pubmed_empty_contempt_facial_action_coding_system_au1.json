@@ -1,0 +1,42 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "0",
+    "retmax": "0",
+    "retstart": "0",
+    "idlist": [],
+    "translationset": [
+      {
+        "from": "contempt",
+        "to": "\"disgust\"[MeSH Terms] OR \"disgust\"[All Fields] OR \"contempt\"[All Fields]"
+      },
+      {
+        "from": "facial",
+        "to": "\"face\"[MeSH Terms] OR \"face\"[All Fields] OR \"facial\"[All Fields] OR \"facials\"[All Fields]"
+      },
+      {
+        "from": "action",
+        "to": "\"action\"[All Fields] OR \"action's\"[All Fields] OR \"actions\"[All Fields]"
+      },
+      {
+        "from": "coding",
+        "to": "\"clinical coding\"[MeSH Terms] OR (\"clinical\"[All Fields] AND \"coding\"[All Fields]) OR \"clinical coding\"[All Fields] OR \"coding\"[All Fields] OR \"coded\"[All Fields] OR \"codes\"[All Fields] OR \"codings\"[All Fields]"
+      },
+      {
+        "from": "system",
+        "to": "\"system\"[All Fields] OR \"system's\"[All Fields] OR \"systems\"[All Fields]"
+      }
+    ],
+    "querytranslation": "(\"disgust\"[MeSH Terms] OR \"disgust\"[All Fields] OR \"contempt\"[All Fields]) AND (\"face\"[MeSH Terms] OR \"face\"[All Fields] OR \"facial\"[All Fields] OR \"facials\"[All Fields]) AND (\"action\"[All Fields] OR \"action s\"[All Fields] OR \"actions\"[All Fields]) AND (\"clinical coding\"[MeSH Terms] OR (\"clinical\"[All Fields] AND \"coding\"[All Fields]) OR \"clinical coding\"[All Fields] OR \"coding\"[All Fields] OR \"coded\"[All Fields] OR \"codes\"[All Fields] OR \"codings\"[All Fields]) AND (\"system\"[All Fields] OR \"system s\"[All Fields] OR \"systems\"[All Fields]) AND \"AU14\"[All Fields]",
+    "warninglist": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [],
+      "outputmessages": [
+        "No items found."
+      ]
+    }
+  }
+}

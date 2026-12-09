@@ -1,0 +1,1141 @@
+{
+  "id": "https://openalex.org/W3152902698",
+  "doi": "https://doi.org/10.1080/09524622.2021.1905065",
+  "title": "Play vocalisations and human laughter: a comparative review",
+  "display_name": "Play vocalisations and human laughter: a comparative review",
+  "alternate_titles": [],
+  "publication_year": 2021,
+  "publication_date": "2021-04-19",
+  "publication_date_precision": "day",
+  "ids": {
+    "openalex": "https://openalex.org/W3152902698",
+    "doi": "https://doi.org/10.1080/09524622.2021.1905065",
+    "mag": "3152902698"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.1080/09524622.2021.1905065",
+    "doi": "https://doi.org/10.1080/09524622.2021.1905065",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1080/09524622.2021.1905065",
+    "pdf_url": null,
+    "source": {
+      "id": "https://openalex.org/S121334040",
+      "display_name": "Bioacoustics",
+      "issn_l": "0952-4622",
+      "issn": [
+        "0952-4622",
+        "2165-0586"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+        "cwts-core",
+        "dongbi-c",
+        "jufo-1",
+        "norway-1",
+        "poland-70",
+        "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320547",
+      "host_organization_name": "Taylor & Francis",
+      "host_organization_lineage": [
+        "https://openalex.org/P4310320547",
+        "https://openalex.org/P4310320449"
+      ],
+      "host_organization_lineage_names": [
+        "Taylor & Francis",
+        "Informa"
+      ],
+      "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Bioacoustics",
+    "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+    "https://openalex.org/W3152902698"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+    "crossref"
+  ],
+  "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5054739369",
+        "display_name": "Sasha L. Winkler",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0002-6672-7929",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-6672-7929"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I161318765",
+          "display_name": "University of California, Los Angeles",
+          "ror": "https://ror.org/046rm7j60",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I161318765"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Sasha L. Winkler",
+      "raw_affiliation_strings": [
+        "Department of Anthropology, University of California, Los Angeles, CA, USA",
+        "UCLA Center for Behavior, Evolution, and Culture"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-6672-7929",
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Department of Anthropology, University of California, Los Angeles, CA, USA",
+          "institution_ids": [
+            "https://openalex.org/I161318765"
+          ]
+        },
+        {
+          "raw_affiliation_string": "UCLA Center for Behavior, Evolution, and Culture",
+          "institution_ids": [
+            "https://openalex.org/I161318765"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5017659191",
+        "display_name": "Gregory A. Bryant",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0002-7240-4026",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-7240-4026"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I161318765",
+          "display_name": "University of California, Los Angeles",
+          "ror": "https://ror.org/046rm7j60",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I161318765"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Gregory A. Bryant",
+      "raw_affiliation_strings": [
+        "Department of Communication, University of California, Los Angeles, CA, USA",
+        "UCLA Center for Behavior, Evolution, and Culture"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7240-4026",
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Department of Communication, University of California, Los Angeles, CA, USA",
+          "institution_ids": [
+            "https://openalex.org/I161318765"
+          ]
+        },
+        {
+          "raw_affiliation_string": "UCLA Center for Behavior, Evolution, and Culture",
+          "institution_ids": [
+            "https://openalex.org/I161318765"
+          ]
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+    "https://openalex.org/A5017659191"
+  ],
+  "corresponding_institution_ids": [
+    "https://openalex.org/I161318765"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 6.445,
+  "has_fulltext": false,
+  "cited_by_count": 57,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+    "value": 0.98282955,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+    "min": 96,
+    "max": 97
+  },
+  "biblio": {
+    "volume": "30",
+    "issue": "5",
+    "first_page": "499",
+    "last_page": "526"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10699",
+    "display_name": "Primate Behavior and Ecology",
+    "score": 0.6054999828338623,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1105",
+      "display_name": "Ecology, Evolution, Behavior and Systematics"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/11",
+      "display_name": "Agricultural and Biological Sciences"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10699",
+      "display_name": "Primate Behavior and Ecology",
+      "score": 0.6054999828338623,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1105",
+        "display_name": "Ecology, Evolution, Behavior and Systematics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/11",
+        "display_name": "Agricultural and Biological Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11665",
+      "display_name": "Animal Vocal Communication and Behavior",
+      "score": 0.2768999934196472,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1105",
+        "display_name": "Ecology, Evolution, Behavior and Systematics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/11",
+        "display_name": "Agricultural and Biological Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/1",
+        "display_name": "Life Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11795",
+      "display_name": "Humor Studies and Applications",
+      "score": 0.08780000358819962,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3207",
+        "display_name": "Social Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/play-signals",
+      "display_name": "play signals",
+      "score": 0.6620000004768372
+    },
+    {
+      "id": "https://openalex.org/keywords/great-apes",
+      "display_name": "great apes",
+      "score": 0.6520000100135803
+    },
+    {
+      "id": "https://openalex.org/keywords/panting",
+      "display_name": "panting",
+      "score": 0.6769999861717224
+    },
+    {
+      "id": "https://openalex.org/keywords/social-play",
+      "display_name": "social play",
+      "score": 0.5440000295639038
+    },
+    {
+      "id": "https://openalex.org/keywords/primate-vocal-communication",
+      "display_name": "primate vocal communication",
+      "score": 0.6589999794960022
+    },
+    {
+      "id": "https://openalex.org/keywords/acoustic-signals",
+      "display_name": "acoustic signals",
+      "score": 0.3880000114440918
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C2780775679",
+      "wikidata": "https://www.wikidata.org/wiki/Q170579",
+      "display_name": "Laughter",
+      "level": 2,
+      "score": 0.9019050598144531
+    },
+    {
+      "id": "https://openalex.org/C2779448149",
+      "wikidata": "https://www.wikidata.org/wiki/Q191797",
+      "display_name": "Aggression",
+      "level": 2,
+      "score": 0.5131221413612366
+    },
+    {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.49909424781799316
+    },
+    {
+      "id": "https://openalex.org/C180747234",
+      "wikidata": "https://www.wikidata.org/wiki/Q23373",
+      "display_name": "Cognitive psychology",
+      "level": 1,
+      "score": 0.48716017603874207
+    },
+    {
+      "id": "https://openalex.org/C14036430",
+      "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+      "display_name": "Function (biology)",
+      "level": 2,
+      "score": 0.46899843215942383
+    },
+    {
+      "id": "https://openalex.org/C46312422",
+      "wikidata": "https://www.wikidata.org/wiki/Q11024",
+      "display_name": "Communication",
+      "level": 1,
+      "score": 0.43875303864479065
+    },
+    {
+      "id": "https://openalex.org/C188147891",
+      "wikidata": "https://www.wikidata.org/wiki/Q147638",
+      "display_name": "Cognitive science",
+      "level": 1,
+      "score": 0.34486865997314453
+    },
+    {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.23493468761444092
+    },
+    {
+      "id": "https://openalex.org/C78458016",
+      "wikidata": "https://www.wikidata.org/wiki/Q840400",
+      "display_name": "Evolutionary biology",
+      "level": 1,
+      "score": 0.19880974292755127
+    },
+    {
+      "id": "https://openalex.org/C138496976",
+      "wikidata": "https://www.wikidata.org/wiki/Q175002",
+      "display_name": "Developmental psychology",
+      "level": 1,
+      "score": 0.1935526728630066
+    },
+    {
+      "id": "https://openalex.org/C77805123",
+      "wikidata": "https://www.wikidata.org/wiki/Q161272",
+      "display_name": "Social psychology",
+      "level": 1,
+      "score": 0.186125248670578
+    }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+    {
+      "id": "doi:10.1080/09524622.2021.1905065",
+      "doi": "https://doi.org/10.1080/09524622.2021.1905065",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1080/09524622.2021.1905065",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S121334040",
+        "display_name": "Bioacoustics",
+        "issn_l": "0952-4622",
+        "issn": [
+          "0952-4622",
+          "2165-0586"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "is_suspected_hijacked": false,
+        "listed_in": [
+          "cwts-core",
+          "dongbi-c",
+          "jufo-1",
+          "norway-1",
+          "poland-70",
+          "russia-white-list-1"
+        ],
+        "host_organization": "https://openalex.org/P4310320547",
+        "host_organization_name": "Taylor & Francis",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320547",
+          "https://openalex.org/P4310320449"
+        ],
+        "host_organization_lineage_names": [
+          "Taylor & Francis",
+          "Informa"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Bioacoustics",
+      "raw_type": "journal-article"
+    }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [
+    {
+      "id": "https://openalex.org/G441755652",
+      "display_name": "Graduate Research Fellowship Program (GRFP)",
+      "funder_award_id": "2034835",
+      "funder_id": "https://openalex.org/F4320306076",
+      "funder_display_name": "National Science Foundation"
+    },
+    {
+      "id": "https://openalex.org/G8218921012",
+      "display_name": "Graduate Research Fellowship Program (GRFP)",
+      "funder_award_id": "1650604",
+      "funder_id": "https://openalex.org/F4320306076",
+      "funder_display_name": "National Science Foundation"
+    }
+  ],
+  "funders": [
+    {
+      "id": "https://openalex.org/F4320306076",
+      "display_name": "National Science Foundation",
+      "ror": "https://ror.org/021nxhr62"
+    }
+  ],
+  "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 143,
+  "referenced_works": [
+    "https://openalex.org/W7596757",
+    "https://openalex.org/W129859260",
+    "https://openalex.org/W824406847",
+    "https://openalex.org/W1480341257",
+    "https://openalex.org/W1503181416",
+    "https://openalex.org/W1540672282",
+    "https://openalex.org/W1582958924",
+    "https://openalex.org/W1595269884",
+    "https://openalex.org/W1964127744",
+    "https://openalex.org/W1967201156",
+    "https://openalex.org/W1968723645",
+    "https://openalex.org/W1969761120",
+    "https://openalex.org/W1969816564",
+    "https://openalex.org/W1969979059",
+    "https://openalex.org/W1971421824",
+    "https://openalex.org/W1972020113",
+    "https://openalex.org/W1972973599",
+    "https://openalex.org/W1976021940",
+    "https://openalex.org/W1976063088",
+    "https://openalex.org/W1980950346",
+    "https://openalex.org/W1983461657",
+    "https://openalex.org/W1986149871",
+    "https://openalex.org/W1990667565",
+    "https://openalex.org/W1991667752",
+    "https://openalex.org/W1994128721",
+    "https://openalex.org/W1994447565",
+    "https://openalex.org/W1995261314",
+    "https://openalex.org/W1996255965",
+    "https://openalex.org/W1998736074",
+    "https://openalex.org/W1999361000",
+    "https://openalex.org/W2001851711",
+    "https://openalex.org/W2002774430",
+    "https://openalex.org/W2005866423",
+    "https://openalex.org/W2009375902",
+    "https://openalex.org/W2010687531",
+    "https://openalex.org/W2011300663",
+    "https://openalex.org/W2011967159",
+    "https://openalex.org/W2013545920",
+    "https://openalex.org/W2014224395",
+    "https://openalex.org/W2014497225",
+    "https://openalex.org/W2021746991",
+    "https://openalex.org/W2022492903",
+    "https://openalex.org/W2024913236",
+    "https://openalex.org/W2028556230",
+    "https://openalex.org/W2031202754",
+    "https://openalex.org/W2032758964",
+    "https://openalex.org/W2033805826",
+    "https://openalex.org/W2034056817",
+    "https://openalex.org/W2034471684",
+    "https://openalex.org/W2035536194",
+    "https://openalex.org/W2035958319",
+    "https://openalex.org/W2036532454",
+    "https://openalex.org/W2040688924",
+    "https://openalex.org/W2042530206",
+    "https://openalex.org/W2043414753",
+    "https://openalex.org/W2044340743",
+    "https://openalex.org/W2045120602",
+    "https://openalex.org/W2046477426",
+    "https://openalex.org/W2049537072",
+    "https://openalex.org/W2052049649",
+    "https://openalex.org/W2054029768",
+    "https://openalex.org/W2054120307",
+    "https://openalex.org/W2055055431",
+    "https://openalex.org/W2056070542",
+    "https://openalex.org/W2058538217",
+    "https://openalex.org/W2066726873",
+    "https://openalex.org/W2070073817",
+    "https://openalex.org/W2076068537",
+    "https://openalex.org/W2076578604",
+    "https://openalex.org/W2077203928",
+    "https://openalex.org/W2077606547",
+    "https://openalex.org/W2078703520",
+    "https://openalex.org/W2079202738",
+    "https://openalex.org/W2080827489",
+    "https://openalex.org/W2085266721",
+    "https://openalex.org/W2087238006",
+    "https://openalex.org/W2089395246",
+    "https://openalex.org/W2094491705",
+    "https://openalex.org/W2095454455",
+    "https://openalex.org/W2095987537",
+    "https://openalex.org/W2099756125",
+    "https://openalex.org/W2102168668",
+    "https://openalex.org/W2103493245",
+    "https://openalex.org/W2108498340",
+    "https://openalex.org/W2115209044",
+    "https://openalex.org/W2115450917",
+    "https://openalex.org/W2119712011",
+    "https://openalex.org/W2121671666",
+    "https://openalex.org/W2121877182",
+    "https://openalex.org/W2124078849",
+    "https://openalex.org/W2124967403",
+    "https://openalex.org/W2130778901",
+    "https://openalex.org/W2135156235",
+    "https://openalex.org/W2141814871",
+    "https://openalex.org/W2147400761",
+    "https://openalex.org/W2148623331",
+    "https://openalex.org/W2153987094",
+    "https://openalex.org/W2163914969",
+    "https://openalex.org/W2184750625",
+    "https://openalex.org/W2239398084",
+    "https://openalex.org/W2254909196",
+    "https://openalex.org/W2316464803",
+    "https://openalex.org/W2322973513",
+    "https://openalex.org/W2327414722",
+    "https://openalex.org/W2327639534",
+    "https://openalex.org/W2338743318",
+    "https://openalex.org/W2344002455",
+    "https://openalex.org/W2475821472",
+    "https://openalex.org/W2487503706",
+    "https://openalex.org/W2490143526",
+    "https://openalex.org/W2499052727",
+    "https://openalex.org/W2501083201",
+    "https://openalex.org/W2508477805",
+    "https://openalex.org/W2537943563",
+    "https://openalex.org/W2552081219",
+    "https://openalex.org/W2597843411",
+    "https://openalex.org/W2604948112",
+    "https://openalex.org/W2611786193",
+    "https://openalex.org/W2619259186",
+    "https://openalex.org/W2742203618",
+    "https://openalex.org/W2758277579",
+    "https://openalex.org/W2759837100",
+    "https://openalex.org/W2769319385",
+    "https://openalex.org/W2804817493",
+    "https://openalex.org/W2883418034",
+    "https://openalex.org/W2911726488",
+    "https://openalex.org/W2921642911",
+    "https://openalex.org/W2943014698",
+    "https://openalex.org/W2946466504",
+    "https://openalex.org/W2952098939",
+    "https://openalex.org/W2975926423",
+    "https://openalex.org/W3006348816",
+    "https://openalex.org/W3006556226",
+    "https://openalex.org/W3021699619",
+    "https://openalex.org/W3037897005",
+    "https://openalex.org/W3088669685",
+    "https://openalex.org/W3091883239",
+    "https://openalex.org/W4210499011",
+    "https://openalex.org/W4235808493",
+    "https://openalex.org/W4244096879",
+    "https://openalex.org/W4388215834",
+    "https://openalex.org/W7058176671",
+    "https://openalex.org/W7068273030"
+  ],
+  "related_works": [
+    "https://openalex.org/W2033805826",
+    "https://openalex.org/W3021699619",
+    "https://openalex.org/W6981699392",
+    "https://openalex.org/W2811315701",
+    "https://openalex.org/W4242405093",
+    "https://openalex.org/W6987233247",
+    "https://openalex.org/W4296780094",
+    "https://openalex.org/W4389062679",
+    "https://openalex.org/W2147400761",
+    "https://openalex.org/W1819815377"
+  ],
+  "abstract_inverted_index": {
+    "Complex": [
+      0
+    ],
+    "social": [
+      1,
+      128,
+      152,
+      198
+    ],
+    "play": [
+      2,
+      35,
+      47,
+      56,
+      87,
+      170
+    ],
+    "is": [
+      3
+    ],
+    "well-documented": [
+      4
+    ],
+    "across": [
+      5,
+      49,
+      89,
+      172
+    ],
+    "many": [
+      6,
+      90
+    ],
+    "animals.": [
+      7
+    ],
+    "During": [
+      8
+    ],
+    "play,": [
+      9
+    ],
+    "animals": [
+      10
+    ],
+    "often": [
+      11,
+      106
+    ],
+    "use": [
+      12
+    ],
+    "signals": [
+      13,
+      57
+    ],
+    "that": [
+      14,
+      40,
+      54,
+      114,
+      143
+    ],
+    "facilitate": [
+      15
+    ],
+    "beneficial": [
+      16
+    ],
+    "interactions": [
+      17
+    ],
+    "and": [
+      18,
+      73,
+      83,
+      103,
+      157,
+      182
+    ],
+    "reduce": [
+      19
+    ],
+    "potential": [
+      20
+    ],
+    "costs,": [
+      21
+    ],
+    "such": [
+      22
+    ],
+    "as": [
+      23
+    ],
+    "escalation": [
+      24
+    ],
+    "to": [
+      25,
+      33,
+      132
+    ],
+    "aggression.": [
+      26
+    ],
+    "Although": [
+      27
+    ],
+    "greater": [
+      28
+    ],
+    "focus": [
+      29
+    ],
+    "has": [
+      30
+    ],
+    "been": [
+      31
+    ],
+    "given": [
+      32
+    ],
+    "visual": [
+      34
+    ],
+    "signals,": [
+      36
+    ],
+    "here": [
+      37
+    ],
+    "we": [
+      38
+    ],
+    "demonstrate": [
+      39
+    ],
+    "vocalisations": [
+      41,
+      88,
+      100,
+      171
+    ],
+    "constitute": [
+      42
+    ],
+    "a": [
+      43,
+      66,
+      135,
+      139,
+      146,
+      163
+    ],
+    "widespread": [
+      44
+    ],
+    "mode": [
+      45
+    ],
+    "of": [
+      46,
+      109,
+      122,
+      149,
+      169,
+      184,
+      196
+    ],
+    "signalling": [
+      48
+    ],
+    "species.": [
+      50,
+      76
+    ],
+    "Our": [
+      51
+    ],
+    "review": [
+      52,
+      161
+    ],
+    "indicates": [
+      53
+    ],
+    "vocal": [
+      55
+    ],
+    "are": [
+      58,
+      69
+    ],
+    "usually": [
+      59
+    ],
+    "inconspicuous,": [
+      60
+    ],
+    "although": [
+      61
+    ],
+    "loud": [
+      62
+    ],
+    "vocalisations,": [
+      63
+    ],
+    "which": [
+      64,
+      175
+    ],
+    "suggest": [
+      65
+    ],
+    "broadcast": [
+      67
+    ],
+    "function,": [
+      68
+    ],
+    "present": [
+      70
+    ],
+    "in": [
+      71,
+      79,
+      101,
+      154,
+      188
+    ],
+    "humans": [
+      72,
+      80
+    ],
+    "some": [
+      74
+    ],
+    "other": [
+      75,
+      96,
+      104,
+      150
+    ],
+    "Spontaneous": [
+      77
+    ],
+    "laughter": [
+      78,
+      116,
+      131,
+      186
+    ],
+    "shares": [
+      81
+    ],
+    "acoustic": [
+      82
+    ],
+    "functional": [
+      84
+    ],
+    "characteristics": [
+      85
+    ],
+    "with": [
+      86,
+      95,
+      145
+    ],
+    "species,": [
+      91
+    ],
+    "but": [
+      92
+    ],
+    "most": [
+      93
+    ],
+    "notably": [
+      94
+    ],
+    "great": [
+      97
+    ],
+    "apes.": [
+      98
+    ],
+    "Play": [
+      99
+    ],
+    "primates": [
+      102
+    ],
+    "mammals": [
+      105
+    ],
+    "include": [
+      107
+    ],
+    "sounds": [
+      108
+    ],
+    "panting,": [
+      110
+    ],
+    "supporting": [
+      111
+    ],
+    "the": [
+      112,
+      180,
+      194
+    ],
+    "theory": [
+      113
+    ],
+    "human": [
+      115,
+      185,
+      197
+    ],
+    "evolved": [
+      117
+    ],
+    "from": [
+      118,
+      134
+    ],
+    "an": [
+      119
+    ],
+    "auditory": [
+      120
+    ],
+    "cue": [
+      121
+    ],
+    "laboured": [
+      123
+    ],
+    "breathing": [
+      124
+    ],
+    "during": [
+      125
+    ],
+    "play.": [
+      126
+    ],
+    "Human": [
+      127
+    ],
+    "complexity": [
+      129
+    ],
+    "allowed": [
+      130
+    ],
+    "evolve": [
+      133
+    ],
+    "play-specific": [
+      136
+    ],
+    "vocalisation": [
+      137
+    ],
+    "into": [
+      138
+    ],
+    "sophisticated": [
+      140
+    ],
+    "pragmatic": [
+      141
+    ],
+    "signal": [
+      142
+    ],
+    "interacts": [
+      144
+    ],
+    "large": [
+      147
+    ],
+    "suite": [
+      148
+    ],
+    "multimodal": [
+      151
+    ],
+    "behaviours": [
+      153
+    ],
+    "both": [
+      155
+    ],
+    "intragroup": [
+      156
+    ],
+    "intergroup": [
+      158
+    ],
+    "contexts.": [
+      159
+    ],
+    "This": [
+      160
+    ],
+    "provides": [
+      162
+    ],
+    "foundation": [
+      164
+    ],
+    "for": [
+      165
+    ],
+    "detailed": [
+      166
+    ],
+    "comparative": [
+      167
+    ],
+    "analyses": [
+      168
+    ],
+    "diverse": [
+      173
+    ],
+    "taxa,": [
+      174
+    ],
+    "can": [
+      176
+    ],
+    "shed": [
+      177
+    ],
+    "light": [
+      178
+    ],
+    "on": [
+      179
+    ],
+    "form": [
+      181
+    ],
+    "function": [
+      183
+    ],
+    "and,": [
+      187
+    ],
+    "turn,": [
+      189
+    ],
+    "help": [
+      190
+    ],
+    "us": [
+      191
+    ],
+    "better": [
+      192
+    ],
+    "understand": [
+      193
+    ],
+    "evolution": [
+      195
+    ],
+    "interaction.": [
+      199
+    ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3152902698",
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 14
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 11
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 11
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 9
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 12
+    }
+  ],
+  "updated_date": "2026-12-08T11:01:30.141942",
+  "created_date": "2021-04-26T00:00:00",
+  "reconstructed_abstract": "Complex social play is well-documented across many animals. During play, animals often use signals that facilitate beneficial interactions and reduce potential costs, such as escalation to aggression. Although greater focus has been given to visual play signals, here we demonstrate that vocalisations constitute a widespread mode of play signalling across species. Our review indicates that vocal play signals are usually inconspicuous, although loud vocalisations, which suggest a broadcast function, are present in humans and some other species. Spontaneous laughter in humans shares acoustic and functional characteristics with play vocalisations across many species, but most notably with other great apes. Play vocalisations in primates and other mammals often include sounds of panting, supporting the theory that human laughter evolved from an auditory cue of laboured breathing during play. Human social complexity allowed laughter to evolve from a play-specific vocalisation into a sophisticated pragmatic signal that interacts with a large suite of other multimodal social behaviours in both intragroup and intergroup contexts. This review provides a foundation for detailed comparative analyses of play vocalisations across diverse taxa, which can shed light on the form and function of human laughter and, in turn, help us better understand the evolution of human social interaction."
+}

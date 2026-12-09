@@ -1,0 +1,1305 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 238704,
+    "items": [
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              8
+            ]
+          ],
+          "date-time": "2026-12-08T10:15:16Z",
+          "timestamp": 1796724916219,
+          "version": "4.11.3"
+        },
+        "reference-count": 170,
+        "publisher": "Informa UK Limited",
+        "issue": "5",
+        "funder": [
+          {
+            "name": "NSF Graduate Research Fellowship",
+            "award": [
+              "DGE-1650604"
+            ],
+            "award-info": [
+              {
+                "award-number": [
+                  "DGE-1650604"
+                ]
+              }
+            ]
+          }
+        ],
+        "content-domain": {
+          "domain": [
+            "www.tandfonline.com"
+          ],
+          "crossmark-restriction": true
+        },
+        "short-container-title": [
+          "Bioacoustics"
+        ],
+        "published-print": {
+          "date-parts": [
+            [
+              2021,
+              9,
+              3
+            ]
+          ]
+        },
+        "DOI": "10.1080/09524622.2021.1905065",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2021,
+              4,
+              19
+            ]
+          ],
+          "date-time": "2021-04-19T23:41:57Z",
+          "timestamp": 1618875717000
+        },
+        "page": "499-526",
+        "update-policy": "https://doi.org/10.1080/tandf_crossmark_01",
+        "source": "Crossref",
+        "is-referenced-by-count": 46,
+        "title": [
+          "Play vocalisations and human laughter: a comparative review"
+        ],
+        "prefix": "10.1080",
+        "volume": "30",
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-6672-7929",
+            "authenticated-orcid": false,
+            "given": "Sasha L.",
+            "family": "Winkler",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Anthropology, University of California, Los Angeles, CA, USA"
+              },
+              {
+                "name": "UCLA Center for Behavior, Evolution, and Culture"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-7240-4026",
+            "authenticated-orcid": false,
+            "given": "Gregory A.",
+            "family": "Bryant",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "UCLA Center for Behavior, Evolution, and Culture"
+              },
+              {
+                "name": "Department of Communication, University of California, Los Angeles, CA, USA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "301",
+        "published-online": {
+          "date-parts": [
+            [
+              2021,
+              4,
+              19
+            ]
+          ]
+        },
+        "reference": [
+          {
+            "key": "cit0001",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1017/S0140525X13003099"
+          },
+          {
+            "key": "cit0002",
+            "volume-title": "Play-fighting",
+            "author": "Aldis O",
+            "year": "1975"
+          },
+          {
+            "key": "cit0003",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/0003-3472(58)90045-9"
+          },
+          {
+            "key": "cit0004",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1121/1.1391244"
+          },
+          {
+            "key": "cit0005",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1093/icb/14.1.303"
+          },
+          {
+            "key": "cit0006",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1159/000155733"
+          },
+          {
+            "issue": "2",
+            "key": "cit0007",
+            "first-page": "39",
+            "author": "Bateson G",
+            "year": "1955",
+            "journal-title": "Psychiatr Res Rep Am Psychiatr Assoc"
+          },
+          {
+            "key": "cit0008",
+            "first-page": "145",
+            "volume": "2",
+            "author": "Bateson G",
+            "year": "1956",
+            "journal-title": "Group Processes"
+          },
+          {
+            "key": "cit0009",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1093/icb/14.1.323"
+          },
+          {
+            "key": "cit0010",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1515/semi.1975.15.3.231"
+          },
+          {
+            "key": "cit0011",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1163/156853995X00649"
+          },
+          {
+            "key": "cit0012",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1017/CBO9780511608575.006"
+          },
+          {
+            "key": "cit0013",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1007/s10764-010-9427-1"
+          },
+          {
+            "key": "cit0014",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1159/000156250"
+          },
+          {
+            "key": "cit0015",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1002/ajp.1350170105"
+          },
+          {
+            "key": "cit0016",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1578/AM.31.2.2005.187"
+          },
+          {
+            "key": "cit0017",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1439-0310.2009.01691.x"
+          },
+          {
+            "key": "cit0018",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1079/9780851993973.0113"
+          },
+          {
+            "key": "cit0019",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.bbr.2019.01.033"
+          },
+          {
+            "key": "cit0020",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1075/pc.19.2.06bry"
+          },
+          {
+            "key": "cit0021",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.4324/9781351235587-7"
+          },
+          {
+            "key": "cit0022",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1177/1754073920930791"
+          },
+          {
+            "key": "cit0023",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.evolhumbehav.2014.03.003"
+          },
+          {
+            "key": "cit0024",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1467-9280.2007.01970.x"
+          },
+          {
+            "key": "cit0025",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1073/pnas.1524993113"
+          },
+          {
+            "key": "cit0026",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1177/0956797618778235"
+          },
+          {
+            "key": "cit0027",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1098/rsos.201092"
+          },
+          {
+            "key": "cit0028",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.7551/mitpress/3229.001.0001"
+          },
+          {
+            "key": "cit0029",
+            "first-page": "11",
+            "volume-title": "The Cambridge handbook of play: developmental and disciplinary perspectives",
+            "author": "Burghardt GM",
+            "year": "2019"
+          },
+          {
+            "key": "cit0030",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1080/21594937.2020.1720126"
+          },
+          {
+            "key": "cit0031",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.anbehav.2018.03.019"
+          },
+          {
+            "key": "cit0032",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.beproc.2017.09.014"
+          },
+          {
+            "key": "cit0033",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1371/journal.pone.0175841"
+          },
+          {
+            "key": "cit0034",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1086/285785"
+          },
+          {
+            "key": "cit0035",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/S0047-2484(82)80010-9"
+          },
+          {
+            "key": "cit0036",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1439-0310.1982.tb00320.x"
+          },
+          {
+            "key": "cit0037",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/0376-6357(76)90008-5"
+          },
+          {
+            "key": "cit0038",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1037/com0000035"
+          },
+          {
+            "key": "cit0039",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1037/10001-000"
+          },
+          {
+            "key": "cit0040",
+            "volume-title": "Towards the evolution of laughter: a comparative analysis on hominoids",
+            "author": "Davila Ross M",
+            "year": "2007"
+          },
+          {
+            "key": "cit0041",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.cub.2009.05.028"
+          },
+          {
+            "key": "cit0042",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1037/a0022594"
+          },
+          {
+            "key": "cit0043",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1046/j.1439-0310.2003.00901.x"
+          },
+          {
+            "key": "cit0044",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1163/156853988X00269"
+          },
+          {
+            "key": "cit0045",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1163/156853903322589650"
+          },
+          {
+            "issue": "3",
+            "key": "cit0046",
+            "first-page": "129",
+            "volume": "24",
+            "author": "Dudzinski KM",
+            "year": "1998",
+            "journal-title": "Aquat Mamm"
+          },
+          {
+            "key": "cit0047",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/S0376-6357(02)00120-1"
+          },
+          {
+            "key": "cit0048",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1098/rsbl.2020.0370"
+          },
+          {
+            "key": "cit0049",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1439-0310.1950.tb01629.x"
+          },
+          {
+            "key": "cit0050",
+            "volume-title": "Animal play behavior",
+            "author": "Fagen R",
+            "year": "1981"
+          },
+          {
+            "key": "cit0051",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.anbehav.2010.01.005"
+          },
+          {
+            "key": "cit0052",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.5194/aab-43-387-2000"
+          },
+          {
+            "key": "cit0053",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1007/BF01793655"
+          },
+          {
+            "key": "cit0054",
+            "doi-asserted-by": "crossref",
+            "first-page": "391",
+            "DOI": "10.1093/oso/9780195060232.003.0011",
+            "volume-title": "The adapted mind: evolutionary psychology and the generation of culture",
+            "author": "Fernald A",
+            "year": "1992"
+          },
+          {
+            "key": "cit0055",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.neubiorev.2016.10.014"
+          },
+          {
+            "key": "cit0056",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1556/JEP.6.2008.4.2"
+          },
+          {
+            "key": "cit0057",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1075/thr.1.04fla"
+          },
+          {
+            "key": "cit0058",
+            "first-page": "193",
+            "volume": "74",
+            "author": "Förderreuther B",
+            "year": "2003",
+            "journal-title": "Folia Primatologica"
+          },
+          {
+            "key": "cit0059",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/S0003-3472(72)80171-4"
+          },
+          {
+            "key": "cit0060",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1080/09524622.2019.1609376"
+          },
+          {
+            "key": "cit0061",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1086/498281"
+          },
+          {
+            "key": "cit0062",
+            "doi-asserted-by": "crossref",
+            "first-page": "389",
+            "DOI": "10.1093/oso/9780195141146.003.0014",
+            "volume-title": "Metarepresentations: a multidisciplinary perspective",
+            "author": "Gibbs RW",
+            "year": "2000"
+          },
+          {
+            "key": "cit0063",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1515/humor-2014-0106"
+          },
+          {
+            "key": "cit0064",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1017/CBO9780511519888"
+          },
+          {
+            "key": "cit0065",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1007/978-3-642-73769-5_9"
+          },
+          {
+            "key": "cit0066",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1439-0310.1986.tb00912.x"
+          },
+          {
+            "key": "cit0067",
+            "first-page": "180",
+            "volume": "15",
+            "author": "Goethe F",
+            "year": "1940",
+            "journal-title": "Z Säugetierkunde"
+          },
+          {
+            "key": "cit0068",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1469-7998.1966.tb02942.x"
+          },
+          {
+            "key": "cit0069",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1093/icb/14.1.371"
+          },
+          {
+            "key": "cit0070",
+            "first-page": "61",
+            "volume": "22",
+            "author": "Herzing DL",
+            "year": "1996",
+            "journal-title": "Aquat Mamm"
+          },
+          {
+            "key": "cit0071",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.3758/s13420-017-0291-0"
+          },
+          {
+            "key": "cit0072",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1002/dev.420240204"
+          },
+          {
+            "key": "cit0073",
+            "volume-title": "Shonon Skojo Kagaku Meicho Zeushu",
+            "author": "Itani J",
+            "year": "1965"
+          },
+          {
+            "key": "cit0074",
+            "first-page": "79",
+            "volume-title": "Everyday language: studies in ethnomethodology",
+            "author": "Jefferson G",
+            "year": "1979"
+          },
+          {
+            "key": "cit0075",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1558-5646.1998.tb02236.x"
+          },
+          {
+            "key": "cit0076",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1145/3041960"
+          },
+          {
+            "key": "cit0077",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/S0149-7634(01)00068-9"
+          },
+          {
+            "key": "cit0078",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1163/156853901753287181"
+          },
+          {
+            "key": "cit0079",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1007/BF02629572"
+          },
+          {
+            "key": "cit0080",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1439-0310.1960.tb00402.x"
+          },
+          {
+            "key": "cit0081",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.beproc.2015.01.016"
+          },
+          {
+            "key": "cit0082",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.beproc.2014.11.011"
+          },
+          {
+            "key": "cit0083",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1037/0735-7036.112.1.65"
+          },
+          {
+            "key": "cit0084",
+            "first-page": "380",
+            "volume-title": "Behavioural ecology: an evolutionary approach",
+            "author": "Krebs JR",
+            "year": "1984"
+          },
+          {
+            "key": "cit0085",
+            "first-page": "73",
+            "volume-title": "The baboon in medical research",
+            "author": "Kummer H",
+            "year": "1965"
+          },
+          {
+            "key": "cit0086",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.neubiorev.2017.09.021"
+          },
+          {
+            "key": "cit0087",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1439-0310.1979.tb00292.x"
+          },
+          {
+            "key": "cit0088",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1002/1098-2361(2000)19:5<425::AID-ZOO11>3.0.CO;2-A"
+          },
+          {
+            "key": "cit0089",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1163/156853976X00514"
+          },
+          {
+            "key": "cit0090",
+            "unstructured": "Letunic I. 2020. Phylot: a phylogenetic tree generator. [accessed 2020 July 20]. https://phylot.biobyte.de."
+          },
+          {
+            "key": "cit0091",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1093/bioinformatics/btl529"
+          },
+          {
+            "key": "cit0092",
+            "first-page": "27",
+            "volume-title": "Play in great apes and humans",
+            "author": "Lewis KP",
+            "year": "2005"
+          },
+          {
+            "key": "cit0093",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1093/czoolo/58.5.698"
+          },
+          {
+            "key": "cit0094",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1080/09524622.2007.9753579"
+          },
+          {
+            "key": "cit0095",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1159/000156749"
+          },
+          {
+            "key": "cit0096",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1371/journal.pone.0066481"
+          },
+          {
+            "key": "cit0097",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1523/JNEUROSCI.0688-16.2017"
+          },
+          {
+            "key": "cit0098",
+            "first-page": "965",
+            "volume-title": "How animals communicate",
+            "author": "Marler P",
+            "year": "1977"
+          },
+          {
+            "key": "cit0099",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1159/000156341"
+          },
+          {
+            "key": "cit0100",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1007/s10329-004-0090-z"
+          },
+          {
+            "key": "cit0101",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1017/S0140525X13004123"
+          },
+          {
+            "key": "cit0102",
+            "first-page": "251",
+            "volume-title": "The biology and conservation of the Callitrichidae",
+            "author": "McLanahan EB",
+            "year": "1977"
+          },
+          {
+            "key": "cit0103",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.sbsr.2016.11.004"
+          },
+          {
+            "key": "cit0104",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1002/evan.1014"
+          },
+          {
+            "key": "cit0105",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/brv.12172"
+          },
+          {
+            "key": "cit0106",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1163/1568539X-00003336"
+          },
+          {
+            "key": "cit0107",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1007/s10071-019-01269-y"
+          },
+          {
+            "key": "cit0108",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/S0166-4328(00)00238-2"
+          },
+          {
+            "key": "cit0109",
+            "volume-title": "The nature of play: great apes and humans",
+            "author": "Pellegrini AD",
+            "year": "2005"
+          },
+          {
+            "key": "cit0110",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.3727/015613881791560685"
+          },
+          {
+            "key": "cit0111",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/1359-1789(95)00016-X"
+          },
+          {
+            "key": "cit0112",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.3758/s13420-017-0264-3"
+          },
+          {
+            "key": "cit0113",
+            "first-page": "69",
+            "volume": "2",
+            "author": "Petersen MK",
+            "year": "1979",
+            "journal-title": "Carnivore"
+          },
+          {
+            "key": "cit0114",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.5962/bhl.title.39535"
+          },
+          {
+            "key": "cit0115",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/0003-3472(69)90108-0"
+          },
+          {
+            "key": "cit0116",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1073/pnas.0707192105"
+          },
+          {
+            "key": "cit0117",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.tics.2016.01.002"
+          },
+          {
+            "key": "cit0118",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/B978-0-12-534001-4.50011-X"
+          },
+          {
+            "key": "cit0119",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.7208/chicago/9780226542263.003.0009"
+          },
+          {
+            "issue": "2",
+            "key": "cit0120",
+            "first-page": "3",
+            "volume": "18",
+            "author": "Poole TB",
+            "year": "1966",
+            "journal-title": "Symp Zool Soc London"
+          },
+          {
+            "key": "cit0121",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1439-0310.1992.tb00864.x"
+          },
+          {
+            "key": "cit0122",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.3758/BF03330380"
+          },
+          {
+            "key": "cit0123",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1439-0310.1993.tb00478.x"
+          },
+          {
+            "key": "cit0124",
+            "volume-title": "Laughter: a scientific investigation",
+            "author": "Provine RR",
+            "year": "2000"
+          },
+          {
+            "key": "cit0125",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/S0003-3472(84)80295-X"
+          },
+          {
+            "key": "cit0126",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1163/156853907780425703"
+          },
+          {
+            "key": "cit0127",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.anbehav.2009.06.007"
+          },
+          {
+            "key": "cit0128",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1163/156853959X00072"
+          },
+          {
+            "key": "cit0129",
+            "unstructured": "Rijksen HD. 1978. A field study on Sumatran orang utans (Pongo pygmaeus abeliiLesson 1827): ecology, behaviour and conservation [PhD]. Wageningen: Veenman."
+          },
+          {
+            "key": "cit0130",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1163/156853903321826666"
+          },
+          {
+            "key": "cit0131",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1469-7998.1972.tb01345.x"
+          },
+          {
+            "key": "cit0132",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/S0378-2166(02)00170-4"
+          },
+          {
+            "key": "cit0133",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/eth.12122"
+          },
+          {
+            "key": "cit0134",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1038/s41593-020-0584-z"
+          },
+          {
+            "key": "cit0135",
+            "volume-title": "The mountain gorilla: ecology and behavior",
+            "author": "Schaller GE",
+            "year": "1963"
+          },
+          {
+            "key": "cit0136",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1002/dev.20234"
+          },
+          {
+            "key": "cit0137",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/j.1439-0310.1961.tb00243.x"
+          },
+          {
+            "key": "cit0138",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.pragma.2010.09.001"
+          },
+          {
+            "key": "cit0139",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1126/science.154.3748.540"
+          },
+          {
+            "key": "cit0140",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.cub.2017.02.020"
+          },
+          {
+            "key": "cit0141",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/j.tics.2014.09.002"
+          },
+          {
+            "key": "cit0142",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1006/anbe.1999.1312"
+          },
+          {
+            "key": "cit0143",
+            "first-page": "170",
+            "volume-title": "Seventh International Conference On Environmental Enrichment",
+            "author": "Simonet P",
+            "year": "2005"
+          },
+          {
+            "key": "cit0144",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1093/beheco/arz090"
+          },
+          {
+            "key": "cit0145",
+            "volume-title": "Sex and friendship in baboons",
+            "author": "Smuts BB",
+            "year": "1985"
+          },
+          {
+            "key": "cit0146",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1017/S0140525X0400010X"
+          },
+          {
+            "key": "cit0147",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1002/zoo.20251"
+          },
+          {
+            "key": "cit0148",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/S0003-3472(82)80163-2"
+          },
+          {
+            "key": "cit0149",
+            "volume-title": "Social communication among primates",
+            "author": "Struhsaker TT",
+            "year": "1967"
+          },
+          {
+            "key": "cit0150",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1007/BF01730967"
+          },
+          {
+            "key": "cit0151",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.2307/1373761"
+          },
+          {
+            "key": "cit0152",
+            "volume-title": "Play and aggression: a study of rhesus monkeys",
+            "author": "Symons D",
+            "year": "1978"
+          },
+          {
+            "key": "cit0153",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1086/398642"
+          },
+          {
+            "key": "cit0154",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1111/eth.12015"
+          },
+          {
+            "key": "cit0155",
+            "first-page": "209",
+            "volume-title": "Non-verbal communication",
+            "author": "Van Hooff JARAM",
+            "year": "1972"
+          },
+          {
+            "key": "cit0156",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.4159/harvard.9780674419131.c20"
+          },
+          {
+            "key": "cit0157",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/S0066-1856(68)80003-2"
+          },
+          {
+            "key": "cit0158",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1023/B:JONB.0000023654.73558.72"
+          },
+          {
+            "key": "cit0159",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1163/1568539053627640"
+          },
+          {
+            "key": "cit0160",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1038/s41598-019-38954-4"
+          },
+          {
+            "key": "cit0161",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1017/CBO9780511608575.005"
+          },
+          {
+            "key": "cit0162",
+            "first-page": "156",
+            "volume-title": "Communication",
+            "author": "Wiley RH",
+            "year": "1983"
+          },
+          {
+            "key": "cit0163",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1016/S0065-3454(06)36005-6"
+          },
+          {
+            "key": "cit0164",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1163/156853974X00246"
+          },
+          {
+            "key": "cit0165",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1093/icb/14.1.341"
+          },
+          {
+            "key": "cit0166",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1007/BF00237707"
+          },
+          {
+            "key": "cit0167",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1159/000156197"
+          },
+          {
+            "key": "cit0168",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1007/BF02735700"
+          },
+          {
+            "key": "cit0169",
+            "doi-asserted-by": "publisher",
+            "DOI": "10.1007/BF02435445"
+          },
+          {
+            "key": "cit0170",
+            "first-page": "18",
+            "volume-title": "Primatology today: Proceedings of the XIIIth Congress of the International Primatological Society",
+            "author": "Zimmermann E",
+            "year": "1991"
+          }
+        ],
+        "container-title": [
+          "Bioacoustics"
+        ],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://www.tandfonline.com/doi/pdf/10.1080/09524622.2021.1905065",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2024,
+              8,
+              28
+            ]
+          ],
+          "date-time": "2024-08-28T19:38:55Z",
+          "timestamp": 1724873935000
+        },
+        "score": 39.534508,
+        "resource": {
+          "primary": {
+            "URL": "https://www.tandfonline.com/doi/full/10.1080/09524622.2021.1905065"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2021,
+              4,
+              19
+            ]
+          ]
+        },
+        "references-count": 170,
+        "journal-issue": {
+          "issue": "5",
+          "published-print": {
+            "date-parts": [
+              [
+                2021,
+                9,
+                3
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "10.1080/09524622.2021.1905065"
+        ],
+        "URL": "https://doi.org/10.1080/09524622.2021.1905065",
+        "ISSN": [
+          "0952-4622",
+          "2165-0586"
+        ],
+        "issn-type": [
+          {
+            "value": "0952-4622",
+            "type": "print"
+          },
+          {
+            "value": "2165-0586",
+            "type": "electronic"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              4,
+              19
+            ]
+          ]
+        },
+        "assertion": [
+          {
+            "value": "The publishing and review policy for this title is described in its Aims & Scope.",
+            "order": 1,
+            "name": "peerreview_statement",
+            "label": "Peer Review Statement"
+          },
+          {
+            "value": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=tbio20",
+            "URL": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=tbio20",
+            "order": 2,
+            "name": "aims_and_scope_url",
+            "label": "Aim & Scope"
+          },
+          {
+            "value": "2020-10-19",
+            "order": 0,
+            "name": "received",
+            "label": "Received",
+            "group": {
+              "name": "publication_history",
+              "label": "Publication History"
+            }
+          },
+          {
+            "value": "2021-03-06",
+            "order": 2,
+            "name": "accepted",
+            "label": "Accepted",
+            "group": {
+              "name": "publication_history",
+              "label": "Publication History"
+            }
+          },
+          {
+            "value": "2021-04-19",
+            "order": 3,
+            "name": "published",
+            "label": "Published",
+            "group": {
+              "name": "publication_history",
+              "label": "Publication History"
+            }
+          }
+        ]
+      },
+      {
+        "indexed": {
+          "date-parts": [
+            [
+              2024,
+              4,
+              4
+            ]
+          ],
+          "date-time": "2024-04-04T01:02:05Z",
+          "timestamp": 1712192525436
+        },
+        "reference-count": 0,
+        "publisher": "Institute of Acoustics",
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "DOI": "10.25144/17426",
+        "type": "proceedings-article",
+        "created": {
+          "date-parts": [
+            [
+              2024,
+              4,
+              3
+            ]
+          ],
+          "date-time": "2024-04-03T08:32:58Z",
+          "timestamp": 1712133178000
+        },
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "AUTOMATICALLY IDENTIFYING ANIMAL SPECIES FROM THEIR VOCALIZATIONS"
+        ],
+        "prefix": "10.25144",
+        "author": [
+          {
+            "given": "I",
+            "family": "AGRANAT",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "10779",
+        "published-online": {
+          "date-parts": [
+            [
+              2023,
+              11,
+              24
+            ]
+          ]
+        },
+        "event": {
+          "name": "BIOACOUSTICS 2009",
+          "location": "LOUGHBOROUGH",
+          "start": {
+            "date-parts": [
+              [
+                2009,
+                3,
+                31
+              ]
+            ]
+          },
+          "end": {
+            "date-parts": [
+              [
+                2009,
+                4,
+                2
+              ]
+            ]
+          }
+        },
+        "container-title": [
+          "BIOACOUSTICS 2009"
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2024,
+              4,
+              3
+            ]
+          ],
+          "date-time": "2024-04-03T08:33:12Z",
+          "timestamp": 1712133192000
+        },
+        "score": 29.70768,
+        "resource": {
+          "primary": {
+            "URL": "https://www.ioa.org.uk/catalogue/paper/automatically-identifying-animal-species-their-vocalizations"
+          }
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2023,
+              11,
+              24
+            ]
+          ]
+        },
+        "references-count": 0,
+        "URL": "https://doi.org/10.25144/17426",
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              11,
+              24
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 2,
+    "query": {
+      "start-index": 0,
+      "search-terms": "Winkler Bryant play vocalizations Bioacoustics"
+    }
+  }
+}

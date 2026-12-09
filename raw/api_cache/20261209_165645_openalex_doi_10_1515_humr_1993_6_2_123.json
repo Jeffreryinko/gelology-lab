@@ -1,0 +1,1215 @@
+{
+  "id": "https://openalex.org/W2015596972",
+  "doi": "https://doi.org/10.1515/humr.1993.6.2.123",
+  "title": "Toward an empirical verification of the General Theory of Verbal Humor",
+  "display_name": "Toward an empirical verification of the General Theory of Verbal Humor",
+  "alternate_titles": [],
+  "publication_year": 1993,
+  "publication_date": "1993-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+    "openalex": "https://openalex.org/W2015596972",
+    "doi": "https://doi.org/10.1515/humr.1993.6.2.123",
+    "mag": "2015596972"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.1515/humr.1993.6.2.123",
+    "doi": "https://doi.org/10.1515/humr.1993.6.2.123",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1515/humr.1993.6.2.123",
+    "pdf_url": null,
+    "source": {
+      "id": "https://openalex.org/S174777489",
+      "display_name": "Humor - International Journal of Humor Research",
+      "issn_l": "0933-1719",
+      "issn": [
+        "0933-1719",
+        "1613-3722"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "dongbi-c",
+        "erih-plus",
+        "jufo-1",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-1",
+        "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310321051",
+      "host_organization_name": "De Gruyter Mouton",
+      "host_organization_lineage": [
+        "https://openalex.org/P4310321051",
+        "https://openalex.org/P4310313990"
+      ],
+      "host_organization_lineage_names": [
+        "De Gruyter Mouton",
+        "De Gruyter"
+      ],
+      "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "humr",
+    "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+    "https://openalex.org/W2015596972"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+    "crossref",
+    "datacite"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://www.zora.uzh.ch/handle/20.500.14742/92039",
+    "any_repository_has_fulltext": true
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5065080833",
+        "display_name": "Willibald Ruch",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0001-5368-3616",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-5368-3616"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I44260953",
+          "display_name": "Heinrich Heine University Düsseldorf",
+          "ror": "https://ror.org/024z2rq82",
+          "country_code": "DE",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I44260953"
+          ]
+        }
+      ],
+      "countries": [
+        "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "WILLIBALD RUCH",
+      "raw_affiliation_strings": [
+        "Heinrich-Heine-Universität Düsseldorf , Düsseldorf, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Heinrich-Heine-Universität Düsseldorf , Düsseldorf, Germany",
+          "institution_ids": [
+            "https://openalex.org/I44260953"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5046557185",
+        "display_name": "Salvatore Attardo",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0003-1578-4242",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-1578-4242"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I44260953",
+          "display_name": "Heinrich Heine University Düsseldorf",
+          "ror": "https://ror.org/024z2rq82",
+          "country_code": "DE",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I44260953"
+          ]
+        }
+      ],
+      "countries": [
+        "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "SALVATORE ATTARDO",
+      "raw_affiliation_strings": [
+        "Heinrich-Heine-Universität Düsseldorf , Düsseldorf, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Heinrich-Heine-Universität Düsseldorf , Düsseldorf, Germany",
+          "institution_ids": [
+            "https://openalex.org/I44260953"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5000040866",
+        "display_name": "Victor Raskin",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I44260953",
+          "display_name": "Heinrich Heine University Düsseldorf",
+          "ror": "https://ror.org/024z2rq82",
+          "country_code": "DE",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I44260953"
+          ]
+        }
+      ],
+      "countries": [
+        "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "VICTOR RASKIN",
+      "raw_affiliation_strings": [
+        "Heinrich-Heine-Universität Düsseldorf , Düsseldorf, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Heinrich-Heine-Universität Düsseldorf , Düsseldorf, Germany",
+          "institution_ids": [
+            "https://openalex.org/I44260953"
+          ]
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [
+    "https://openalex.org/I44260953"
+  ],
+  "apc_list": {
+    "value": 2400,
+    "currency": "EUR",
+    "value_usd": 2712
+  },
+  "apc_paid": null,
+  "fwci": 2.4386,
+  "has_fulltext": true,
+  "cited_by_count": 172,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+    "value": 0.87245195,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+    "min": 97,
+    "max": 98
+  },
+  "biblio": {
+    "volume": "6",
+    "issue": "2",
+    "first_page": "123",
+    "last_page": "136"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T11795",
+    "display_name": "Humor Studies and Applications",
+    "score": 0.9990000128746033,
+    "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T11795",
+      "display_name": "Humor Studies and Applications",
+      "score": 0.9990000128746033,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3207",
+        "display_name": "Social Psychology"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/32",
+        "display_name": "Psychology"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T14217",
+      "display_name": "American Literature and Humor Studies",
+      "score": 0.00019999999494757503,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1208",
+        "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11148",
+      "display_name": "Language, Metaphor, and Cognition",
+      "score": 0.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3310",
+        "display_name": "Linguistics and Language"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/general-theory-of-verbal-humor",
+      "display_name": "General Theory of Verbal Humor",
+      "score": 0.996999979019165
+    },
+    {
+      "id": "https://openalex.org/keywords/verbal-humor",
+      "display_name": "verbal humor",
+      "score": 0.9319999814033508
+    },
+    {
+      "id": "https://openalex.org/keywords/jokes",
+      "display_name": "jokes",
+      "score": 0.8489999771118164
+    },
+    {
+      "id": "https://openalex.org/keywords/knowledge-resources",
+      "display_name": "knowledge resources",
+      "score": 0.8629999756813049
+    },
+    {
+      "id": "https://openalex.org/keywords/script-opposition",
+      "display_name": "script opposition",
+      "score": 0.9259999990463257
+    },
+    {
+      "id": "https://openalex.org/keywords/narrative-technique",
+      "display_name": "narrative technique",
+      "score": 0.9919999837875366
+    },
+    {
+      "id": "https://openalex.org/keywords/language",
+      "display_name": "language",
+      "score": 0.5519999861717224
+    },
+    {
+      "id": "https://openalex.org/keywords/similarity-judgments",
+      "display_name": "similarity judgments",
+      "score": 0.5899999737739563
+    },
+    {
+      "id": "https://openalex.org/keywords/humor-theory",
+      "display_name": "humor theory",
+      "score": 0.4650000035762787
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C2776612492",
+      "wikidata": "https://www.wikidata.org/wiki/Q131138",
+      "display_name": "Joke",
+      "level": 2,
+      "score": 0.910096287727356
+    },
+    {
+      "id": "https://openalex.org/C103278499",
+      "wikidata": "https://www.wikidata.org/wiki/Q254465",
+      "display_name": "Similarity (geometry)",
+      "level": 3,
+      "score": 0.6554411053657532
+    },
+    {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.6000203490257263
+    },
+    {
+      "id": "https://openalex.org/C2780668109",
+      "wikidata": "https://www.wikidata.org/wiki/Q192852",
+      "display_name": "Opposition (politics)",
+      "level": 3,
+      "score": 0.5326191186904907
+    },
+    {
+      "id": "https://openalex.org/C77805123",
+      "wikidata": "https://www.wikidata.org/wiki/Q161272",
+      "display_name": "Social psychology",
+      "level": 1,
+      "score": 0.514106810092926
+    },
+    {
+      "id": "https://openalex.org/C31170391",
+      "wikidata": "https://www.wikidata.org/wiki/Q188619",
+      "display_name": "Hierarchy",
+      "level": 2,
+      "score": 0.47603633999824524
+    },
+    {
+      "id": "https://openalex.org/C199033989",
+      "wikidata": "https://www.wikidata.org/wiki/Q1318295",
+      "display_name": "Narrative",
+      "level": 2,
+      "score": 0.46889370679855347
+    },
+    {
+      "id": "https://openalex.org/C198531522",
+      "wikidata": "https://www.wikidata.org/wiki/Q485146",
+      "display_name": "Sample (material)",
+      "level": 2,
+      "score": 0.4261515736579895
+    },
+    {
+      "id": "https://openalex.org/C180747234",
+      "wikidata": "https://www.wikidata.org/wiki/Q23373",
+      "display_name": "Cognitive psychology",
+      "level": 1,
+      "score": 0.3728269338607788
+    },
+    {
+      "id": "https://openalex.org/C41895202",
+      "wikidata": "https://www.wikidata.org/wiki/Q8162",
+      "display_name": "Linguistics",
+      "level": 1,
+      "score": 0.2908022403717041
+    },
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.1686812937259674
+    },
+    {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.14105179905891418
+    },
+    {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.09185075759887695
+    },
+    {
+      "id": "https://openalex.org/C115961682",
+      "wikidata": "https://www.wikidata.org/wiki/Q860623",
+      "display_name": "Image (mathematics)",
+      "level": 2,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C94625758",
+      "wikidata": "https://www.wikidata.org/wiki/Q7163",
+      "display_name": "Politics",
+      "level": 2,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C185592680",
+      "wikidata": "https://www.wikidata.org/wiki/Q2329",
+      "display_name": "Chemistry",
+      "level": 0,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C43617362",
+      "wikidata": "https://www.wikidata.org/wiki/Q170050",
+      "display_name": "Chromatography",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C34447519",
+      "wikidata": "https://www.wikidata.org/wiki/Q179522",
+      "display_name": "Market economy",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C199539241",
+      "wikidata": "https://www.wikidata.org/wiki/Q7748",
+      "display_name": "Law",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C162324750",
+      "wikidata": "https://www.wikidata.org/wiki/Q8134",
+      "display_name": "Economics",
+      "level": 0,
+      "score": 0.0
+    }
+  ],
+  "mesh": [],
+  "locations_count": 3,
+  "locations": [
+    {
+      "id": "doi:10.1515/humr.1993.6.2.123",
+      "doi": "https://doi.org/10.1515/humr.1993.6.2.123",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1515/humr.1993.6.2.123",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S174777489",
+        "display_name": "Humor - International Journal of Humor Research",
+        "issn_l": "0933-1719",
+        "issn": [
+          "0933-1719",
+          "1613-3722"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "is_suspected_hijacked": false,
+        "listed_in": [
+          "anvur-scientific",
+          "cwts-core",
+          "dongbi-c",
+          "erih-plus",
+          "jufo-1",
+          "norway-1",
+          "poland-100",
+          "russia-white-list-1",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310321051",
+        "host_organization_name": "De Gruyter Mouton",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310321051",
+          "https://openalex.org/P4310313990"
+        ],
+        "host_organization_lineage_names": [
+          "De Gruyter Mouton",
+          "De Gruyter"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "humr",
+      "raw_type": "journal-article"
+    },
+    {
+      "id": "pmh:oai:www.zora.uzh.ch:20.500.14742/92039",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://www.zora.uzh.ch/handle/20.500.14742/92039",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306401281",
+        "display_name": "Zurich Open Repository and Archive (University of Zurich)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "is_suspected_hijacked": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I202697423",
+        "host_organization_name": "University of Zurich",
+        "host_organization_lineage": [
+          "https://openalex.org/I202697423"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "Ruch, W., Attardo, S., & Raskin, V. (1993). Toward an empirical verification of the General Theory of Verbal Humor. HUMOR: International Journal of Humor Research, 6, 123–136. https://doi.org/10.1515/humr.1993.6.2.123",
+      "raw_type": "Journal Article"
+    },
+    {
+      "id": "doi:10.5167/uzh-78198",
+      "doi": "https://doi.org/10.5167/uzh-78198",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.5167/uzh-78198",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306401281",
+        "display_name": "Zurich Open Repository and Archive (University of Zurich)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "is_suspected_hijacked": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I202697423",
+        "host_organization_name": "University of Zurich",
+        "host_organization_lineage": [
+          "https://openalex.org/I202697423"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "JournalArticle"
+    }
+  ],
+  "best_oa_location": {
+    "id": "pmh:oai:www.zora.uzh.ch:20.500.14742/92039",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://www.zora.uzh.ch/handle/20.500.14742/92039",
+    "pdf_url": null,
+    "source": {
+      "id": "https://openalex.org/S4306401281",
+      "display_name": "Zurich Open Repository and Archive (University of Zurich)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I202697423",
+      "host_organization_name": "University of Zurich",
+      "host_organization_lineage": [
+        "https://openalex.org/I202697423"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Ruch, W., Attardo, S., & Raskin, V. (1993). Toward an empirical verification of the General Theory of Verbal Humor. HUMOR: International Journal of Humor Research, 6, 123–136. https://doi.org/10.1515/humr.1993.6.2.123",
+    "raw_type": "Journal Article"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+    "pdf": false,
+    "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 2,
+  "referenced_works": [
+    "https://openalex.org/W2038033266",
+    "https://openalex.org/W4296245061"
+  ],
+  "related_works": [
+    "https://openalex.org/W2387630457",
+    "https://openalex.org/W4248530772",
+    "https://openalex.org/W2085639426",
+    "https://openalex.org/W2972857103",
+    "https://openalex.org/W2999624644",
+    "https://openalex.org/W2949883394",
+    "https://openalex.org/W4402481840",
+    "https://openalex.org/W4247567996",
+    "https://openalex.org/W1658733223",
+    "https://openalex.org/W2162917491"
+  ],
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      84
+    ],
+    "present": [
+      1,
+      185
+    ],
+    "study": [
+      2,
+      162
+    ],
+    "derives": [
+      3
+    ],
+    "hypotheses": [
+      4,
+      187
+    ],
+    "from": [
+      5,
+      189
+    ],
+    "the": [
+      6,
+      48,
+      71,
+      76,
+      80,
+      87,
+      90,
+      94,
+      101,
+      104,
+      117,
+      135,
+      139,
+      147,
+      168,
+      171,
+      180,
+      182,
+      186,
+      190,
+      197,
+      200
+    ],
+    "General": [
+      7,
+      172
+    ],
+    "Theory": [
+      8,
+      173
+    ],
+    "of": [
+      9,
+      19,
+      28,
+      32,
+      47,
+      73,
+      103,
+      167,
+      170,
+      174,
+      199
+    ],
+    "Verbal": [
+      10,
+      175
+    ],
+    "Humor": [
+      11,
+      176
+    ],
+    "(GTVH)": [
+      12
+    ],
+    "and": [
+      13,
+      36,
+      44,
+      79,
+      120,
+      142,
+      159,
+      195
+    ],
+    "tests": [
+      14
+    ],
+    "them": [
+      15
+    ],
+    "on": [
+      16,
+      100
+    ],
+    "a": [
+      17,
+      111,
+      125,
+      161
+    ],
+    "sample": [
+      18
+    ],
+    "534": [
+      20
+    ],
+    "subjects.": [
+      21
+    ],
+    "Subjects": [
+      22,
+      69
+    ],
+    "are": [
+      23,
+      154
+    ],
+    "presented": [
+      24
+    ],
+    "with": [
+      25
+    ],
+    "three": [
+      26
+    ],
+    "sets": [
+      27
+    ],
+    "jokes,": [
+      29
+    ],
+    "each": [
+      30
+    ],
+    "consisting": [
+      31
+    ],
+    "an": [
+      33
+    ],
+    "anchor": [
+      34,
+      77
+    ],
+    "joke": [
+      35,
+      78
+    ],
+    "comparison": [
+      37,
+      82
+    ],
+    "jokes": [
+      38
+    ],
+    "in": [
+      39,
+      42,
+      114,
+      146
+    ],
+    "which": [
+      40,
+      93,
+      163
+    ],
+    "variations": [
+      41
+    ],
+    "one": [
+      43,
+      46
+    ],
+    "only": [
+      45
+    ],
+    "six": [
+      49,
+      81
+    ],
+    "Knowledge": [
+      50
+    ],
+    "Resources": [
+      51
+    ],
+    "(KR),": [
+      52
+    ],
+    "script": [
+      53
+    ],
+    "Opposition": [
+      54
+    ],
+    "(SO),": [
+      55
+    ],
+    "logical": [
+      56
+    ],
+    "mechanism": [
+      57
+    ],
+    "(LM),": [
+      58
+    ],
+    "Situation": [
+      59
+    ],
+    "(SI)": [
+      60
+    ],
+    "target": [
+      61
+    ],
+    "(TA),": [
+      62
+    ],
+    "narrative": [
+      63
+    ],
+    "strategy": [
+      64
+    ],
+    "(NS),": [
+      65
+    ],
+    "andlanguage": [
+      66
+    ],
+    "(LA)": [
+      67
+    ],
+    "occurred.": [
+      68
+    ],
+    "rated": [
+      70
+    ],
+    "degree": [
+      72
+    ],
+    "similarity": [
+      74,
+      95,
+      115
+    ],
+    "between": [
+      75,
+      116,
+      128
+    ],
+    "jokes.": [
+      83
+    ],
+    "results": [
+      85,
+      198
+    ],
+    "support": [
+      86
+    ],
+    "hypothesis": [
+      88
+    ],
+    "that": [
+      89,
+      192
+    ],
+    "extent": [
+      91
+    ],
+    "to": [
+      92
+    ],
+    "judgment": [
+      96
+    ],
+    "is": [
+      97,
+      110
+    ],
+    "affected": [
+      98
+    ],
+    "depends": [
+      99
+    ],
+    "type": [
+      102
+    ],
+    "KR": [
+      105
+    ],
+    "manipulated.": [
+      106
+    ],
+    "Also,": [
+      107
+    ],
+    "there": [
+      108,
+      123
+    ],
+    "generally": [
+      109
+    ],
+    "decreasing": [
+      112
+    ],
+    "trend": [
+      113
+    ],
+    "KRs": [
+      118
+    ],
+    "LA": [
+      119
+    ],
+    "SO.": [
+      121
+    ],
+    "Whereas": [
+      122
+    ],
+    "was": [
+      124
+    ],
+    "significant": [
+      126
+    ],
+    "difference": [
+      127
+    ],
+    "all": [
+      129
+    ],
+    "consecutive": [
+      130
+    ],
+    "KRs,": [
+      131
+    ],
+    "äs": [
+      132
+    ],
+    "predicted": [
+      133
+    ],
+    "by": [
+      134,
+      138
+    ],
+    "hierarchy": [
+      136
+    ],
+    "postulated": [
+      137
+    ],
+    "GTVH,": [
+      140
+    ],
+    "SI": [
+      141
+    ],
+    "LM": [
+      143
+    ],
+    "were": [
+      144,
+      193
+    ],
+    "not": [
+      145
+    ],
+    "right": [
+      148
+    ],
+    "order.": [
+      149
+    ],
+    "Possible": [
+      150
+    ],
+    "explanations": [
+      151
+    ],
+    "for": [
+      152
+    ],
+    "thisfact": [
+      153
+    ],
+    "discussed.": [
+      155
+    ],
+    "This": [
+      156
+    ],
+    "article": [
+      157,
+      183
+    ],
+    "presents": [
+      158
+    ],
+    "discusses": [
+      160
+    ],
+    "empirically": [
+      164
+    ],
+    "Supports": [
+      165
+    ],
+    "some": [
+      166
+    ],
+    "Claims": [
+      169
+    ],
+    "(GTVH).": [
+      177
+    ],
+    "After": [
+      178
+    ],
+    "introducing": [
+      179
+    ],
+    "theory,": [
+      181
+    ],
+    "will": [
+      184
+    ],
+    "derived": [
+      188
+    ],
+    "theory": [
+      191
+    ],
+    "tested": [
+      194
+    ],
+    "finally": [
+      196
+    ],
+    "investigation.": [
+      201
+    ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2015596972",
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 11
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 7
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 8
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 8
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 10
+    },
+    {
+      "year": 2021,
+      "cited_by_count": 7
+    },
+    {
+      "year": 2020,
+      "cited_by_count": 8
+    },
+    {
+      "year": 2019,
+      "cited_by_count": 10
+    },
+    {
+      "year": 2018,
+      "cited_by_count": 11
+    },
+    {
+      "year": 2017,
+      "cited_by_count": 7
+    },
+    {
+      "year": 2016,
+      "cited_by_count": 13
+    },
+    {
+      "year": 2015,
+      "cited_by_count": 5
+    },
+    {
+      "year": 2014,
+      "cited_by_count": 4
+    },
+    {
+      "year": 2013,
+      "cited_by_count": 5
+    },
+    {
+      "year": 2012,
+      "cited_by_count": 9
+    }
+  ],
+  "updated_date": "2026-12-09T08:50:49.936800",
+  "created_date": "2016-06-24T00:00:00",
+  "reconstructed_abstract": "The present study derives hypotheses from the General Theory of Verbal Humor (GTVH) and tests them on a sample of 534 subjects. Subjects are presented with three sets of jokes, each consisting of an anchor joke and comparison jokes in which variations in one and only one of the six Knowledge Resources (KR), script Opposition (SO), logical mechanism (LM), Situation (SI) target (TA), narrative strategy (NS), andlanguage (LA) occurred. Subjects rated the degree of similarity between the anchor joke and the six comparison jokes. The results support the hypothesis that the extent to which the similarity judgment is affected depends on the type of the KR manipulated. Also, there generally is a decreasing trend in similarity between the KRs LA and SO. Whereas there was a significant difference between all consecutive KRs, äs predicted by the hierarchy postulated by the GTVH, SI and LM were not in the right order. Possible explanations for thisfact are discussed. This article presents and discusses a study which empirically Supports some of the Claims of the General Theory of Verbal Humor (GTVH). After introducing the theory, the article will present the hypotheses derived from the theory that were tested and finally the results of the investigation."
+}

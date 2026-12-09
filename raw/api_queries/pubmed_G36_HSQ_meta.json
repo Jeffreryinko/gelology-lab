@@ -1,0 +1,212 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "25786353",
+      "29431190"
+    ],
+    "25786353": {
+      "uid": "25786353",
+      "pubdate": "2015 Jun",
+      "epubdate": "2015 Mar 19",
+      "source": "Scand J Psychol",
+      "authors": [
+        {
+          "name": "Mendiburo-Seguel A",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Páez D",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Martínez-Sánchez F",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Martínez-Sánchez F",
+      "title": "Humor styles and personality: A meta-analysis of the relation between humor styles and the Big Five personality traits.",
+      "sorttitle": "humor styles and personality a meta analysis of the relation between humor styles and the big five personality traits",
+      "volume": "56",
+      "issue": "3",
+      "pages": "335-40",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "0404510",
+      "issn": "0036-5564",
+      "essn": "1467-9450",
+      "pubtype": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "25786353"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1111/sjop.12209"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2014/10/15 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2015/01/23 00:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2015/03/20 06:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2015/03/20 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2016/12/15 06:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Scandinavian journal of psychology",
+      "elocationid": "doi: 10.1111/sjop.12209",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2015/06/01 00:00",
+      "sortfirstauthor": "Mendiburo-Seguel A",
+      "vernaculartitle": ""
+    },
+    "29431190": {
+      "uid": "29431190",
+      "pubdate": "2018 Jun",
+      "epubdate": "2018 Feb 12",
+      "source": "Scand J Psychol",
+      "authors": [
+        {
+          "name": "Schneider M",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Voracek M",
+          "authtype": "Author",
+          "clusterid": ""
+        },
+        {
+          "name": "Tran US",
+          "authtype": "Author",
+          "clusterid": ""
+        }
+      ],
+      "lastauthor": "Tran US",
+      "title": "\"A joke a day keeps the doctor away?\" Meta-analytical evidence of differential associations of habitual humor styles with mental health.",
+      "sorttitle": "a joke a day keeps the doctor away meta analytical evidence of differential associations of habitual humor styles with mental health",
+      "volume": "59",
+      "issue": "3",
+      "pages": "289-300",
+      "lang": [
+        "eng"
+      ],
+      "nlmuniqueid": "0404510",
+      "issn": "0036-5564",
+      "essn": "1467-9450",
+      "pubtype": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "recordstatus": "PubMed - indexed for MEDLINE",
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "29431190"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1111/sjop.12432"
+        }
+      ],
+      "history": [
+        {
+          "pubstatus": "received",
+          "date": "2017/10/17 00:00"
+        },
+        {
+          "pubstatus": "accepted",
+          "date": "2017/12/21 00:00"
+        },
+        {
+          "pubstatus": "pubmed",
+          "date": "2018/02/13 06:00"
+        },
+        {
+          "pubstatus": "medline",
+          "date": "2018/09/19 06:00"
+        },
+        {
+          "pubstatus": "entrez",
+          "date": "2018/02/13 06:00"
+        }
+      ],
+      "references": [],
+      "attributes": [
+        "Has Abstract"
+      ],
+      "pmcrefcount": "",
+      "fulljournalname": "Scandinavian journal of psychology",
+      "elocationid": "doi: 10.1111/sjop.12432",
+      "doctype": "citation",
+      "srccontriblist": [],
+      "booktitle": "",
+      "medium": "",
+      "edition": "",
+      "publisherlocation": "",
+      "publishername": "",
+      "srcdate": "",
+      "reportnumber": "",
+      "availablefromurl": "",
+      "locationlabel": "",
+      "doccontriblist": [],
+      "docdate": "",
+      "bookname": "",
+      "chapter": "",
+      "sortpubdate": "2018/06/01 00:00",
+      "sortfirstauthor": "Schneider M",
+      "vernaculartitle": ""
+    }
+  }
+}
