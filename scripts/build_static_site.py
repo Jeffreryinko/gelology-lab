@@ -85,7 +85,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <button onclick="showView('figures', this)">⑩ 글로벌 인물·사례 부검 (35)</button>
   <button onclick="showView('hypotheses', this)">⑪ 가설·실험·주장·증거·반례</button>
   <button onclick="showView('books', this)">⑫ 10권 연구총서 뷰어</button>
-  <button onclick="showView('docs', this)">⑬ 헌장·로드맵·검색/결정로그</button>
+  <button onclick="showView('ideas', this)">⑭ 아이디어함 (로컬 저장/내보내기)</button>
+  <button onclick="showView('docs', this)">⑬ 헌장·로드맵·전체 제어문서</button>
 </nav>
 <main>
   <div class="topbar">
@@ -179,7 +180,15 @@ function showView(view, btn){
   else if(view==='figures') { lastViewFn=()=>loadMulti(['figure','case'],'⑩ 글로벌 인물·사례 미시 부검실'); loadMulti(['figure','case'],'⑩ 글로벌 인물·사례 미시 부검실'); }
   else if(view==='hypotheses') { lastViewFn=()=>loadMulti(['hypothesis','experiment','claim','evidence','counterexample'],'⑪ 가설·실험·주장·증거·반례 레지스트리'); loadMulti(['hypothesis','experiment','claim','evidence','counterexample'],'⑪ 가설·실험·주장·증거·반례 레지스트리'); }
   else if(view==='books') { lastViewFn=loadBooks; loadBooks(); }
+  else if(view==='ideas') { lastViewFn=loadIdeas; loadIdeas(); }
   else if(view==='docs') { lastViewFn=loadDocs; loadDocs(); }
+}
+
+function statusBadge(st){
+  const map = { 'ready': '학습 준비 완료 (클릭해 열람)', 'active': '구축 완료 (active)', 'verified': '검증 완료', 'open': '탐구 중' };
+  const label = map[st] || st;
+  const cls = (st==='ready'||st==='active'||st==='verified') ? 'ok' : '';
+  return `<span class="tag ${cls}">${esc(label)}</span>`;
 }
 
 function loadHome(){
@@ -206,10 +215,43 @@ function loadFields(){
 
 function loadStudy(){
   const pkts = Object.values(DATA.entities).filter(e=>e.entity_type==='daily_packet').sort((a,b)=>a.id.localeCompare(b.id));
-  let trs = pkts.map(r=>`<tr><td><span class="link-id" onclick="openEntity('${esc(r.id)}')">${esc(r.id)}</span></td><td>${esc(r.title)}</td><td><span class="tag ok">${esc(r.status)}</span></td></tr>`).join('');
+  let trs = pkts.map(r=>`<tr><td><span class="link-id" onclick="openEntity('${esc(r.id)}')">${esc(r.id)}</span></td><td>${esc(r.title)}</td><td>${statusBadge(r.status)}</td></tr>`).join('');
   contentEl.innerHTML = `<h2>③ 30일 집중 학습 &amp; 블라인드 구술시험장 (${pkts.length}일)</h2>
-    <p><small>각 패킷 하단의 <code>&lt;details&gt;</code> 블록에 채점 루브릭이 접혀 있습니다.</small></p>
+    <p><small>각 패킷 ID를 클릭하면 15개 교육 섹션과 하단 <code>&lt;details&gt;</code> 채점 루브릭이 열립니다.</small></p>
     <table><thead><tr><th>패킷 ID</th><th>학습 주제</th><th>상태</th></tr></thead><tbody>${trs}</tbody></table>`;
+}
+
+function loadIdeas(){
+  const local = JSON.parse(localStorage.getItem('gelology_ideas') || '[]');
+  let cards = local.length ? local.map(i=>`<div class="detail-box">
+    <span class="tag ok">${esc(i.id)}</span> <span class="tag">${esc(i.ts)}</span>
+    <p style="margin:8px 0 4px">${esc(i.raw_text)}</p>
+    ${i.core_question ? `<div style="font-size:13px;color:var(--accent)"><b>핵심 연구 질문:</b> ${esc(i.core_question)}</div>` : ''}
+  </div>`).join('') : '<p style="color:var(--muted)">아직 브라우저에 저장된 아이디어가 없습니다.</p>';
+  contentEl.innerHTML = `<h2>⑭ 연구소장 아이디어함 (GitHub Pages 브라우저 저장 + JSON 내보내기)</h2>
+    <div class="detail-box">
+      <p><small>※ 정적 GitHub Pages 환경에서는 등록한 아이디어가 현재 브라우저(localStorage)에 보존됩니다. 영구 DB 반영 시 JSON 내보내기 버튼으로 저장하세요.</small></p>
+      <textarea id="idea-raw" rows="3" style="width:100%;padding:8px;margin:6px 0;" placeholder="떠오른 의문, 일상 관찰, 가설을 원문 그대로 입력하세요..."></textarea>
+      <input id="idea-q" style="width:100%;padding:8px;margin:6px 0;" placeholder="핵심 연구 질문 (선택)" />
+      <button onclick="submitIdea()" style="padding:8px 14px;background:var(--accent);color:#fff;border:none;border-radius:6px;cursor:pointer;">아이디어 등록</button>
+      <button onclick="exportLocalIdeas()" style="padding:8px 14px;background:#efece4;border:1px solid var(--border);border-radius:6px;cursor:pointer;margin-left:8px;">브라우저 저장 아이디어 JSON 내보내기</button>
+    </div>${cards}`;
+}
+function submitIdea(){
+  const raw_text = document.getElementById('idea-raw').value.trim();
+  const core_question = document.getElementById('idea-q').value.trim();
+  if(!raw_text) return alert('내용을 입력하세요.');
+  const local = JSON.parse(localStorage.getItem('gelology_ideas') || '[]');
+  const id = 'IDA-LOCAL-' + String(local.length + 1).padStart(4, '0');
+  local.unshift({id, ts: new Date().toISOString().slice(0,16).replace('T',' '), raw_text, core_question});
+  localStorage.setItem('gelology_ideas', JSON.stringify(local));
+  loadIdeas();
+}
+function exportLocalIdeas(){
+  const local = JSON.parse(localStorage.getItem('gelology_ideas') || '[]');
+  if(!local.length) return alert('브라우저에 저장된 로컬 아이디어가 없습니다.');
+  const blob = new Blob([JSON.stringify(local, null, 2)], {type:'application/json;charset=utf-8'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'gelology_local_ideas.json'; a.click(); URL.revokeObjectURL(a.href);
 }
 
 function loadPapers(scope){
@@ -389,11 +431,17 @@ def main() -> None:
         "RESEARCH_CONSTITUTION.md",
         "MASTER_ROADMAP.md",
         "RESEARCH_FIELDS.md",
+        "DATA_SCHEMA.md",
+        "SOURCE_POLICY.md",
+        "RESEARCH_METHODS.md",
+        "HYPOTHESIS_REGISTRY.md",
+        "SEARCH_LOG.md",
+        "IDEA_INBOX.md",
         "CURRENT_STATE.md",
         "NEXT_ACTIONS.md",
         "DECISION_LOG.md",
-        "HYPOTHESIS_REGISTRY.md",
-        "SEARCH_LOG.md",
+        "CHANGELOG.md",
+        "LEARNING_PROGRESS.md",
     ]
     control_docs = [
         {"name": name, "content": (ROOT_DIR / name).read_text(encoding="utf-8")}
