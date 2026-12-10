@@ -639,20 +639,22 @@ function renderFigures(filter){
     if(figFilter==='classic') return num < 16;
     return true;
   });
+  const modCount = allFigs.filter(f=>parseInt(f.id.slice(4),10)>=16).length;
+  const clsCount = allFigs.length - modCount;
   const fBtn = (k, lbl) => `<button class="pill-btn ${figFilter===k?'active':''}" onclick="renderFigures('${k}')">${lbl}</button>`;
   readerShell.innerHTML = `<div class="container">
     <div class="kicker">04 · 인류를 웃긴 사람들 (${allFigs.length}인)</div>
-    <h1 style="font-family:'Noto Serif KR',serif;">탁재훈·빌 버부터 현대 핫 코미디언 22인 &amp; 고전 거장 15인</h1>
+    <h1 style="font-family:'Noto Serif KR',serif;">탁재훈·빌 버·최양락부터 현대 ${modCount}인 &amp; 고전 거장 ${clsCount}인</h1>
     <div class="box-panel">
-      <div class="kicker">비교 스포트라이트: 탁재훈(FIG-0016) vs 빌 버(FIG-0017) vs 이수지(FIG-0021)</div>
-      <p><b>탁재훈</b>은 즉흥 역공과 능청으로 상대의 허세를 0.5초 만에 찌르고, <b>빌 버</b>는 통제된 분노(Mock Rage)를 자학으로 뒤집어 안전 스위치를 켜며, <b>이수지</b>는 한국 사회 계층의 말버릇·호흡을 1mm 단위까지 복제하는 초정밀 관찰 모사로 폭발력을 만듭니다.</p>
+      <div class="kicker">비교 스포트라이트: 탁재훈(FIG-0016) vs 빌 버(FIG-0017) vs 최양락(FIG-0038)</div>
+      <p><b>탁재훈</b>은 즉흥 역공과 능청으로 상대의 허세를 0.5초 만에 찌르고, <b>빌 버</b>는 통제된 분노(Mock Rage)를 자학으로 뒤집어 안전 스위치를 켜며, <b>최양락</b>은 충청도 사투리 뜸 들이기와 우회 풍자(네로 25시)로 한국 코미디 풍자의 계보를 세웠습니다.</p>
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px;">
       ${fBtn('all', `전체 (${allFigs.length})`)}
-      ${fBtn('modern', '🔥 현대·핫한 인물 (22)')}
+      ${fBtn('modern', `🔥 현대·핫한 인물 (${modCount})`)}
       ${fBtn('korean', '🇰🇷 한국 예능·유튜브')}
       ${fBtn('standup', '🎙️ 글로벌 스탠드업·쇼')}
-      ${fBtn('classic', '🏛️ 고전·역사 인물 (15)')}
+      ${fBtn('classic', `🏛️ 고전·역사 인물 (${clsCount})`)}
     </div>
     <div class="home-grid">${figs.map(f=>{
       const clean = stripFrontmatter(f.markdown).replace(/^#.*\n+/,'').replace(/[#*`]/g,'').replace(/\n+/g,' ').trim();
