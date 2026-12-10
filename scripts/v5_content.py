@@ -4,7 +4,16 @@ Interactive Humor Anatomy Cases, and Participatory Mini-Experiments.
 All citations and numbers strictly grounded in verified SSOT entities.
 """
 
+from copy import deepcopy
 from book_content import BOOK_CHAPTERS
+from v5_chapters_vol1_4 import CHAPTERS_VOL1_4, QUICK_VOL1_4
+from v5_chapters_vol5_12 import CHAPTERS_VOL5_12, QUICK_VOL5_12
+
+V5_ALL_CHAPTERS = deepcopy(BOOK_CHAPTERS)
+if "CH-03" in V5_ALL_CHAPTERS:
+    V5_ALL_CHAPTERS["CH-03"]["next_id"] = "V01-C04"
+V5_ALL_CHAPTERS.update(CHAPTERS_VOL1_4)
+V5_ALL_CHAPTERS.update(CHAPTERS_VOL5_12)
 
 V5_12_VOLUMES = [
     {
@@ -18,74 +27,74 @@ V5_12_VOLUMES = [
             {"id": "CH-01", "num": "제1장", "title": "엘리베이터 안의 0.3초: 진짜 웃음과 사회적 가면", "status": "published", "read_time": "약 5분"},
             {"id": "CH-02", "num": "제2장", "title": "비명 1초 뒤의 폭소: 공포와 유희의 안전 스위치", "status": "published", "read_time": "약 5분"},
             {"id": "CH-03", "num": "제3장", "title": "장례식장의 실소와 한쪽 입꼬리(AU14)의 외부 경계", "status": "published", "read_time": "약 5분"},
-            {"id": "V01-C04", "num": "제4장", "title": "왜 심리학에는 20개의 유머 이론이 난립하는가", "status": "planned", "entities": ["SRC-0005", "G36"]},
-            {"id": "V01-C05", "num": "제5장", "title": "미소는 작은 웃음인가, 다른 종의 신호인가", "status": "planned", "entities": ["CON-0006", "CLM-0001", "SRC-0013"]},
-            {"id": "V01-C06", "num": "제6장", "title": "말없이 유머를 느끼는 뇌 vs 재미없이 웃는 몸", "status": "planned", "entities": ["RQ-0001", "RQ-0002", "CEX-0001"]},
-            {"id": "V01-C07", "num": "제7장", "title": "의도하지 않았는데 왜 사람들이 웃을까", "status": "planned", "entities": ["RQ-0003"]},
-            {"id": "V01-C08", "num": "제8장", "title": "폭소: 횡격막과 자세 통제가 무너지는 임계점", "status": "planned", "entities": ["CON-0007"]},
-            {"id": "V01-C09", "num": "제9장", "title": "장난과 조롱 사이의 아슬아슬한 줄타기", "status": "planned", "entities": ["CON-0011", "CON-0018", "SRC-0011"]},
-            {"id": "V01-C10", "num": "제10장", "title": "재치와 익살: 머리의 칼날과 몸의 능청", "status": "planned", "entities": ["CON-0014", "CON-0015"]},
-            {"id": "V01-C11", "num": "제11장", "title": "동아시아의 골계(滑稽)는 왜 서구 유머와 다른가", "status": "planned", "entities": ["CON-0017", "HIS-0005"]},
-            {"id": "V01-C12", "num": "제12장", "title": "해학: 눈물과 웃음이 한 그릇에 담길 때", "status": "planned", "entities": ["CON-0012"]},
-            {"id": "V01-C13", "num": "제13장", "title": "풍자의 두 얼굴: 호라티우스와 유베날리스", "status": "planned", "entities": ["CON-0013"]},
-            {"id": "V01-C14", "num": "제14장", "title": "웃음의 필요조건과 유머의 필요조건 분리하기", "status": "planned", "entities": ["RQ-0004"]},
+            {"id": "V01-C04", "num": "제4장", "title": "왜 심리학에는 20개의 유머 이론이 난립하는가", "status": "published", "read_time": "약 4분", "entities": ["SRC-0005", "G36"]},
+            {"id": "V01-C05", "num": "제5장", "title": "미소는 작은 웃음인가, 다른 종의 신호인가", "status": "published", "read_time": "약 4분", "entities": ["CON-0006", "CLM-0001", "SRC-0013"]},
+            {"id": "V01-C06", "num": "제6장", "title": "말없이 유머를 느끼는 뇌 vs 재미없이 웃는 몸", "status": "published", "read_time": "약 4분", "entities": ["RQ-0001", "RQ-0002", "CEX-0001"]},
+            {"id": "V01-C07", "num": "제7장", "title": "의도하지 않았는데 왜 사람들이 웃을까", "status": "published", "read_time": "약 4분", "entities": ["RQ-0003"]},
+            {"id": "V01-C08", "num": "제8장", "title": "폭소: 횡격막과 자세 통제가 무너지는 임계점", "status": "published", "read_time": "약 4분", "entities": ["CON-0007"]},
+            {"id": "V01-C09", "num": "제9장", "title": "장난과 조롱 사이의 아슬아슬한 줄타기", "status": "published", "read_time": "약 4분", "entities": ["CON-0011", "CON-0018", "SRC-0011"]},
+            {"id": "V01-C10", "num": "제10장", "title": "재치와 익살: 머리의 칼날과 몸의 능청", "status": "published", "read_time": "약 4분", "entities": ["CON-0014", "CON-0015"]},
+            {"id": "V01-C11", "num": "제11장", "title": "동아시아의 골계(滑稽)는 왜 서구 유머와 다른가", "status": "published", "read_time": "약 4분", "entities": ["CON-0017", "HIS-0005"]},
+            {"id": "V01-C12", "num": "제12장", "title": "해학: 눈물과 웃음이 한 그릇에 담길 때", "status": "published", "read_time": "약 4분", "entities": ["CON-0012"]},
+            {"id": "V01-C13", "num": "제13장", "title": "풍자의 두 얼굴: 호라티우스와 유베날리스", "status": "published", "read_time": "약 4분", "entities": ["CON-0013"]},
+            {"id": "V01-C14", "num": "제14장", "title": "웃음의 필요조건과 유머의 필요조건 분리하기", "status": "published", "read_time": "약 4분", "entities": ["RQ-0004"]},
         ],
     },
     {"vol_id": "V02", "num": "제2권", "title": "인간만 웃는 것은 아니다", "subtitle": "250만 년 전의 합창과 10종 비교동물 아카이브", "color": "#2E6F40", "chapters": [
-        {"id": "V02-C01", "num": "제1장", "title": "털고르기의 한계를 돌파한 호미닌의 합창", "status": "planned", "entities": ["G04", "SRC-0001", "SRC-0009"]},
-        {"id": "V02-C02", "num": "제2장", "title": "간지럼 타는 쥐의 50kHz 초음파", "status": "planned", "entities": ["SPC-0001", "SRC-0036"]},
-        {"id": "V02-C03", "num": "제3장", "title": "침팬지·보노보·고릴라·오랑우탄의 의도적 장난", "status": "planned", "entities": ["SPC-0002", "SPC-0003", "SRC-0035"]},
-        {"id": "V02-C04", "num": "제4장", "title": "개의 플레이 보우(Play Bow)와 돌고래의 거품 고리", "status": "planned", "entities": ["SPC-0006", "SPC-0007", "SRC-0033"]},
-        {"id": "V02-C05", "num": "제5장", "title": "까마귀의 눈썰매와 문어의 병 튕기기", "status": "planned", "entities": ["SPC-0009", "SPC-0010"]},
+        {"id": "V02-C01", "num": "제1장", "title": "털고르기의 한계를 돌파한 호미닌의 합창", "status": "published", "read_time": "약 5분", "entities": ["G04", "SRC-0001", "SRC-0009"]},
+        {"id": "V02-C02", "num": "제2장", "title": "간지럼 타는 쥐의 50kHz 초음파", "status": "published", "read_time": "약 4분", "entities": ["SPC-0001", "SRC-0036"]},
+        {"id": "V02-C03", "num": "제3장", "title": "침팬지·보노보·고릴라·오랑우탄의 의도적 장난", "status": "published", "read_time": "약 4분", "entities": ["SPC-0002", "SPC-0003", "SRC-0035"]},
+        {"id": "V02-C04", "num": "제4장", "title": "개의 플레이 보우(Play Bow)와 돌고래의 거품 고리", "status": "published", "read_time": "약 4분", "entities": ["SPC-0006", "SPC-0007", "SRC-0033"]},
+        {"id": "V02-C05", "num": "제5장", "title": "까마귀의 눈썰매와 문어의 병 튕기기", "status": "published", "read_time": "약 4분", "entities": ["SPC-0009", "SPC-0010"]},
     ]},
     {"vol_id": "V03", "num": "제3권", "title": "웃기는 뇌", "subtitle": "소뇌의 예측, STG의 진정성 판별, 그리고 병리적 웃음", "color": "#1D4E89", "chapters": [
-        {"id": "V03-C01", "num": "제1장", "title": "왜 나는 나를 간지럽힐 수 없는가", "status": "planned", "entities": ["G02", "SRC-0017", "CEX-0004"]},
-        {"id": "V03-C02", "num": "제2장", "title": "슬픔 속에서도 터지는 발작: PBA와 젤라스틱 발작", "status": "planned", "entities": ["G13", "SRC-0019", "CEX-0005"]},
-        {"id": "V03-C03", "num": "제3장", "title": "웃음을 두려워하는 사람들(젤로토포비아)", "status": "planned", "entities": ["G13"]},
-        {"id": "V03-C04", "num": "제4장", "title": "웃음 치료는 정말 불안을 줄여주는가", "status": "planned", "entities": ["G35", "SRC-0020", "CLM-0006"]},
+        {"id": "V03-C01", "num": "제1장", "title": "왜 나는 나를 간지럽힐 수 없는가", "status": "published", "read_time": "약 4분", "entities": ["G02", "SRC-0017", "CEX-0004"]},
+        {"id": "V03-C02", "num": "제2장", "title": "슬픔 속에서도 터지는 발작: PBA와 젤라스틱 발작", "status": "published", "read_time": "약 4분", "entities": ["G13", "SRC-0019", "CEX-0005"]},
+        {"id": "V03-C03", "num": "제3장", "title": "웃음을 두려워하는 사람들(젤로토포비아)", "status": "published", "read_time": "약 3분", "entities": ["G13"]},
+        {"id": "V03-C04", "num": "제4장", "title": "웃음 치료는 정말 불안을 줄여주는가", "status": "published", "read_time": "약 4분", "entities": ["G35", "SRC-0020", "CLM-0006"]},
     ]},
     {"vol_id": "V04", "num": "제4권", "title": "인류는 무엇에 웃어왔는가", "subtitle": "수메르 점토판에서 20세기 웃음 트랙까지", "color": "#7C4D2B", "chapters": [
-        {"id": "V04-C01", "num": "제1장", "title": "기원전 12세기 이집트 토리노 풍자 파피루스의 쥐와 사자", "status": "planned", "entities": ["G15", "HIS-0002"]},
-        {"id": "V04-C02", "num": "제2장", "title": "고대 최고(最古)의 농담집 『필로겔로스』 해부", "status": "planned", "entities": ["G14", "HIS-0004", "CAS-0011"]},
-        {"id": "V04-C03", "num": "제3장", "title": "아리스토파네스의 바구니와 중세 바보들의 축제", "status": "planned", "entities": ["HIS-0003", "HIS-0009"]},
-        {"id": "V04-C04", "num": "제4장", "title": "조선의 탈춤과 일본 에도 라쿠고의 오치(落ち)", "status": "planned", "entities": ["HIS-0007", "HIS-0008"]},
+        {"id": "V04-C01", "num": "제1장", "title": "기원전 12세기 이집트 토리노 풍자 파피루스의 쥐와 사자", "status": "published", "read_time": "약 4분", "entities": ["G15", "HIS-0002"]},
+        {"id": "V04-C02", "num": "제2장", "title": "고대 최고(最古)의 농담집 『필로겔로스』 해부", "status": "published", "read_time": "약 4분", "entities": ["G14", "HIS-0004", "CAS-0011"]},
+        {"id": "V04-C03", "num": "제3장", "title": "아리스토파네스의 바구니와 중세 바보들의 축제", "status": "published", "read_time": "약 4분", "entities": ["HIS-0003", "HIS-0009"]},
+        {"id": "V04-C04", "num": "제4장", "title": "조선의 탈춤과 일본 에도 라쿠고의 오치(落ち)", "status": "published", "read_time": "약 4분", "entities": ["HIS-0007", "HIS-0008"]},
     ]},
     {"vol_id": "V05", "num": "제5권", "title": "세상의 모든 유머", "subtitle": "12개 언어권과 5단계 번역 손실 실험", "color": "#0F766E", "chapters": [
-        {"id": "V05-C01", "num": "제1장", "title": "한국어 아재개그를 영어로 직역하면 왜 망하는가", "status": "planned", "entities": ["G16", "TRN-0001", "CEX-0009"]},
-        {"id": "V05-C02", "num": "제2장", "title": "중국어 4성 해음경과 아랍어 양층언어의 낙차", "status": "planned", "entities": ["LNG-0003", "LNG-0009", "TRN-0003", "TRN-0004"]},
-        {"id": "V05-C03", "num": "제3장", "title": "수어(Sign Language)의 공간 유머와 무언 슬랩스틱", "status": "planned", "entities": ["G31", "CLM-0011", "TRN-0006"]},
+        {"id": "V05-C01", "num": "제1장", "title": "한국어 아재개그를 영어로 직역하면 왜 망하는가", "status": "published", "read_time": "약 4분", "entities": ["G16", "TRN-0001", "CEX-0009"]},
+        {"id": "V05-C02", "num": "제2장", "title": "중국어 4성 해음경과 아랍어 양층언어의 낙차", "status": "published", "read_time": "약 4분", "entities": ["LNG-0003", "LNG-0009", "TRN-0003", "TRN-0004"]},
+        {"id": "V05-C03", "num": "제3장", "title": "수어(Sign Language)의 공간 유머와 무언 슬랩스틱", "status": "published", "read_time": "약 4분", "entities": ["G31", "CLM-0011", "TRN-0006"]},
     ]},
     {"vol_id": "V06", "num": "제6권", "title": "인류를 웃긴 천재들", "subtitle": "동서양·고대~현대를 넘나드는 15인의 웃기는 기술", "color": "#6D28D9", "chapters": [
-        {"id": "V06-C01", "num": "제1장", "title": "무표정으로 건물을 피하는 버스터 키튼 vs 연민의 채플린", "status": "planned", "entities": ["FIG-0008", "FIG-0009", "CAS-0005", "CAS-0006"]},
-        {"id": "V06-C02", "num": "제2장", "title": "순우곤의 수수께끼와 김삿갓의 파자(破字)", "status": "planned", "entities": ["FIG-0002", "FIG-0004", "CAS-0001", "CAS-0004"]},
-        {"id": "V06-C03", "num": "제3장", "title": "가쓰라 시자쿠의 긴장과 완화, 그리고 이주일의 자기낮춤", "status": "planned", "entities": ["FIG-0012", "FIG-0013", "CAS-0009", "CAS-0014"]},
+        {"id": "V06-C01", "num": "제1장", "title": "무표정으로 건물을 피하는 버스터 키튼 vs 연민의 채플린", "status": "published", "read_time": "약 4분", "entities": ["FIG-0008", "FIG-0009", "CAS-0005", "CAS-0006"]},
+        {"id": "V06-C02", "num": "제2장", "title": "순우곤의 수수께끼와 김삿갓의 파자(破字)", "status": "published", "read_time": "약 4분", "entities": ["FIG-0002", "FIG-0004", "CAS-0001", "CAS-0004"]},
+        {"id": "V06-C03", "num": "제3장", "title": "가쓰라 시자쿠의 긴장과 완화, 그리고 이주일의 자기낮춤", "status": "published", "read_time": "약 4분", "entities": ["FIG-0012", "FIG-0013", "CAS-0009", "CAS-0014"]},
     ]},
     {"vol_id": "V07", "num": "제7권", "title": "유머의 해부학", "subtitle": "기대 형성, 충돌, 재해석의 7직교 층위", "color": "#B45309", "chapters": [
-        {"id": "V07-C01", "num": "제1장", "title": "왜 한 문장 안에 7개의 층위를 섞으면 안 되는가", "status": "planned", "entities": ["G23", "PAT-0001", "PAT-0002"]},
-        {"id": "V07-C02", "num": "제2장", "title": "삼단 규칙(Rule of Three)과 콜백(Callback)의 기억 설계", "status": "planned", "entities": ["PAT-0003", "PAT-0004"]},
-        {"id": "V07-C03", "num": "제3장", "title": "요소 제거(Ablation)로 보는 웃음의 병목 지점", "status": "planned", "entities": ["PAT-0016", "CEX-0012"]},
+        {"id": "V07-C01", "num": "제1장", "title": "왜 한 문장 안에 7개의 층위를 섞으면 안 되는가", "status": "published", "read_time": "약 4분", "entities": ["G23", "PAT-0001", "PAT-0002"]},
+        {"id": "V07-C02", "num": "제2장", "title": "삼단 규칙(Rule of Three)과 콜백(Callback)의 기억 설계", "status": "published", "read_time": "약 4분", "entities": ["PAT-0003", "PAT-0004"]},
+        {"id": "V07-C03", "num": "제3장", "title": "요소 제거(Ablation)로 보는 웃음의 병목 지점", "status": "published", "read_time": "약 3분", "entities": ["PAT-0016", "CEX-0012"]},
     ]},
     {"vol_id": "V08", "num": "제8권", "title": "웃음이라는 권력", "subtitle": "농담 관계, 직장 위계, 그리고 검열의 경계선", "color": "#991B1B", "chapters": [
-        {"id": "V08-C01", "num": "제1장", "title": "친구와 상사가 같은 농담을 할 때 왜 기분이 다른가", "status": "planned", "entities": ["G11", "SRC-0002", "HY-0002"]},
-        {"id": "V08-C02", "num": "제2장", "title": "레니 브루스의 법정과 몰리에르 『타르튀프』 상연 금지", "status": "planned", "entities": ["G33", "CAS-0008", "CAS-0019"]},
-        {"id": "V08-C03", "num": "제3장", "title": "갈등을 막기 위해 일부러 놀리는 인류학적 농담 관계", "status": "planned", "entities": ["G12", "SRC-0029", "CLM-0013"]},
+        {"id": "V08-C01", "num": "제1장", "title": "친구와 상사가 같은 농담을 할 때 왜 기분이 다른가", "status": "published", "read_time": "약 4분", "entities": ["G11", "SRC-0002", "HY-0002"]},
+        {"id": "V08-C02", "num": "제2장", "title": "레니 브루스의 법정과 몰리에르 『타르튀프』 상연 금지", "status": "published", "read_time": "약 4분", "entities": ["G33", "CAS-0008", "CAS-0019"]},
+        {"id": "V08-C03", "num": "제3장", "title": "갈등을 막기 위해 일부러 놀리는 인류학적 농담 관계", "status": "published", "read_time": "약 4분", "entities": ["G12", "SRC-0029", "CLM-0013"]},
     ]},
     {"vol_id": "V09", "num": "제9권", "title": "왜 안 웃기지?", "subtitle": "실패한 농담 15건의 부검과 반복 시청의 역설", "color": "#475569", "chapters": [
-        {"id": "V09-C01", "num": "제1장", "title": "스위프트의 『겸손한 제안』이 살인 제안으로 오독된 이유", "status": "planned", "entities": ["CAS-0003", "CEX-0011"]},
-        {"id": "V09-C02", "num": "제2장", "title": "틱톡 밈이 3일 만에 식상해지는 알고리즘 피로 곡선", "status": "planned", "entities": ["CAS-0016", "CEX-0010", "HY-0010"]},
-        {"id": "V09-C03", "num": "제3장", "title": "결말을 다 아는 코미디를 보고 또 웃는 뇌파의 비밀", "status": "planned", "entities": ["CEX-0007", "HY-0003"]},
+        {"id": "V09-C01", "num": "제1장", "title": "스위프트의 『겸손한 제안』이 살인 제안으로 오독된 이유", "status": "published", "read_time": "약 3분", "entities": ["CAS-0003", "CEX-0011"]},
+        {"id": "V09-C02", "num": "제2장", "title": "틱톡 밈이 3일 만에 식상해지는 알고리즘 피로 곡선", "status": "published", "read_time": "약 4분", "entities": ["CAS-0016", "CEX-0010", "HY-0010"]},
+        {"id": "V09-C03", "num": "제3장", "title": "결말을 다 아는 코미디를 보고 또 웃는 뇌파의 비밀", "status": "published", "read_time": "약 4분", "entities": ["CEX-0007", "HY-0003"]},
     ]},
     {"vol_id": "V10", "num": "제10권", "title": "웃음의 수학과 공학", "subtitle": "400ms의 침묵, 음향 스펙트럼, 그리고 LLM의 한계", "color": "#0369A1", "chapters": [
-        {"id": "V10-C01", "num": "제1장", "title": "펀치라인 직전 400ms 정지가 웃음을 증폭시키는 이유", "status": "planned", "entities": ["G24", "PAT-0016", "HY-0007"]},
-        {"id": "V10-C02", "num": "제2장", "title": "인공지능은 왜 뻔한 농담만 반복하고 방언에 약한가", "status": "planned", "entities": ["G25", "SRC-0038", "HY-0008", "CEX-0013"]},
+        {"id": "V10-C01", "num": "제1장", "title": "펀치라인 직전 400ms 정지가 웃음을 증폭시키는 이유", "status": "published", "read_time": "약 4분", "entities": ["G24", "PAT-0016", "HY-0007"]},
+        {"id": "V10-C02", "num": "제2장", "title": "인공지능은 왜 뻔한 농담만 반복하고 방언에 약한가", "status": "published", "read_time": "약 4분", "entities": ["G25", "SRC-0038", "HY-0008", "CEX-0013"]},
     ]},
     {"vol_id": "V11", "num": "제11권", "title": "웃기는 능력을 배우다", "subtitle": "역설계 훈련, 협상 리더십, 그리고 코미디 산업", "color": "#047857", "chapters": [
-        {"id": "V11-C01", "num": "제1장", "title": "고위험 협상 테이블에서 리더의 자기비하 유머가 작동하는 법", "status": "planned", "entities": ["G28", "SRC-0034", "HY-0011"]},
-        {"id": "V11-C02", "num": "제2장", "title": "7직교 층위 역설계로 훈련하는 유머 감각", "status": "planned", "entities": ["G29", "PAT-0005", "PAT-0006"]},
+        {"id": "V11-C01", "num": "제1장", "title": "고위험 협상 테이블에서 리더의 자기비하 유머가 작동하는 법", "status": "published", "read_time": "약 4분", "entities": ["G28", "SRC-0034", "HY-0011"]},
+        {"id": "V11-C02", "num": "제2장", "title": "7직교 층위 역설계로 훈련하는 유머 감각", "status": "published", "read_time": "약 4분", "entities": ["G29", "PAT-0005", "PAT-0006"]},
     ]},
     {"vol_id": "V12", "num": "제12권", "title": "아직 발견하지 못한 웃음", "subtitle": "외계 지성체 사고실험과 대통합 이론의 지평", "color": "#312E81", "chapters": [
-        {"id": "V12-C01", "num": "제1장", "title": "[TE] 소리 없는 집단지성 에이전트도 유희에 빠질 수 있을까", "status": "planned", "entities": ["G30", "HY-0012"]},
-        {"id": "V12-C02", "num": "제2장", "title": "웃음학의 대통합 이론을 향한 미해결 난제들", "status": "planned", "entities": ["VOL_10", "G01", "G36"]},
+        {"id": "V12-C01", "num": "제1장", "title": "[TE] 소리 없는 집단지성 에이전트도 유희에 빠질 수 있을까", "status": "published", "read_time": "약 4분", "entities": ["G30", "HY-0012"]},
+        {"id": "V12-C02", "num": "제2장", "title": "웃음학의 대통합 이론을 향한 미해결 난제들", "status": "published", "read_time": "약 4분", "entities": ["VOL_10", "G01", "G36"]},
     ]},
 ]
 
@@ -110,6 +119,8 @@ V5_QUICK_SUMMARIES = {
         "takeaway": "한국어의 실소·헛웃음·긴장성 웃음과 장난-조롱-경멸 스펙트럼을 분리해야 웃음학의 영토가 명확해진다.",
         "entities": ["CON-0008", "CON-0010", "CON-0020", "SRC-0011", "SRC-0012", "CEX-0002", "CEX-0003"],
     },
+    **QUICK_VOL1_4,
+    **QUICK_VOL5_12,
 }
 
 V5_CURIOSITY = [

@@ -11,7 +11,7 @@ import sqlite3
 from pathlib import Path
 
 from v5_content import (
-    BOOK_CHAPTERS,
+    V5_ALL_CHAPTERS,
     V5_12_VOLUMES,
     V5_ANATOMY_CASES,
     V5_CURIOSITY,
@@ -895,7 +895,7 @@ def main() -> None:
     html_out = (
         HTML_TEMPLATE.replace("__GELOLOGY_DATA_JSON__", safe_json(bundle))
         .replace("__V5_VOLUMES_JSON__", safe_json(V5_12_VOLUMES))
-        .replace("__V5_CHAPTERS_JSON__", safe_json(BOOK_CHAPTERS))
+        .replace("__V5_CHAPTERS_JSON__", safe_json(V5_ALL_CHAPTERS))
         .replace("__V5_QUICK_JSON__", safe_json(V5_QUICK_SUMMARIES))
         .replace("__V5_CURIOSITY_JSON__", safe_json(V5_CURIOSITY))
         .replace("__V5_ANATOMY_JSON__", safe_json(V5_ANATOMY_CASES))
