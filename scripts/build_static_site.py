@@ -53,6 +53,28 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     --bg: #1C1B18; --surface: #252420; --ink: #E8E3D9; --muted: #A69F93;
     --border: #36342E; --accent: #D98A76; --accent-soft: #2E2421;
   }
+  body.theme-eink {
+    --bg: #FFFFFF; --surface: #FFFFFF; --ink: #000000; --muted: #1F1F1F;
+    --border: #000000; --accent: #000000; --accent-soft: #EAEAEA;
+    --db-bg: #FFFFFF; --db-surface: #FFFFFF; --db-ink: #000000; --db-muted: #1F1F1F;
+    --db-border: #000000; --db-accent: #000000; --db-accent-soft: #EAEAEA;
+  }
+  body.theme-eink *, body.theme-eink *::before, body.theme-eink *::after {
+    transition: none !important; animation: none !important; box-shadow: none !important;
+  }
+  body.theme-eink .editorial-card:hover, body.theme-eink .book-cover:hover { transform: none !important; }
+  body.theme-eink .editorial-card, body.theme-eink .box-panel, body.theme-eink .pill-btn, body.theme-eink .opt-btn {
+    border: 1.5px solid #000000 !important;
+  }
+  body.theme-eink .book-cover {
+    background: #FFFFFF !important; color: #000000 !important; border: 2px solid #000000 !important;
+  }
+  body.theme-eink .pill-btn.active, body.theme-eink .depth-bar button.active, body.theme-eink .cta-btn, body.theme-eink .mgr-btn {
+    background: #000000 !important; color: #FFFFFF !important;
+  }
+  body.theme-eink nav.reader-tabs button.active {
+    border-bottom: 3px solid #000000 !important; color: #000000 !important;
+  }
   * { box-sizing: border-box; }
   body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; background: var(--bg); color: var(--ink); transition: background .2s, color .2s; }
 
@@ -66,18 +88,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .brand { font-family: "Noto Serif KR", "Gowun Batang", serif; font-weight: 700; font-size: 17px; cursor: pointer; color: var(--ink); }
   .header-tools { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-  .pill-btn { background: transparent; border: 1px solid var(--border); color: var(--ink); padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 12px; }
+  .pill-btn { background: transparent; border: 1px solid var(--border); color: var(--ink); padding: 6px 10px; border-radius: 6px; cursor: pointer; font-size: 12px; min-height: 34px; }
   .pill-btn:hover, .pill-btn.active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
-  .mgr-btn { background: #1e293b; color: #f8fafc; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 12px; font-weight: 600; }
+  .mgr-btn { background: #1e293b; color: #f8fafc; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 12px; font-weight: 600; min-height: 34px; }
 
   nav.reader-tabs {
     background: var(--surface); border-bottom: 1px solid var(--border); padding: 0 20px;
-    display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none;
+    display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
   }
   nav.reader-tabs::-webkit-scrollbar { display: none; }
   nav.reader-tabs button {
     background: transparent; border: none; border-bottom: 2px solid transparent; color: var(--muted);
-    padding: 10px 12px; cursor: pointer; font-size: 13px; white-space: nowrap; font-weight: 500;
+    padding: 10px 12px; cursor: pointer; font-size: 13px; white-space: nowrap; font-weight: 500; min-height: 42px;
   }
   nav.reader-tabs button:hover { color: var(--ink); }
   nav.reader-tabs button.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 700; }
@@ -90,8 +112,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .hero h1 { font-family: "Noto Serif KR", "Gowun Batang", serif; font-size: 36px; line-height: 1.3; margin: 0 0 14px; }
   .hero p { font-size: 16px; color: var(--muted); max-width: 660px; margin: 0 auto 24px; line-height: 1.7; }
-  .cta-btn { background: var(--accent); color: #fff; border: none; padding: 12px 24px; border-radius: 8px; font-size: 15px; font-weight: 700; cursor: pointer; }
-  .home-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-bottom: 36px; }
+  .cta-btn { background: var(--accent); color: #fff; border: none; padding: 12px 24px; border-radius: 8px; font-size: 15px; font-weight: 700; cursor: pointer; min-height: 44px; }
+  .home-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; margin-bottom: 36px; }
   .editorial-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; cursor: pointer; transition: transform .15s, border-color .15s; }
   .editorial-card:hover { border-color: var(--accent); transform: translateY(-2px); }
   .kicker { font-size: 11px; font-weight: 700; color: var(--accent); letter-spacing: .6px; margin-bottom: 6px; text-transform: uppercase; }
@@ -118,24 +140,53 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .toc-drawer.collapsed { display: none; }
   .toc-part { font-size: 11px; font-weight: 700; color: var(--accent); margin: 14px 0 6px; }
-  .toc-item { display: block; width: 100%; text-align: left; background: transparent; border: none; padding: 7px 9px; border-radius: 6px; cursor: pointer; color: var(--ink); font-size: 12.5px; line-height: 1.4; }
+  .toc-item { display: block; width: 100%; text-align: left; background: transparent; border: none; padding: 8px 9px; border-radius: 6px; cursor: pointer; color: var(--ink); font-size: 12.5px; line-height: 1.4; min-height: 36px; }
   .toc-item:hover, .toc-item.active { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
   .reader-main { flex: 1; padding: 36px 24px 90px; display: flex; justify-content: center; overflow-x: hidden; }
-  article.book-article { width: 100%; max-width: 740px; font-family: "Noto Serif KR", "Gowun Batang", Georgia, serif; font-size: var(--reader-font-size); line-height: var(--reader-line-height); position: relative; }
-  .depth-bar { display: inline-flex; gap: 4px; background: var(--surface); border: 1px solid var(--border); padding: 4px; border-radius: 8px; margin-bottom: 18px; font-family: sans-serif; }
-  .depth-bar button { border: none; background: transparent; color: var(--muted); padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 12.5px; font-weight: 600; }
+  article.book-article { width: 100%; max-width: 720px; font-family: "Noto Serif KR", "Gowun Batang", Georgia, serif; font-size: var(--reader-font-size); line-height: var(--reader-line-height); position: relative; }
+  .depth-bar { display: inline-flex; flex-wrap: wrap; gap: 4px; background: var(--surface); border: 1px solid var(--border); padding: 4px; border-radius: 8px; margin-bottom: 18px; font-family: sans-serif; }
+  .depth-bar button { border: none; background: transparent; color: var(--muted); padding: 7px 12px; border-radius: 6px; cursor: pointer; font-size: 12.5px; font-weight: 600; min-height: 36px; }
   .depth-bar button.active { background: var(--accent); color: #fff; }
   .ch-title { font-size: 30px; line-height: 1.35; margin: 0 0 8px; }
   .sec-block { margin-bottom: 32px; position: relative; }
   .sec-block p { margin: 0 0 18px; word-break: keep-all; }
-  sup.sn-ref { font-family: sans-serif; font-size: 11px; font-weight: 700; color: var(--accent); cursor: pointer; padding: 0 4px; background: var(--accent-soft); border-radius: 3px; margin-left: 2px; }
+  sup.sn-ref { font-family: sans-serif; font-size: 11px; font-weight: 700; color: var(--accent); cursor: pointer; padding: 0 5px; background: var(--accent-soft); border-radius: 3px; margin-left: 2px; }
   .sidenote-box { font-family: sans-serif; font-size: 12.5px; line-height: 1.55; color: var(--muted); background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 6px; padding: 10px 12px; margin: 10px 0 16px; }
   @media (min-width: 1180px) {
     .reader-main { padding-right: 320px; }
     .sidenotes-margin { position: absolute; right: -305px; top: 30px; width: 265px; }
   }
   @media (max-width: 1179px) { .sidenote-box { display: none; } .sidenote-box.open { display: block; } }
-  @media (max-width: 820px) { .toc-drawer { position: fixed; left: 0; top: 96px; z-index: 850; box-shadow: 4px 0 18px rgba(0,0,0,0.15); } .hero h1 { font-size: 26px; } }
+  /* Galaxy Z Fold 6 Unfolded & Onyx Boox Go 7 (600px ~ 960px) */
+  @media (min-width: 580px) and (max-width: 960px) {
+    .container { padding: 20px 18px 72px; }
+    .home-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .shelf-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .reader-main { padding: 26px 20px 80px; }
+    article.book-article { max-width: 680px; }
+  }
+  @media (max-width: 820px) {
+    .toc-drawer { position: fixed; left: 0; top: 96px; z-index: 850; box-shadow: 4px 0 18px rgba(0,0,0,0.15); width: 82vw; max-width: 310px; }
+    .hero h1 { font-size: 26px; }
+  }
+  /* Galaxy Z Fold 6 Cover Screen & Small Phones (<= 460px) */
+  @media (max-width: 460px) {
+    header.site-header { padding: 8px 12px; gap: 6px; }
+    .brand { font-size: 14.5px; }
+    .header-tools { width: 100%; justify-content: flex-start; gap: 4px; }
+    .pill-btn { padding: 5px 8px; font-size: 11.5px; }
+    .mgr-btn { padding: 5px 9px; font-size: 11.5px; }
+    nav.reader-tabs { padding: 0 10px; }
+    nav.reader-tabs button { padding: 9px 10px; font-size: 12.5px; }
+    .container { padding: 16px 12px 68px; }
+    .hero { padding: 28px 16px; }
+    .hero h1 { font-size: 23px; }
+    .home-grid { grid-template-columns: 1fr; gap: 12px; }
+    .shelf-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .book-cover { min-height: 175px; padding: 14px 12px; }
+    .reader-main { padding: 18px 14px 72px; }
+    .ch-title { font-size: 24px; }
+  }
 
   /* Interactive Modules */
   .box-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; margin-bottom: 20px; }
@@ -173,9 +224,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <header class="site-header">
   <div class="brand" onclick="switchToReader('home')">우리는 도대체 왜 웃는가 · GELOLOGY</div>
   <div class="header-tools">
-    <button class="pill-btn" onclick="setTheme('light')">☀️ 밝음</button>
-    <button class="pill-btn" onclick="setTheme('sepia')">📜 세피아</button>
-    <button class="pill-btn" onclick="setTheme('dark')">🌙 다크</button>
+    <button class="pill-btn" id="btn-theme-light" onclick="setTheme('light')">☀️ 밝음</button>
+    <button class="pill-btn" id="btn-theme-sepia" onclick="setTheme('sepia')">📜 세피아</button>
+    <button class="pill-btn" id="btn-theme-dark" onclick="setTheme('dark')">🌙 다크</button>
+    <button class="pill-btn" id="btn-theme-eink" onclick="setTheme('eink')">📖 E-Ink (Go 7)</button>
     <button class="pill-btn" onclick="adjFont(-1)">A-</button>
     <button class="pill-btn" onclick="adjFont(1)">A+</button>
     <button class="mgr-btn" id="mgr-toggle-btn" onclick="toggleManagerMode()">🔬 연구소 관리자 모드</button>
@@ -247,14 +299,32 @@ let lastDbFn = () => loadDbHome();
 function esc(s){ return String(s??'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 
 function setTheme(t){
-  document.body.classList.remove('theme-sepia','theme-dark');
+  document.body.classList.remove('theme-sepia','theme-dark','theme-eink');
   if(t==='sepia') document.body.classList.add('theme-sepia');
   if(t==='dark') document.body.classList.add('theme-dark');
+  if(t==='eink') document.body.classList.add('theme-eink');
+  ['light','sepia','dark','eink'].forEach(k=>{
+    const b = document.getElementById('btn-theme-'+k);
+    if(b) b.classList.toggle('active', k===t);
+  });
+  try { localStorage.setItem('gel_theme', t); } catch(e){}
 }
 function adjFont(delta){
-  fontSize = Math.min(22, Math.max(15, fontSize + delta));
+  fontSize = Math.min(24, Math.max(15, fontSize + delta));
   document.documentElement.style.setProperty('--reader-font-size', fontSize + 'px');
+  try { localStorage.setItem('gel_font_size', String(fontSize)); } catch(e){}
 }
+(function initPrefs(){
+  try {
+    const savedTheme = localStorage.getItem('gel_theme') || 'light';
+    setTheme(savedTheme);
+    const savedFont = parseInt(localStorage.getItem('gel_font_size')||'18', 10);
+    if(savedFont >= 15 && savedFont <= 24){
+      fontSize = savedFont;
+      document.documentElement.style.setProperty('--reader-font-size', fontSize + 'px');
+    }
+  } catch(e){}
+})();
 
 function toggleManagerMode(){
   isManager = !isManager;
@@ -340,8 +410,8 @@ function renderHome(){
       </div>
       <div class="editorial-card" onclick="openReaderTab('figures')">
         <div class="kicker">F · 인류를 웃긴 사람들</div>
-        <h3>버스터 키튼과 찰리 채플린, 순우곤과 이주일</h3>
-        <p>동서양과 시대를 가로지르는 15인의 웃기는 기술과 성공·실패 장면을 탐험합니다.</p>
+        <h3>탁재훈과 빌 버, 이수지와 셰인 길리스까지 37인</h3>
+        <p>현대 예능·유튜브·글로벌 스탠드업 22인과 고전 거장 15인의 웃기는 기술과 BVT 경계선을 심층 해부합니다.</p>
       </div>
       <div class="editorial-card" onclick="openReaderTab('curiosity')">
         <div class="kicker">G · 아직 풀리지 않은 질문</div>
@@ -352,7 +422,7 @@ function renderHome(){
 
     <div class="kicker">E · 세계 웃음학 12권 전집</div>
     <h2 style="font-family:'Noto Serif KR',serif;margin:4px 0 8px;">12권의 책으로 만나는 웃음의 모든 것</h2>
-    <p style="color:var(--muted);font-size:14px;margin-bottom:16px;">제1권 프롤로그와 제1~3장이 우선 집필되어 있으며, 나머지 장은 연구가 축적되는 대로 순차 공개됩니다.</p>
+    <p style="color:var(--muted);font-size:14px;margin-bottom:16px;">12권 전집 총 49개 장 전편이 집필 완료되어 3가지 깊이(빠르게 · 책처럼 · 학술적으로)로 읽을 수 있습니다.</p>
     <div class="shelf-grid">${shelf}</div>
   </div>`;
 }
@@ -550,20 +620,69 @@ function renderAnatomy(){
 }
 
 /* ==================== 04~07 SPECIALIZED EXPLORERS ==================== */
-function renderFigures(){
-  const figs = Object.values(DATA.entities).filter(e=>e.entity_type==='figure').sort((a,b)=>a.id.localeCompare(b.id));
+let figFilter = 'all';
+function renderFigures(filter){
+  if(filter) figFilter = filter;
+  const allFigs = Object.values(DATA.entities).filter(e=>e.entity_type==='figure').sort((a,b)=>{
+    const aMod = parseInt(a.id.slice(4),10) >= 16 ? 0 : 1;
+    const bMod = parseInt(b.id.slice(4),10) >= 16 ? 0 : 1;
+    if(aMod !== bMod) return aMod - bMod;
+    return a.id.localeCompare(b.id);
+  });
+  const figs = allFigs.filter(f=>{
+    const num = parseInt(f.id.slice(4),10);
+    if(figFilter==='modern') return num >= 16;
+    if(figFilter==='korean') return num >= 16 && (f.markdown.includes('대한민국') || f.id==='FIG-0012');
+    if(figFilter==='standup') return num >= 16 && !f.markdown.includes('대한민국');
+    if(figFilter==='classic') return num < 16;
+    return true;
+  });
+  const fBtn = (k, lbl) => `<button class="pill-btn ${figFilter===k?'active':''}" onclick="renderFigures('${k}')">${lbl}</button>`;
   readerShell.innerHTML = `<div class="container">
-    <div class="kicker">04 · 인류를 웃긴 사람들</div>
-    <h1 style="font-family:'Noto Serif KR',serif;">동서양·고대~현대를 넘나드는 15인의 웃기는 기술</h1>
+    <div class="kicker">04 · 인류를 웃긴 사람들 (${allFigs.length}인)</div>
+    <h1 style="font-family:'Noto Serif KR',serif;">탁재훈·빌 버부터 현대 핫 코미디언 22인 &amp; 고전 거장 15인</h1>
     <div class="box-panel">
-      <div class="kicker">비교 스포트라이트: 버스터 키튼 vs 찰리 채플린</div>
-      <p><b>키튼(FIG-0009)</b>은 거대한 물리적 위험 속에서 표정 변화 0(Deadpan)으로 정밀 기하학 스턴트를 수행해 감탄과 폭소를 결합했고, <b>채플린(FIG-0008)</b>은 기계화된 노동자의 경직을 연민 어린 해학으로 승화했습니다.</p>
+      <div class="kicker">비교 스포트라이트: 탁재훈(FIG-0016) vs 빌 버(FIG-0017) vs 이수지(FIG-0021)</div>
+      <p><b>탁재훈</b>은 즉흥 역공과 능청으로 상대의 허세를 0.5초 만에 찌르고, <b>빌 버</b>는 통제된 분노(Mock Rage)를 자학으로 뒤집어 안전 스위치를 켜며, <b>이수지</b>는 한국 사회 계층의 말버릇·호흡을 1mm 단위까지 복제하는 초정밀 관찰 모사로 폭발력을 만듭니다.</p>
     </div>
-    <div class="home-grid">${figs.map(f=>`<div class="editorial-card" onclick="jumpToDbEntity('${esc(f.id)}')">
-      <div class="kicker">${esc(f.id)}</div><h3>${esc(f.title)}</h3>
-      <p>${esc(stripFrontmatter(f.markdown).slice(0,140).replace(/\n/g,' '))}...</p>
-    </div>`).join('')}</div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px;">
+      ${fBtn('all', `전체 (${allFigs.length})`)}
+      ${fBtn('modern', '🔥 현대·핫한 인물 (22)')}
+      ${fBtn('korean', '🇰🇷 한국 예능·유튜브')}
+      ${fBtn('standup', '🎙️ 글로벌 스탠드업·쇼')}
+      ${fBtn('classic', '🏛️ 고전·역사 인물 (15)')}
+    </div>
+    <div class="home-grid">${figs.map(f=>{
+      const clean = stripFrontmatter(f.markdown).replace(/^#.*\n+/,'').replace(/[#*`]/g,'').replace(/\n+/g,' ').trim();
+      const num = parseInt(f.id.slice(4),10);
+      const tag = num >= 16 ? '🔥 현대 심층 분석' : '🏛️ 고전·역사';
+      return `<div class="editorial-card" onclick="openFigureDetail('${esc(f.id)}')">
+        <div class="kicker">${esc(f.id)} · ${tag}</div><h3>${esc(f.title)}</h3>
+        <p>${esc(clean.slice(0,145))}...</p>
+      </div>`;
+    }).join('')}</div>
   </div>`;
+}
+
+function openFigureDetail(id){
+  const f = DATA.entities[id];
+  if(!f) return;
+  const bodyHtml = mdToHtml(stripFrontmatter(f.markdown));
+  readerShell.innerHTML = `<div class="reader-main" style="padding-right:24px;">
+    <article class="book-article">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:18px;font-family:sans-serif;">
+        <button class="pill-btn" onclick="renderFigures()">← 인물 목록으로</button>
+        <button class="pill-btn" onclick="jumpToDbEntity('${esc(f.id)}')">🔬 연구 DB 원문·연결 보기</button>
+      </div>
+      <div class="kicker">${esc(f.id)} · 인물의 웃기는 기술 심층 해부</div>
+      <div class="md-render" style="font-size:var(--reader-font-size);line-height:var(--reader-line-height);">${bodyHtml}</div>
+      <div style="margin-top:32px;padding-top:16px;border-top:1px solid var(--border);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:sans-serif;">
+        <button class="pill-btn" onclick="renderFigures()">← 인물 목록으로</button>
+        <button class="pill-btn" onclick="jumpToDbEntity('${esc(f.id)}')">🔬 연구 DB 원문·연결 보기</button>
+      </div>
+    </article>
+  </div>`;
+  window.scrollTo({top:0, behavior:'instant'});
 }
 
 function renderWorld(){
