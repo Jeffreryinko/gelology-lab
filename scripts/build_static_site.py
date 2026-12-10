@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """
-GELOLOGY_LAB V1.0 — Self-Contained Static Site Generator
-Bundles all 302 SQLite SSOT entities, links, orthogonal tags, 10-volume books,
-and control documents into a single interactive HTML site with Markdown rendering
-and bidirectional entity navigation.
+GELOLOGY_LAB V1.0 — Dual-Mode Static Site Generator
+1) Book Reader Mode (Default Landing): Paper-book serif UI (#FAF7F2 / #1C1B18),
+   5-stage narrative chapters, Tufte-style sidenotes, TOC drawer, reading progress bar.
+2) Archive Mode: Full 302-entity SSOT DB explorer, filters, 10-vol outlines, 30-day packets, Idea Inbox.
 """
 
 import json
 import sqlite3
 from pathlib import Path
+
+from book_content import BOOK_CHAPTERS, BOOK_TOC
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT_DIR / "db" / "gelology.db"
@@ -22,86 +24,339 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>GELOLOGY_LAB V1.0 — 통합 학술 연구소 포털</title>
+<title>GELOLOGY_LAB — 웃음학 에세이 &amp; 연구 아카이브</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet" />
 <style>
   :root {
-    --bg: #f6f4ef; --surface: #ffffff; --ink: #1e242b; --muted: #5b6572;
-    --border: #ddd8ce; --accent: #1d4e89; --accent-soft: #eaf1f8;
-    --warn: #b45309; --ok: #15803d; --code-bg: #f3f1ea;
+    --paper-bg: #FAF7F2; --paper-surface: #FFFFFF; --paper-ink: #23211E; --paper-muted: #6E675F;
+    --paper-border: #E5DFD3; --paper-accent: #8B3A2B; --paper-accent-soft: #F5EBE6;
+    --db-bg: #f6f4ef; --db-surface: #ffffff; --db-ink: #1e242b; --db-muted: #5b6572;
+    --db-border: #ddd8ce; --db-accent: #1d4e89; --db-accent-soft: #eaf1f8;
+    --warn: #b45309; --ok: #15803d;
+  }
+  body.dark-paper {
+    --paper-bg: #1C1B18; --paper-surface: #252420; --paper-ink: #E8E3D9; --paper-muted: #A69F93;
+    --paper-border: #36342E; --paper-accent: #D98A76; --paper-accent-soft: #2E2421;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; background: var(--bg); color: var(--ink); display: flex; min-height: 100vh; }
-  nav { width: 270px; background: #182028; color: #e5e9f0; padding: 18px 14px; flex-shrink: 0; display: flex; flex-direction: column; gap: 4px; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
-  nav h1 { font-size: 16px; margin: 0 0 2px; color: #fff; letter-spacing: 0.5px; }
-  nav .sub { font-size: 11px; color: #9aa5b1; margin-bottom: 12px; }
-  nav button { text-align: left; background: transparent; border: none; color: #cbd5e1; padding: 8px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; }
-  nav button:hover, nav button.active { background: #2b3744; color: #fff; font-weight: 600; }
-  main { flex: 1; padding: 24px 32px; max-width: 1280px; min-width: 0; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; background: var(--paper-bg); color: var(--paper-ink); transition: background .2s, color .2s; }
+
+  /* Top Progress Bar */
+  #progress-wrap { position: fixed; top: 0; left: 0; width: 100%; height: 3px; background: transparent; z-index: 1000; }
+  #progress-bar { height: 100%; width: 0%; background: var(--paper-accent); transition: width .1s; }
+
+  /* Global Header */
+  header.site-header {
+    position: sticky; top: 0; z-index: 900; background: var(--paper-surface); border-bottom: 1px solid var(--paper-border);
+    padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .header-left { display: flex; align-items: center; gap: 10px; }
+  .header-title { font-family: "Noto Serif KR", "Gowun Batang", serif; font-weight: 700; font-size: 16px; color: var(--paper-ink); }
+  .icon-btn { background: transparent; border: 1px solid var(--paper-border); color: var(--paper-ink); padding: 6px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; }
+  .icon-btn:hover { border-color: var(--paper-accent); }
+  .mode-switch { display: inline-flex; background: var(--paper-bg); border: 1px solid var(--paper-border); border-radius: 8px; padding: 3px; gap: 3px; }
+  .mode-switch button { border: none; background: transparent; color: var(--paper-muted); padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 600; }
+  .mode-switch button.active { background: var(--paper-accent); color: #fff; }
+  .header-right { display: flex; align-items: center; gap: 8px; }
+
+  /* Book Reader Layout */
+  #book-shell { display: flex; min-height: calc(100vh - 56px); }
+  #toc-drawer {
+    width: 300px; flex-shrink: 0; background: var(--paper-surface); border-right: 1px solid var(--paper-border);
+    padding: 20px 16px; position: sticky; top: 53px; height: calc(100vh - 53px); overflow-y: auto; transition: margin-left .2s;
+  }
+  #toc-drawer.collapsed { margin-left: -300px; }
+  .toc-part { font-size: 11px; font-weight: 700; color: var(--paper-accent); text-transform: uppercase; letter-spacing: .5px; margin: 16px 0 6px; }
+  .toc-item {
+    display: block; width: 100%; text-align: left; background: transparent; border: none; padding: 8px 10px;
+    border-radius: 6px; cursor: pointer; color: var(--paper-ink); font-size: 13px; line-height: 1.45; margin-bottom: 2px;
+  }
+  .toc-item:hover { background: var(--paper-accent-soft); }
+  .toc-item.active { background: var(--paper-accent-soft); color: var(--paper-accent); font-weight: 700; }
+  .toc-meta { display: block; font-size: 11px; color: var(--paper-muted); margin-top: 2px; }
+
+  #book-main { flex: 1; padding: 40px 24px 90px; display: flex; justify-content: center; overflow-x: hidden; }
+  article.book-article {
+    width: 100%; max-width: 680px; font-family: "Noto Serif KR", "Gowun Batang", Georgia, serif;
+    font-size: 17.5px; line-height: 1.9; color: var(--paper-ink); position: relative;
+  }
+  .ch-kicker { font-family: sans-serif; font-size: 12px; font-weight: 700; color: var(--paper-accent); letter-spacing: 1px; margin-bottom: 8px; }
+  .ch-title { font-size: 30px; line-height: 1.35; margin: 0 0 10px; font-weight: 700; }
+  .ch-sub { font-size: 16px; color: var(--paper-muted); margin: 0 0 16px; font-weight: 400; }
+  .ch-info { font-family: sans-serif; font-size: 12px; color: var(--paper-muted); padding-bottom: 20px; border-bottom: 1px solid var(--paper-border); margin-bottom: 28px; display: flex; gap: 12px; align-items: center; }
+  .stage-pill { display: inline-block; font-family: sans-serif; font-size: 11px; font-weight: 700; color: var(--paper-accent); background: var(--paper-accent-soft); padding: 2px 8px; border-radius: 4px; margin-bottom: 6px; }
+  .sec-title { font-size: 20px; margin: 4px 0 14px; line-height: 1.45; font-weight: 700; }
+  .sec-block { margin-bottom: 34px; position: relative; }
+  .sec-block p { margin: 0 0 18px; text-align: justify; word-break: keep-all; }
+
+  /* Tufte Sidenotes */
+  sup.sn-ref {
+    font-family: sans-serif; font-size: 11px; font-weight: 700; color: var(--paper-accent);
+    cursor: pointer; padding: 0 3px; background: var(--paper-accent-soft); border-radius: 3px; margin-left: 2px;
+  }
+  .sidenote-box {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    font-size: 12.5px; line-height: 1.55; color: var(--paper-muted);
+    background: var(--paper-surface); border: 1px solid var(--paper-border); border-left: 3px solid var(--paper-accent);
+    border-radius: 6px; padding: 10px 12px; margin: 10px 0 16px;
+  }
+  .sn-head { font-weight: 700; color: var(--paper-ink); margin-bottom: 4px; display: flex; justify-content: space-between; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .sn-db-btn { font-size: 11px; color: var(--paper-accent); background: var(--paper-accent-soft); border: none; padding: 2px 7px; border-radius: 4px; cursor: pointer; font-weight: 600; }
+  .sn-db-btn:hover { text-decoration: underline; }
+
+  @media (min-width: 1160px) {
+    #book-main { padding-right: 320px; }
+    .sidenotes-margin { position: absolute; right: -310px; top: 32px; width: 270px; }
+    .sidenote-box { margin: 0 0 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.04); }
+  }
+  @media (max-width: 1159px) {
+    .sidenote-box { display: none; }
+    .sidenote-box.open { display: block; }
+  }
+  @media (max-width: 820px) {
+    #toc-drawer { position: fixed; left: 0; top: 53px; z-index: 850; box-shadow: 4px 0 18px rgba(0,0,0,0.12); }
+    .ch-title { font-size: 24px; }
+    article.book-article { font-size: 16.5px; }
+  }
+
+  .ch-nav-footer {
+    margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--paper-border);
+    display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-family: sans-serif;
+  }
+  .next-btn {
+    background: var(--paper-accent); color: #fff; border: none; padding: 12px 20px;
+    border-radius: 8px; cursor: pointer; font-size: 14px; font-weight: 700;
+  }
+  .prev-btn {
+    background: var(--paper-surface); color: var(--paper-ink); border: 1px solid var(--paper-border);
+    padding: 12px 18px; border-radius: 8px; cursor: pointer; font-size: 14px;
+  }
+
+  /* Archive Mode Layout (Original Research Lab UI) */
+  #archive-shell { display: none; min-height: calc(100vh - 56px); background: var(--db-bg); color: var(--db-ink); }
+  #archive-shell.active { display: flex; }
+  #book-shell.hidden { display: none; }
+  nav.db-nav { width: 260px; background: #182028; color: #e5e9f0; padding: 18px 14px; flex-shrink: 0; display: flex; flex-direction: column; gap: 4px; position: sticky; top: 53px; height: calc(100vh - 53px); overflow-y: auto; }
+  nav.db-nav h2 { font-size: 14px; margin: 0 0 10px; color: #fff; }
+  nav.db-nav button { text-align: left; background: transparent; border: none; color: #cbd5e1; padding: 8px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; }
+  nav.db-nav button:hover, nav.db-nav button.active { background: #2b3744; color: #fff; font-weight: 600; }
+  main.db-main { flex: 1; padding: 24px 32px; max-width: 1280px; min-width: 0; }
   .topbar { display: flex; gap: 10px; margin-bottom: 20px; align-items: center; }
-  .topbar input { flex: 1; padding: 10px 14px; border: 1px solid var(--border); border-radius: 8px; font-size: 14px; background: var(--surface); }
-  .topbar button { padding: 10px 16px; background: var(--accent); color: #fff; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; }
+  .topbar input { flex: 1; padding: 10px 14px; border: 1px solid var(--db-border); border-radius: 8px; font-size: 14px; background: var(--db-surface); }
+  .topbar button { padding: 10px 16px; background: var(--db-accent); color: #fff; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 12px; margin-bottom: 24px; }
-  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; cursor: pointer; transition: border-color .15s; }
-  .card:hover { border-color: var(--accent); }
-  .card .num { font-size: 26px; font-weight: 700; color: var(--accent); }
-  .card .lbl { font-size: 12px; color: var(--muted); margin-top: 4px; }
-  table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin: 10px 0; }
-  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); font-size: 13px; vertical-align: top; }
+  .card { background: var(--db-surface); border: 1px solid var(--db-border); border-radius: 10px; padding: 14px 16px; cursor: pointer; }
+  .card:hover { border-color: var(--db-accent); }
+  .card .num { font-size: 26px; font-weight: 700; color: var(--db-accent); }
+  .card .lbl { font-size: 12px; color: var(--db-muted); margin-top: 4px; }
+  table { width: 100%; border-collapse: collapse; background: var(--db-surface); border: 1px solid var(--db-border); border-radius: 8px; overflow: hidden; margin: 10px 0; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--db-border); font-size: 13px; vertical-align: top; }
   th { background: #efece4; font-weight: 600; }
-  tr:hover td { background: #faf9f6; }
-  .tag { display: inline-block; padding: 2px 7px; border-radius: 4px; font-size: 11px; background: var(--accent-soft); color: var(--accent); margin: 2px 2px 2px 0; font-weight: 600; }
+  .tag { display: inline-block; padding: 2px 7px; border-radius: 4px; font-size: 11px; background: var(--db-accent-soft); color: var(--db-accent); margin: 2px 2px 2px 0; font-weight: 600; }
   .tag.ok { background: #dcfce7; color: var(--ok); }
   .tag.warn { background: #fef3c7; color: var(--warn); }
-  .link-id { color: var(--accent); font-weight: 600; cursor: pointer; text-decoration: underline; }
-  .detail-box { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 22px 26px; margin-top: 12px; }
+  .link-id { color: var(--db-accent); font-weight: 600; cursor: pointer; text-decoration: underline; }
+  .detail-box { background: var(--db-surface); border: 1px solid var(--db-border); border-radius: 10px; padding: 22px 26px; margin-top: 12px; }
   .filters { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; align-items: center; }
-  .filters select { padding: 7px 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface); font-size: 13px; }
+  .filters select { padding: 7px 10px; border-radius: 6px; border: 1px solid var(--db-border); background: var(--db-surface); font-size: 13px; }
   .md-render { line-height: 1.68; font-size: 14.5px; }
-  .md-render h1 { font-size: 22px; border-bottom: 2px solid var(--border); padding-bottom: 6px; margin-top: 18px; }
-  .md-render h2 { font-size: 17px; color: var(--accent); margin-top: 20px; border-bottom: 1px solid #eee; padding-bottom: 4px; }
-  .md-render h3 { font-size: 15px; margin-top: 14px; }
-  .md-render blockquote { border-left: 4px solid var(--accent); margin: 12px 0; padding: 8px 14px; background: var(--accent-soft); border-radius: 0 6px 6px 0; }
-  .md-render code { background: var(--code-bg); padding: 2px 5px; border-radius: 4px; font-family: "SFMono-Regular", Consolas, monospace; font-size: 12.5px; }
-  .md-render pre { background: #1e242b; color: #e5e9f0; padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 12.5px; }
+  .md-render h1 { font-size: 22px; border-bottom: 2px solid var(--db-border); padding-bottom: 6px; }
+  .md-render h2 { font-size: 17px; color: var(--db-accent); margin-top: 20px; border-bottom: 1px solid #eee; padding-bottom: 4px; }
+  .md-render blockquote { border-left: 4px solid var(--db-accent); margin: 12px 0; padding: 8px 14px; background: var(--db-accent-soft); }
+  .md-render code { background: #f3f1ea; padding: 2px 5px; border-radius: 4px; font-size: 12.5px; }
   .md-render details { background: #fffbeb; border: 1px solid #fcd34d; border-radius: 8px; padding: 10px 14px; margin-top: 16px; }
   .md-render summary { cursor: pointer; font-weight: 700; color: var(--warn); }
-  .back-btn { padding: 6px 12px; background: #efece4; border: 1px solid var(--border); border-radius: 6px; cursor: pointer; font-size: 12px; margin-bottom: 10px; }
-  @media (max-width: 820px) { body { flex-direction: column; } nav { width: 100%; height: auto; position: static; } }
+  .back-btn { padding: 6px 12px; background: #efece4; border: 1px solid var(--db-border); border-radius: 6px; cursor: pointer; font-size: 12px; margin-bottom: 10px; }
+  @media (max-width: 820px) { #archive-shell.active { flex-direction: column; } nav.db-nav { width: 100%; height: auto; position: static; } }
 </style>
 </head>
 <body>
-<nav>
-  <h1>GELOLOGY_LAB V1.0</h1>
-  <div class="sub">302 엔티티 · 36 분과 · 단방향 SSOT</div>
-  <button class="active" onclick="showView('home', this)">① 대시보드 홈 &amp; 통계</button>
-  <button onclick="showView('fields', this)">② 7계열·36분과 학문 지도</button>
-  <button onclick="showView('study', this)">③ 30일 학습 &amp; 구술시험장</button>
-  <button onclick="showView('papers', this)">④ 논문·문헌 도서관 (38)</button>
-  <button onclick="showView('concepts', this)">⑤ 20대 근본 개념 사전</button>
-  <button onclick="showView('patterns', this)">⑥ 7직교 패턴 사전 (20)</button>
-  <button onclick="showView('animals', this)">⑦ 비교동물 아카이브 (20)</button>
-  <button onclick="showView('history', this)">⑧ 세계 역사·고고 사료관 (12)</button>
-  <button onclick="showView('languages', this)">⑨ 다국어·5단계 번역실 (24)</button>
-  <button onclick="showView('figures', this)">⑩ 글로벌 인물·사례 부검 (35)</button>
-  <button onclick="showView('hypotheses', this)">⑪ 가설·실험·주장·증거·반례</button>
-  <button onclick="showView('books', this)">⑫ 10권 연구총서 뷰어</button>
-  <button onclick="showView('ideas', this)">⑭ 아이디어함 (로컬 저장/내보내기)</button>
-  <button onclick="showView('docs', this)">⑬ 헌장·로드맵·전체 제어문서</button>
-</nav>
-<main>
-  <div class="topbar">
-    <input id="searchBox" placeholder="통합 전문 검색 (제목, ID, DOI, 한국어/영어 키워드...)" onkeydown="if(event.key==='Enter') runSearch()" />
-    <button onclick="runSearch()">검색</button>
+<div id="progress-wrap"><div id="progress-bar"></div></div>
+
+<header class="site-header">
+  <div class="header-left">
+    <button class="icon-btn" id="toc-toggle-btn" onclick="toggleToc()">☰ 목차</button>
+    <span class="header-title">GELOLOGY LAB · 웃음학 에디션</span>
   </div>
-  <div id="content">불러오는 중...</div>
-</main>
+  <div class="mode-switch">
+    <button id="btn-mode-book" class="active" onclick="setMode('book')">📖 책으로 읽기</button>
+    <button id="btn-mode-db" onclick="setMode('archive')">🔬 연구 DB로 보기</button>
+  </div>
+  <div class="header-right">
+    <button class="icon-btn" id="theme-btn" onclick="togglePaperTheme()">🌙 야간 독서</button>
+  </div>
+</header>
+
+<!-- BOOK READER MODE (DEFAULT LANDING) -->
+<div id="book-shell">
+  <aside id="toc-drawer"></aside>
+  <main id="book-main">
+    <article class="book-article" id="book-article">불러오는 중...</article>
+  </main>
+</div>
+
+<!-- ARCHIVE MODE (RESEARCH DB) -->
+<div id="archive-shell">
+  <nav class="db-nav" id="db-nav">
+    <h2>연구 DB 아카이브 (302)</h2>
+    <button class="active" onclick="showView('home', this)">① 대시보드 홈 &amp; 통계</button>
+    <button onclick="showView('fields', this)">② 7계열·36분과 학문 지도</button>
+    <button onclick="showView('study', this)">③ 30일 학습 &amp; 구술시험장</button>
+    <button onclick="showView('papers', this)">④ 논문·문헌 도서관 (38)</button>
+    <button onclick="showView('concepts', this)">⑤ 20대 근본 개념 사전</button>
+    <button onclick="showView('patterns', this)">⑥ 7직교 패턴 사전 (20)</button>
+    <button onclick="showView('animals', this)">⑦ 비교동물 아카이브 (20)</button>
+    <button onclick="showView('history', this)">⑧ 세계 역사·고고 사료관 (12)</button>
+    <button onclick="showView('languages', this)">⑨ 다국어·5단계 번역실 (24)</button>
+    <button onclick="showView('figures', this)">⑩ 글로벌 인물·사례 부검 (35)</button>
+    <button onclick="showView('hypotheses', this)">⑪ 가설·실험·주장·증거·반례</button>
+    <button onclick="showView('books', this)">⑫ 10권 연구총서 목차</button>
+    <button onclick="showView('ideas', this)">⑭ 아이디어함 (로컬 저장/내보내기)</button>
+    <button onclick="showView('docs', this)">⑬ 헌장·로드맵·전체 제어문서</button>
+  </nav>
+  <main class="db-main">
+    <div class="topbar">
+      <input id="searchBox" placeholder="통합 전문 검색 (제목, ID, DOI, 한국어/영어 키워드...)" onkeydown="if(event.key==='Enter') runSearch()" />
+      <button onclick="runSearch()">검색</button>
+    </div>
+    <div id="content">불러오는 중...</div>
+  </main>
+</div>
+
 <script>
 const DATA = __GELOLOGY_DATA_JSON__;
+const BOOK_TOC = __BOOK_TOC_JSON__;
+const BOOK_CHAPTERS = __BOOK_CHAPTERS_JSON__;
+
+let currentMode = 'book';
+let currentChapterId = 'CH-00';
 const contentEl = document.getElementById('content');
 let lastViewFn = () => loadHome();
 
-function esc(s){ return String(s||'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function esc(s){ return String(s??'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 
+function setMode(mode){
+  currentMode = mode;
+  document.getElementById('btn-mode-book').classList.toggle('active', mode==='book');
+  document.getElementById('btn-mode-db').classList.toggle('active', mode==='archive');
+  document.getElementById('book-shell').classList.toggle('hidden', mode!=='book');
+  document.getElementById('archive-shell').classList.toggle('active', mode==='archive');
+  document.getElementById('toc-toggle-btn').style.display = mode==='book' ? 'inline-block' : 'none';
+  document.getElementById('theme-btn').style.display = mode==='book' ? 'inline-block' : 'none';
+  document.getElementById('progress-wrap').style.display = mode==='book' ? 'block' : 'none';
+  if(mode==='archive' && contentEl.innerHTML==='불러오는 중...') loadHome();
+}
+
+function toggleToc(){
+  document.getElementById('toc-drawer').classList.toggle('collapsed');
+}
+
+function togglePaperTheme(){
+  const isDark = document.body.classList.toggle('dark-paper');
+  document.getElementById('theme-btn').textContent = isDark ? '☀️ 종이 독서' : '🌙 야간 독서';
+}
+
+window.addEventListener('scroll', ()=>{
+  if(currentMode !== 'book') return;
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
+  document.getElementById('progress-bar').style.width = pct.toFixed(1) + '%';
+});
+
+function renderToc(){
+  let html = '';
+  BOOK_TOC.forEach(part => {
+    html += `<div class="toc-part">${esc(part.part_title)}</div>`;
+    part.chapters.forEach(ch => {
+      const act = ch.id === currentChapterId ? 'active' : '';
+      const badge = ch.status === 'published' ? esc(ch.read_time) : '집필 예정 · DB 바로가기';
+      html += `<button class="toc-item ${act}" onclick="openChapter('${esc(ch.id)}')">
+        <span><b>${esc(ch.num)}.</b> ${esc(ch.title)}</span>
+        <span class="toc-meta">${badge}</span>
+      </button>`;
+    });
+  });
+  document.getElementById('toc-drawer').innerHTML = html;
+}
+
+function openChapter(chId){
+  currentChapterId = chId;
+  renderToc();
+  const art = document.getElementById('book-article');
+  const ch = BOOK_CHAPTERS[chId];
+  if(!ch){
+    // Outline chapter from Part II~V
+    let found = null, partTitle = '';
+    BOOK_TOC.forEach(p => p.chapters.forEach(c => { if(c.id===chId){ found=c; partTitle=p.part_title; } }));
+    const entBtns = (found?.entities || []).map(eid =>
+      `<button class="sn-db-btn" style="padding:6px 10px;font-size:12px;margin:4px;" onclick="jumpToDbEntity('${esc(eid)}')">${esc(eid)} 연구 DB 열기 →</button>`
+    ).join('');
+    art.innerHTML = `<div class="ch-kicker">${esc(partTitle)}</div>
+      <h1 class="ch-title">${esc(found?.num || '')}. ${esc(found?.title || '')}</h1>
+      <p class="ch-sub">이 장은 현재 제2~5부 집필 대기 중입니다. 아래 연결된 1차 연구 DB 엔티티에서 실제 논문, 사료, 패턴 데이터를 바로 열람하실 수 있습니다.</p>
+      <div style="margin:24px 0;">${entBtns}</div>
+      <div class="ch-nav-footer"><button class="prev-btn" onclick="openChapter('CH-03')">← 제1부 제3장으로 돌아가기</button></div>`;
+    window.scrollTo(0,0);
+    return;
+  }
+
+  let sectionsHtml = ch.sections.map((sec, sIdx) => {
+    let snRefs = '';
+    let snBoxes = '';
+    if(sec.sidenotes && sec.sidenotes.length){
+      snRefs = sec.sidenotes.map(sn =>
+        `<sup class="sn-ref" onclick="toggleMobileSidenote('sn-${chId}-${sIdx}-${sn.num}')" title="${esc(sn.label)}">[${sn.num}]</sup>`
+      ).join('');
+      snBoxes = `<div class="sidenotes-margin">` + sec.sidenotes.map(sn => `
+        <div class="sidenote-box" id="sn-${chId}-${sIdx}-${sn.num}">
+          <div class="sn-head">
+            <span>[${sn.num}] ${esc(sn.label)}</span>
+            <button class="sn-db-btn" onclick="jumpToDbEntity('${esc(sn.id)}')">${esc(sn.id)} 원문 ↗</button>
+          </div>
+          <div>${esc(sn.text)}</div>
+        </div>
+      `).join('') + `</div>`;
+    }
+
+    const parasHtml = sec.paragraphs.map((p, pIdx) => {
+      const refTag = (pIdx === sec.paragraphs.length - 1) ? snRefs : '';
+      return `<p>${esc(p)}${refTag}</p>`;
+    }).join('');
+
+    return `<section class="sec-block">
+      <span class="stage-pill">${esc(sec.stage)}</span>
+      <h2 class="sec-title">${esc(sec.title)}</h2>
+      ${parasHtml}
+      ${snBoxes}
+    </section>`;
+  }).join('');
+
+  const prevBtn = ch.prev_id ? `<button class="prev-btn" onclick="openChapter('${esc(ch.prev_id)}')">← 이전 챕터</button>` : `<span></span>`;
+  const nextBtn = ch.next_id ? `<button class="next-btn" onclick="openChapter('${esc(ch.next_id)}')">다음 챕터 읽기 →</button>`
+    : `<button class="next-btn" onclick="setMode('archive')">🔬 연구 DB 아카이브에서 전체 데이터 보기 →</button>`;
+
+  art.innerHTML = `<div class="ch-kicker">${esc(ch.part)}</div>
+    <h1 class="ch-title">${esc(ch.title)}</h1>
+    <p class="ch-sub">${esc(ch.subtitle)}</p>
+    <div class="ch-info"><span>📖 ${esc(ch.num)}</span><span>⏱ ${esc(ch.read_time)}</span><span>각주 번호 [1] 클릭/우측 여백에서 1차 DB 연결</span></div>
+    ${sectionsHtml}
+    <div class="ch-nav-footer">${prevBtn}${nextBtn}</div>`;
+  window.scrollTo(0,0);
+}
+
+function toggleMobileSidenote(domId){
+  const el = document.getElementById(domId);
+  if(el) el.classList.toggle('open');
+}
+
+function jumpToDbEntity(id){
+  setMode('archive');
+  openEntity(id);
+}
+
+/* ==================== ARCHIVE MODE FUNCTIONS ==================== */
 function stripFrontmatter(md){
   if(md.startsWith('---')){
     const parts = md.split('---');
@@ -117,9 +372,15 @@ function linkifyIds(htmlStr){
   });
 }
 
+function inlineMd(s){
+  return esc(s)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+    .replace(/\*([^*]+)\*/g, '<i>$1</i>');
+}
+
 function mdToHtml(rawMd){
   let md = stripFrontmatter(rawMd);
-  // Preserve <details> blocks
   const detailsBlocks = [];
   md = md.replace(/<details>[\s\S]*?<\/details>/g, (m)=>{ detailsBlocks.push(m); return `@@DETAILS_${detailsBlocks.length-1}@@`; });
   const lines = md.split('\n');
@@ -135,13 +396,11 @@ function mdToHtml(rawMd){
       else { out.push('<tr>'+cells.map(c=>`<td>${inlineMd(c)}</td>`).join('')+'</tr>'); }
       continue;
     } else if(inTable){ out.push('</tbody></table>'); inTable=false; }
-
     if(/^[-*]\s+/.test(line.trim())){
       if(!inList){ out.push('<ul>'); inList=true; }
       out.push('<li>'+inlineMd(line.trim().replace(/^[-*]\s+/,''))+'</li>');
       continue;
     } else if(inList){ out.push('</ul>'); inList=false; }
-
     if(/^###\s+/.test(line)) out.push('<h3>'+inlineMd(line.replace(/^###\s+/,''))+'</h3>');
     else if(/^##\s+/.test(line)) out.push('<h2>'+inlineMd(line.replace(/^##\s+/,''))+'</h2>');
     else if(/^#\s+/.test(line)) out.push('<h1>'+inlineMd(line.replace(/^#\s+/,''))+'</h1>');
@@ -153,21 +412,12 @@ function mdToHtml(rawMd){
   if(inTable) out.push('</tbody></table>');
   if(inList) out.push('</ul>');
   let res = out.join('\n');
-  detailsBlocks.forEach((b, idx)=>{
-    res = res.replace(`@@DETAILS_${idx}@@`, b);
-  });
+  detailsBlocks.forEach((b, idx)=>{ res = res.replace(`@@DETAILS_${idx}@@`, b); });
   return linkifyIds(res);
 }
 
-function inlineMd(s){
-  return esc(s)
-    .replace(/`([^`]+)`/g, '<code>$1</code>')
-    .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
-    .replace(/\*([^*]+)\*/g, '<i>$1</i>');
-}
-
 function showView(view, btn){
-  if(btn){ document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); }
+  if(btn){ document.querySelectorAll('#db-nav button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); }
   if(view==='home') { lastViewFn=loadHome; loadHome(); }
   else if(view==='fields') { lastViewFn=loadFields; loadFields(); }
   else if(view==='study') { lastViewFn=loadStudy; loadStudy(); }
@@ -202,8 +452,7 @@ function loadHome(){
   }
   const scopes = Object.entries(s.paper_scopes).map(([k,v])=>`<span class="tag ${k==='full_text_verified'?'ok':'warn'}">${esc(k)}: ${v}편</span>`).join(' ');
   contentEl.innerHTML = `<h2>① 대시보드 홈 (실시간 SSOT 전체 번들)</h2><div class="grid">${cards}</div>
-    <div class="detail-box"><h3>문헌 검증 범위 분포 (헌장 제14조)</h3><p>${scopes}</p>
-    <p><small>좌측 메뉴에서 36개 분과, 30일 학습 패킷, 38편 논문, 20대 개념, 20개 7직교 패턴, 10권 연구총서까지 모든 내용을 클릭하여 열람할 수 있습니다.</small></p></div>`;
+    <div class="detail-box"><h3>문헌 검증 범위 분포 (헌장 제14조)</h3><p>${scopes}</p></div>`;
 }
 
 function loadFields(){
@@ -217,7 +466,6 @@ function loadStudy(){
   const pkts = Object.values(DATA.entities).filter(e=>e.entity_type==='daily_packet').sort((a,b)=>a.id.localeCompare(b.id));
   let trs = pkts.map(r=>`<tr><td><span class="link-id" onclick="openEntity('${esc(r.id)}')">${esc(r.id)}</span></td><td>${esc(r.title)}</td><td>${statusBadge(r.status)}</td></tr>`).join('');
   contentEl.innerHTML = `<h2>③ 30일 집중 학습 &amp; 블라인드 구술시험장 (${pkts.length}일)</h2>
-    <p><small>각 패킷 ID를 클릭하면 15개 교육 섹션과 하단 <code>&lt;details&gt;</code> 채점 루브릭이 열립니다.</small></p>
     <table><thead><tr><th>패킷 ID</th><th>학습 주제</th><th>상태</th></tr></thead><tbody>${trs}</tbody></table>`;
 }
 
@@ -226,15 +474,14 @@ function loadIdeas(){
   let cards = local.length ? local.map(i=>`<div class="detail-box">
     <span class="tag ok">${esc(i.id)}</span> <span class="tag">${esc(i.ts)}</span>
     <p style="margin:8px 0 4px">${esc(i.raw_text)}</p>
-    ${i.core_question ? `<div style="font-size:13px;color:var(--accent)"><b>핵심 연구 질문:</b> ${esc(i.core_question)}</div>` : ''}
-  </div>`).join('') : '<p style="color:var(--muted)">아직 브라우저에 저장된 아이디어가 없습니다.</p>';
+    ${i.core_question ? `<div style="font-size:13px;color:var(--db-accent)"><b>핵심 연구 질문:</b> ${esc(i.core_question)}</div>` : ''}
+  </div>`).join('') : '<p style="color:var(--db-muted)">아직 브라우저에 저장된 아이디어가 없습니다.</p>';
   contentEl.innerHTML = `<h2>⑭ 연구소장 아이디어함 (GitHub Pages 브라우저 저장 + JSON 내보내기)</h2>
     <div class="detail-box">
-      <p><small>※ 정적 GitHub Pages 환경에서는 등록한 아이디어가 현재 브라우저(localStorage)에 보존됩니다. 영구 DB 반영 시 JSON 내보내기 버튼으로 저장하세요.</small></p>
       <textarea id="idea-raw" rows="3" style="width:100%;padding:8px;margin:6px 0;" placeholder="떠오른 의문, 일상 관찰, 가설을 원문 그대로 입력하세요..."></textarea>
       <input id="idea-q" style="width:100%;padding:8px;margin:6px 0;" placeholder="핵심 연구 질문 (선택)" />
-      <button onclick="submitIdea()" style="padding:8px 14px;background:var(--accent);color:#fff;border:none;border-radius:6px;cursor:pointer;">아이디어 등록</button>
-      <button onclick="exportLocalIdeas()" style="padding:8px 14px;background:#efece4;border:1px solid var(--border);border-radius:6px;cursor:pointer;margin-left:8px;">브라우저 저장 아이디어 JSON 내보내기</button>
+      <button onclick="submitIdea()" style="padding:8px 14px;background:var(--db-accent);color:#fff;border:none;border-radius:6px;cursor:pointer;">아이디어 등록</button>
+      <button onclick="exportLocalIdeas()" style="padding:8px 14px;background:#efece4;border:1px solid var(--db-border);border-radius:6px;cursor:pointer;margin-left:8px;">브라우저 저장 아이디어 JSON 내보내기</button>
     </div>${cards}`;
 }
 function submitIdea(){
@@ -274,14 +521,14 @@ function loadPapers(scope){
 function loadList(type, heading){
   const rows = Object.values(DATA.entities).filter(e=>e.entity_type===type).sort((a,b)=>a.id.localeCompare(b.id));
   let trs = rows.map(r=>`<tr><td><span class="link-id" onclick="openEntity('${esc(r.id)}')">${esc(r.id)}</span></td>
-    <td>${esc(r.title)}</td><td><span class="tag">${esc(r.status)}</span></td></tr>`).join('');
+    <td>${esc(r.title)}</td><td>${statusBadge(r.status)}</td></tr>`).join('');
   contentEl.innerHTML = `<h2>${esc(heading)} (${rows.length}건)</h2><table><thead><tr><th>ID</th><th>제목</th><th>상태</th></tr></thead><tbody>${trs}</tbody></table>`;
 }
 
 function loadMulti(types, heading){
   const rows = Object.values(DATA.entities).filter(e=>types.includes(e.entity_type)).sort((a,b)=>a.id.localeCompare(b.id));
   let trs = rows.map(r=>`<tr><td><span class="link-id" onclick="openEntity('${esc(r.id)}')">${esc(r.id)}</span></td>
-    <td><span class="tag">${esc(r.entity_type)}</span></td><td>${esc(r.title)}</td><td>${esc(r.status)}</td></tr>`).join('');
+    <td><span class="tag">${esc(r.entity_type)}</span></td><td>${esc(r.title)}</td><td>${statusBadge(r.status)}</td></tr>`).join('');
   contentEl.innerHTML = `<h2>${esc(heading)} (${rows.length}건)</h2><table><thead><tr><th>ID</th><th>유형</th><th>제목</th><th>상태</th></tr></thead><tbody>${trs}</tbody></table>`;
 }
 
@@ -309,18 +556,14 @@ function loadPatterns(layer){
 }
 
 function loadBooks(){
-  let html = `<h2>⑫ 10권 연구총서 뷰어 (${DATA.books.length}권)</h2>`;
-  DATA.books.forEach(b=>{
-    html += `<div class="detail-box"><div class="md-render">${mdToHtml(b.content)}</div></div>`;
-  });
+  let html = `<h2>⑫ 10권 연구총서 목차 (${DATA.books.length}권)</h2>`;
+  DATA.books.forEach(b=>{ html += `<div class="detail-box"><div class="md-render">${mdToHtml(b.content)}</div></div>`; });
   contentEl.innerHTML = html;
 }
 
 function loadDocs(){
   let html = `<h2>⑬ 핵심 제어 문서 · 헌장 · 로그</h2>`;
-  DATA.control_docs.forEach(d=>{
-    html += `<div class="detail-box"><h3>${esc(d.name)}</h3><div class="md-render">${mdToHtml(d.content)}</div></div>`;
-  });
+  DATA.control_docs.forEach(d=>{ html += `<div class="detail-box"><h3>${esc(d.name)}</h3><div class="md-render">${mdToHtml(d.content)}</div></div>`; });
   contentEl.innerHTML = html;
 }
 
@@ -332,7 +575,7 @@ function openEntity(id){
   contentEl.innerHTML = `<button class="back-btn" onclick="lastViewFn()">← 목록으로 돌아가기</button>
     <div class="detail-box">
       <h2>${esc(e.id)} — ${esc(e.title)}</h2>
-      <p><span class="tag">${esc(e.entity_type)}</span> <span class="tag">${esc(e.status)}</span>
+      <p><span class="tag">${esc(e.entity_type)}</span> ${statusBadge(e.status)}
         ${e.verification_scope?`<span class="tag ${e.verification_scope==='full_text_verified'?'ok':'warn'}">${esc(e.verification_scope)}</span>`:''}
         <small>${esc(e.file_path)}</small></p>
       <p><b>나가는 링크 (${(e.outgoing||[]).length}):</b> ${outLinks || '없음'}</p>
@@ -359,7 +602,10 @@ function runSearch(){
   contentEl.innerHTML = `<h2>통합 검색 결과: "${esc(q)}" (${hits.length}건)</h2><table><thead><tr><th>ID</th><th>유형</th><th>제목</th><th>발췌</th></tr></thead><tbody>${trs}</tbody></table>`;
 }
 
-loadHome();
+// Default Landing: Book Reader Mode (CH-00 Prologue)
+renderToc();
+openChapter('CH-00');
+setMode('book');
 </script>
 </body>
 </html>
@@ -466,12 +712,19 @@ def main() -> None:
     }
 
     json_str = json.dumps(bundle, ensure_ascii=False).replace("</", "<\\/")
-    html_out = HTML_TEMPLATE.replace("__GELOLOGY_DATA_JSON__", json_str)
+    toc_str = json.dumps(BOOK_TOC, ensure_ascii=False).replace("</", "<\\/")
+    chapters_str = json.dumps(BOOK_CHAPTERS, ensure_ascii=False).replace("</", "<\\/")
+
+    html_out = (
+        HTML_TEMPLATE.replace("__GELOLOGY_DATA_JSON__", json_str)
+        .replace("__BOOK_TOC_JSON__", toc_str)
+        .replace("__BOOK_CHAPTERS_JSON__", chapters_str)
+    )
     OUT_DASH.write_text(html_out, encoding="utf-8")
     OUT_ARTIFACT.parent.mkdir(parents=True, exist_ok=True)
     OUT_ARTIFACT.write_text(html_out, encoding="utf-8")
-    print(f"Built static site: {OUT_DASH} ({len(html_out):,} bytes)")
-    print(f"Built artifact   : {OUT_ARTIFACT} ({len(html_out):,} bytes)")
+    print(f"Built dual-mode site: {OUT_DASH} ({len(html_out):,} bytes)")
+    print(f"Built artifact      : {OUT_ARTIFACT} ({len(html_out):,} bytes)")
 
 
 if __name__ == "__main__":
