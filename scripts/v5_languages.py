@@ -189,4 +189,171 @@ V5_LANGUAGE_PROFILES = [
         ],
         "signature_bit": "『필로겔로스』(HIS-0004) 학자 농담 및 아리스토파네스 『구름』의 과장 합성어 풍자."
     },
+    {
+        "id": "LNG-0013",
+        "name": "포르투갈어 (Portuguese)",
+        "family": "로망스어군 · SVO · 축소사/증대사",
+        "ratings": {"phonetic": "상", "register": "중", "suspense": "중", "polysemy": "상", "compression": "중", "translatability": "중"},
+        "strengths": [
+            "1) 축소사(-inho) 정서 조절: 심각한 사안이나 권위적 대상에 '-inho'를 붙여 순식간에 귀엽게 격하하거나 비꼬는 뉘앙스를 만든다.",
+            "2) 브라질 '조에이라(Zoeira)' 문화: 자기비하와 인터넷 밈을 끝없이 변주하는 집단 유희 에너지가 강하다."
+        ],
+        "limits": [
+            "1) 리스본(유럽)과 상파울루/리우(브라질) 간 어휘·억양 괴리가 커서 같은 언어권 내에서도 지역 맥락을 모르면 농담이 빗나간다."
+        ],
+        "signature_bit": "브라질 포르투갈어 축소사(-inho) 기반의 친밀한 비꼬기 및 인터넷 Zoeira 밈."
+    },
+    {
+        "id": "LNG-0014",
+        "name": "이탈리아어 (Italian)",
+        "family": "로망스어군 · SVO · 다중감각 제스처 결합",
+        "ratings": {"phonetic": "상", "register": "상", "suspense": "중", "polysemy": "상", "compression": "중", "translatability": "하"},
+        "strengths": [
+            "1) 언어(L5) + 손짓(L2) 동시 결합: 250여 종 이상의 관습적 손짓 제스처가 문장과 결합해 시각적 과장을 즉각 증폭한다.",
+            "2) 지역 방언(나폴리·로마·시칠리아 vs 밀라노) 낙차를 활용한 코메디아 델라르테 전통."
+        ],
+        "limits": [
+            "1) 텍스트(자막)만 남으면 발화자의 손짓·얼굴 표정·억양(L1~L2)이 통째로 빠져 웃음 강도가 절반 이하로 떨어진다."
+        ],
+        "signature_bit": "코메디아 델라르테 즉흥 연희와 북부-남부 방언 억양 전환 스탠드업."
+    },
+    {
+        "id": "LNG-0015",
+        "name": "튀르키예어 (Turkish)",
+        "family": "튀르크어족 · 교착어 · SOV · 증거성(-miş)",
+        "ratings": {"phonetic": "중", "register": "상", "suspense": "최상", "polysemy": "중", "compression": "상", "translatability": "하"},
+        "strengths": [
+            "1) 증거성 시제(-miş) 회피 기제: '직접 보지 않고 남에게 들었다'는 문법 어미(-miş)를 사용해 책임을 회피하면서 권력자나 이웃을 비꼬는 미묘한 거리두기가 가능하다.",
+            "2) 나스레딘 호자(Nasreddin Hodja) 우화 전통과 SOV 어말 반전."
+        ],
+        "limits": [
+            "1) 증거성 어미(-miş)의 뉘앙스가 영어나 한국어 직역 시 단순 과거형으로 평준화되어 화자의 능청스러운 발뺌이 사라진다."
+        ],
+        "signature_bit": "나스레딘 호자의 역설 우화('가마솥이 새끼를 낳았다가 죽었다') 및 증거성 어미 유머."
+    },
+    {
+        "id": "LNG-0016",
+        "name": "페르시아어 (Persian)",
+        "family": "인도유럽어족(이란어파) · SOV · 타아로프(Ta'arof)",
+        "ratings": {"phonetic": "중", "register": "최상", "suspense": "상", "polysemy": "상", "compression": "상", "translatability": "하"},
+        "strengths": [
+            "1) 타아로프(Ta'arof) 예의 전복: 극단적인 의례적 겸양과 사양 표현을 과잉 적용해 상대를 당황시키거나 위선을 찌르는 고도의 반어적 예의(Polite Sarcasm)가 발달했다.",
+            "2) 오베이드 자카니 등 고전 페르시아 풍자 문학 전통."
+        ],
+        "limits": [
+            "1) 타아로프 문화 규범을 모르는 외부인에게는 과장된 예의가 진짜 친절이나 복종으로 오독되어 반어가 작동하지 않는다."
+        ],
+        "signature_bit": "서로 돈을 안 받겠다고/더 내겠다고 극존칭으로 싸우는 타아로프 역전 스케치."
+    },
+    {
+        "id": "LNG-0017",
+        "name": "폴란드어 (Polish)",
+        "family": "서슬라브어군 · 7격 굴절어 · 자유 어순",
+        "ratings": {"phonetic": "상", "register": "중", "suspense": "상", "polysemy": "상", "compression": "상", "translatability": "하"},
+        "strengths": [
+            "1) 검열 우회 카바레(Kabaret) 전통: 20세기 체제 억압 속에서 관료주의의 모순을 일상 대화로 치환하는 건조한 블랙 유머가 극도로 발달했다.",
+            "2) 7격 굴절어 기반의 자유 어순 도치와 복잡한 자음군 동음이의."
+        ],
+        "limits": [
+            "1) 동유럽 특유의 역사적 체념과 냉소 맥락이 없으면 단순한 비관론이나 불평으로 오독되기 쉽다."
+        ],
+        "signature_bit": "폴란드 풍자 카바레(Kabaret)의 관료주의 부조리 문답."
+    },
+    {
+        "id": "LNG-0018",
+        "name": "네덜란드어 (Dutch)",
+        "family": "서게르만어군 · V2 / 종속절 SOV",
+        "ratings": {"phonetic": "중", "register": "하", "suspense": "상", "polysemy": "중", "compression": "중", "translatability": "중"},
+        "strengths": [
+            "1) 드로허 휘모르(Droge humor, 건조한 데드팬): 완곡어법 없이 직설적으로 핵심을 찌르면서도 감정을 0으로 유지해 대비 효과를 만든다."
+        ],
+        "limits": [
+            "1) 고맥락 완곡 문화권(예: 동아시아) 청자에게 직역하면 유희 표지 없는 직설이 '무례한 공격(악성 위반)'으로 받아들여질 위험이 크다."
+        ],
+        "signature_bit": "감정 기복 0으로 민망한 진실을 툭 던지는 네덜란드식 Droge humor."
+    },
+    {
+        "id": "LNG-0019",
+        "name": "스웨덴어 (Swedish)",
+        "family": "북게르만어군 · V2 · 2성조(피치 악센트)",
+        "ratings": {"phonetic": "상", "register": "중", "suspense": "중", "polysemy": "상", "compression": "중", "translatability": "하"},
+        "strengths": [
+            "1) 피치 악센트(Accent 1 vs 2) 동음이의: 철자는 같아도 음높이 곡선에 따라 뜻이 갈리는 말장난(Ordlek)과 고텐부르크식 유머가 발달했다.",
+            "2) 얀테의 법칙(Janteloven) 기반의 건조한 자기비하."
+        ],
+        "limits": [
+            "1) 피치 악센트 구분이 없는 외국어로 옮기면 동음이의 말장난이 100% 증발한다."
+        ],
+        "signature_bit": "피치 악센트 차이를 이용한 스웨덴 고텐부르크식 동음이의 말장난(Ordlek)."
+    },
+    {
+        "id": "LNG-0020",
+        "name": "베트남어 (Vietnamese)",
+        "family": "오스트로아시아어족 · 고립어 · 6성조",
+        "ratings": {"phonetic": "최상", "register": "최상", "suspense": "중", "polysemy": "상", "compression": "최상", "translatability": "최하"},
+        "strengths": [
+            "1) 6성조 노이라이(Nói lái): 두 음절의 초성과 운모·성조를 서로 맞바꾸어 겉으로는 평범한 말 속에 숨겨진 풍자나 욕설을 심는 세계 최고 수준의 음운 치환 기제다.",
+            "2) 친족어 기반 인칭대명사(anh/em/chú/bác): 대화 도중 호칭 하나만 바꿔도 위계와 친밀도가 순식간에 뒤집힌다."
+        ],
+        "limits": [
+            "1) 6성조와 단음절 구조가 없는 외부 언어로는 Nói lái 말장난을 직역하는 것이 원천적으로 불가능하다."
+        ],
+        "signature_bit": "음절·성조를 교차 치환해 숨은 풍자를 드러내는 베트남 전통 Nói lái."
+    },
+    {
+        "id": "LNG-0021",
+        "name": "태국어 (Thai)",
+        "family": "크라다이어족 · 고립어 · 5성조 · 어역 분리",
+        "ratings": {"phonetic": "최상", "register": "최상", "suspense": "중", "polysemy": "상", "compression": "상", "translatability": "최하"},
+        "strengths": [
+            "1) 카무안(Kham Phuan) 음절 뒤집기: 5성조와 말끝 자음을 교차해 반전 의미를 만드는 구술 말장난이 일상 대화에 깊이 자리 잡고 있다.",
+            "2) 왕실어·승려어·일상어 간의 거대한 어역 낙차."
+        ],
+        "limits": [
+            "1) 5성조 음절 치환 규칙과 '사바이(유쾌한 완화)' 문화 맥락이 없으면 번역 시 단순 횡설수설로 변한다."
+        ],
+        "signature_bit": "5성조 음절 끝을 뒤집어 뜻밖의 의미를 터뜨리는 태국식 Kham Phuan."
+    },
+    {
+        "id": "LNG-0022",
+        "name": "인도네시아어 · 말레이어",
+        "family": "오스트로네시아어족 · SVO · 접사/중첩",
+        "ratings": {"phonetic": "상", "register": "상", "suspense": "상", "polysemy": "상", "compression": "상", "translatability": "하"},
+        "strengths": [
+            "1) 펠레세탄(Pelesetan): 유명 구호나 브랜드 발음을 한 글자만 슬쩍 비틀어 딴소리로 바꾸는 즉흥 말장난.",
+            "2) 판툰(Pantun) 4행시: 앞 2행에 자연 이미지(설정)를 깔고 뒤 2행에서 전혀 다른 유머/풍자(펀치라인)로 꺾는 전통 시형."
+        ],
+        "limits": [
+            "1) 자카르타 구어 슬랭(Bahasa Gaul)과 판툰 압운 구조가 직역 시 평범한 산문으로 뭉개진다."
+        ],
+        "signature_bit": "4행시 앞뒤 대비로 웃기는 전통 판툰(Pantun)과 현대 Pelesetan 말장난."
+    },
+    {
+        "id": "LNG-0023",
+        "name": "스와힐리어 (Swahili)",
+        "family": "니제르콩고어족(반투) · 18개 명사 부류",
+        "ratings": {"phonetic": "중", "register": "상", "suspense": "중", "polysemy": "상", "compression": "중", "translatability": "하"},
+        "strengths": [
+            "1) 속담(Methali) 패러디 + 솅(Sheng) 슬랭: 엄숙한 동아프리카 전통 속담의 결말을 현대 도시 현실로 비틀거나, 명사 부류 접두사를 고의로 어긋나게 써서 희화화한다."
+        ],
+        "limits": [
+            "1) 18개 명사 부류(Noun Class) 접두사 일치 규칙을 어겨서 만드는 문법 유머는 비반투어 번역 시 구현되지 않는다."
+        ],
+        "signature_bit": "스와힐리어 전통 속담(Methali) + 나이로비 청년 슬랭 솅(Sheng) 코드 스위칭."
+    },
+    {
+        "id": "LNG-0024",
+        "name": "수어 체계 (KSL · ASL)",
+        "family": "시각-공간 언어 · 3차원 동시 문법 · 비수지 표지",
+        "ratings": {"phonetic": "해당없음", "register": "상", "suspense": "상", "polysemy": "최상", "compression": "최상", "translatability": "최하"},
+        "strengths": [
+            "1) 3차원 공간 동시성(CLM-0011): 음성 언어는 시간축에 한 단어씩만 말할 수 있지만, 수어는 왼손·오른손·눈썹·입모양을 동시에 겹쳐 두 장면을 한꺼번에 연출한다.",
+            "2) 수형(Handshape) 말장난 및 도상성(Iconicity) 과장."
+        ],
+        "limits": [
+            "1) 문자(텍스트) 기록 불가(TRN-0006): 글로 옮기는 순간 3차원 공간 배치와 비수지 안면 표지가 100% 증발하므로 반드시 영상·시각 매체로만 보존된다."
+        ],
+        "signature_bit": "동일한 수형(Handshape)을 유지한 채 사물과 인물을 오가는 시각-공간 각본 전환(CLM-0011)."
+    },
 ]
+
