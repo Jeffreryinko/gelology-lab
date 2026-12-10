@@ -18,6 +18,7 @@ from v5_content import (
     V5_EXPERIMENTS,
     V5_QUICK_SUMMARIES,
 )
+from v5_languages import V5_LANGUAGE_PROFILES
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT_DIR / "db" / "gelology.db"
@@ -286,6 +287,7 @@ const QUICK = __V5_QUICK_JSON__;
 const CURIOSITY = __V5_CURIOSITY_JSON__;
 const ANATOMY = __V5_ANATOMY_JSON__;
 const EXPERIMENTS = __V5_EXPERIMENTS_JSON__;
+const LANG_PROFILES = __V5_LANG_PROFILES_JSON__;
 
 let isManager = false;
 let currentReaderTab = 'home';
@@ -686,20 +688,108 @@ function openFigureDetail(id){
 }
 
 function renderWorld(){
-  const cul = Object.values(DATA.entities).filter(e=>e.entity_type==='culture');
-  const lng = Object.values(DATA.entities).filter(e=>e.entity_type==='language');
-  const trn = Object.values(DATA.entities).filter(e=>e.entity_type==='translation');
+  const cul = Object.values(DATA.entities).filter(e=>e.entity_type==='culture').sort((a,b)=>a.id.localeCompare(b.id));
+  const trn = Object.values(DATA.entities).filter(e=>e.entity_type==='translation').sort((a,b)=>a.id.localeCompare(b.id));
+  const badge = (v) => {
+    const cls = (v==='최상'||v==='상') ? 'ok' : (v==='하'||v==='최하') ? 'warn' : '';
+    return `<span class="tag ${cls}">${esc(v)}</span>`;
+  };
+  const matrixRows = LANG_PROFILES.map(lp=>`<tr style="cursor:pointer;" onclick="openLanguageDetail('${esc(lp.id)}')">
+    <td><b>${esc(lp.name)}</b><br><span style="font-size:11.5px;color:var(--muted);">${esc(lp.family)}</span></td>
+    <td>${badge(lp.ratings.phonetic)}</td>
+    <td>${badge(lp.ratings.register)}</td>
+    <td>${badge(lp.ratings.suspense)}</td>
+    <td>${badge(lp.ratings.polysemy)}</td>
+    <td>${badge(lp.ratings.compression)}</td>
+    <td>${badge(lp.ratings.translatability)}</td>
+  </tr>`).join('');
+
   readerShell.innerHTML = `<div class="container">
-    <div class="kicker">05 · 세계 웃음 여행</div>
-    <h1 style="font-family:'Noto Serif KR',serif;">6대 문화권 · 12개 언어 · 5단계 번역 손실 탐험</h1>
-    <p style="color:var(--muted);">문화적 고정관념을 일반화하지 않고, 어순·성조·양층언어와 5단계 번역 실험(TRN) 결과를 연결합니다.</p>
-    <h3>문화권 (${cul.length})</h3>
+    <div class="kicker">05 · 세계 웃음 여행 &amp; 언어별 능력치</div>
+    <h1 style="font-family:'Noto Serif KR',serif;">12개 언어의 유머 능력치와 구조적 한계치</h1>
+    <p style="color:var(--muted);margin-bottom:20px;">언어는 단순한 번역 도구가 아니라 웃음의 무기이자 감옥입니다. 각 언어의 문법·음운·어역 구조가 만들어내는 <b>강점(능력치)</b>과 국경을 넘을 때 증발하는 <b>구조적 한계(병목)</b>를 비교합니다. (행 또는 카드를 누르면 심층 해부로 이동합니다.)</p>
+
+    <div class="box-panel" style="overflow-x:auto;">
+      <div class="kicker">언어 유형론 기반 6대 유머 능력치 비교표 (정성 구조 평가)</div>
+      <table style="min-width:680px;">
+        <thead><tr>
+          <th>언어 / 유형</th>
+          <th>성조·음운 말장난</th>
+          <th>존칭·어역 낙차</th>
+          <th>서술어 지연 서스펜스</th>
+          <th>다의어·품사 전환</th>
+          <th>문자·시각 압축</th>
+          <th>직역 시 보존율</th>
+        </tr></thead>
+        <tbody>${matrixRows}</tbody>
+      </table>
+      <div style="font-size:12px;color:var(--muted);margin-top:8px;">※ 등급(최상·상·중·하·최하)은 각 언어의 문법·음운·어역 구조(LNG-0001~0012, TRN-0001~0006, SRC-0038)에 근거한 정성 비교이며 임의 실험 점수가 아닙니다.</div>
+    </div>
+
+    <h3 style="margin-top:28px;">12개 언어 심층 프로파일 (능력치 &amp; 한계치)</h3>
+    <div class="home-grid">${LANG_PROFILES.map(lp=>`<div class="editorial-card" onclick="openLanguageDetail('${esc(lp.id)}')">
+      <div class="kicker">${esc(lp.id)} · ${esc(lp.family)}</div>
+      <h3>${esc(lp.name)}</h3>
+      <p style="margin-bottom:8px;"><b>강점:</b> ${esc(lp.strengths[0])}</p>
+      <p><b>한계:</b> ${esc(lp.limits[0])}</p>
+    </div>`).join('')}</div>
+
+    <h3 style="margin-top:28px;">5단계 번역 손실 실험 (${trn.length}건)</h3>
+    <div class="home-grid">${trn.map(t=>{
+      const clean = stripFrontmatter(t.markdown).replace(/^#.*\n+/,'').replace(/[#*`]/g,'').replace(/\n+/g,' ').trim();
+      return `<div class="editorial-card" onclick="jumpToDbEntity('${esc(t.id)}')">
+        <div class="kicker">${esc(t.id)}</div><h3>${esc(t.title)}</h3>
+        <p>${esc(clean.slice(0,140))}...</p>
+      </div>`;
+    }).join('')}</div>
+
+    <h3 style="margin-top:28px;">6대 문화권 (${cul.length})</h3>
     <div class="home-grid">${cul.map(c=>`<div class="editorial-card" onclick="jumpToDbEntity('${esc(c.id)}')"><div class="kicker">${esc(c.id)}</div><h3>${esc(c.title)}</h3></div>`).join('')}</div>
-    <h3>언어 · 방언 (${lng.length})</h3>
-    <div class="home-grid">${lng.map(l=>`<div class="editorial-card" onclick="jumpToDbEntity('${esc(l.id)}')"><div class="kicker">${esc(l.id)}</div><h3>${esc(l.title)}</h3></div>`).join('')}</div>
-    <h3>5단계 번역 실험 (${trn.length})</h3>
-    <div class="home-grid">${trn.map(t=>`<div class="editorial-card" onclick="jumpToDbEntity('${esc(t.id)}')"><div class="kicker">${esc(t.id)}</div><h3>${esc(t.title)}</h3></div>`).join('')}</div>
   </div>`;
+}
+
+function openLanguageDetail(id){
+  const lp = LANG_PROFILES.find(x=>x.id===id);
+  if(!lp) return;
+  const rRow = (lbl, val) => `<tr><td><b>${lbl}</b></td><td><span class="tag">${esc(val)}</span></td></tr>`;
+  readerShell.innerHTML = `<div class="reader-main" style="padding-right:24px;">
+    <article class="book-article">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:18px;font-family:sans-serif;">
+        <button class="pill-btn" onclick="renderWorld()">← 12개 언어 목록으로</button>
+        <button class="pill-btn" onclick="jumpToDbEntity('${esc(lp.id)}')">🔬 19요소 언어 DB 원문 보기</button>
+      </div>
+      <div class="kicker">${esc(lp.id)} · ${esc(lp.family)}</div>
+      <h1 class="ch-title">${esc(lp.name)}</h1>
+      <div class="box-panel" style="font-family:sans-serif;">
+        <div class="kicker">6대 구조적 유머 능력치</div>
+        <table>
+          ${rRow('성조·음운 말장난', lp.ratings.phonetic)}
+          ${rRow('존칭·어역(Register) 낙차', lp.ratings.register)}
+          ${rRow('서술어 지연 서스펜스', lp.ratings.suspense)}
+          ${rRow('다의어·품사 전환', lp.ratings.polysemy)}
+          ${rRow('문자·시각 압축력', lp.ratings.compression)}
+          ${rRow('타 언어 직역 시 보존율', lp.ratings.translatability)}
+        </table>
+      </div>
+      <div class="sec-block">
+        <h3>1. 이 언어만의 독보적 유머 무기 (능력치)</h3>
+        ${lp.strengths.map(s=>`<p>${esc(s)}</p>`).join('')}
+      </div>
+      <div class="sec-block">
+        <h3>2. 구조적 한계치 및 번역 병목 (증발 지점)</h3>
+        ${lp.limits.map(l=>`<p>${esc(l)}</p>`).join('')}
+      </div>
+      <div class="box-panel">
+        <div class="kicker">대표 유머 구조 / 사료</div>
+        <p style="margin:0;">${esc(lp.signature_bit)}</p>
+      </div>
+      <div style="margin-top:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:sans-serif;">
+        <button class="pill-btn" onclick="renderWorld()">← 12개 언어 목록으로</button>
+        <button class="pill-btn" onclick="jumpToDbEntity('${esc(lp.id)}')">🔬 19요소 언어 DB 원문 보기</button>
+      </div>
+    </article>
+  </div>`;
+  window.scrollTo({top:0, behavior:'instant'});
 }
 
 function renderAnimals(){
@@ -1019,6 +1109,7 @@ def main() -> None:
         .replace("__V5_CURIOSITY_JSON__", safe_json(V5_CURIOSITY))
         .replace("__V5_ANATOMY_JSON__", safe_json(V5_ANATOMY_CASES))
         .replace("__V5_EXPERIMENTS_JSON__", safe_json(V5_EXPERIMENTS))
+        .replace("__V5_LANG_PROFILES_JSON__", safe_json(V5_LANGUAGE_PROFILES))
     )
     OUT_DASH.write_text(html_out, encoding="utf-8")
     OUT_ARTIFACT.parent.mkdir(parents=True, exist_ok=True)
