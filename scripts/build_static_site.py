@@ -231,6 +231,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <button class="pill-btn" id="btn-theme-eink" onclick="setTheme('eink')">📖 E-Ink (Go 7)</button>
     <button class="pill-btn" onclick="adjFont(-1)">A-</button>
     <button class="pill-btn" onclick="adjFont(1)">A+</button>
+    <button class="pill-btn" onclick="exportAllDataJson()" title="전체 연구 데이터·전집·인물·언어 JSON 다운로드">📥 전체 JSON</button>
     <button class="mgr-btn" id="mgr-toggle-btn" onclick="toggleManagerMode()">🔬 연구소 관리자 모드</button>
   </div>
 </header>
@@ -862,6 +863,11 @@ function renderMyLibrary(){
       <button class="cta-btn" style="padding:8px 16px;font-size:13px;" onclick="saveLibNote()">메모 저장</button>
       <button class="pill-btn" style="margin-left:8px;padding:8px 14px;" onclick="exportLibJson()">내 서재 JSON 내보내기</button>
     </div>
+    <div class="box-panel">
+      <div class="kicker">전체 연구소 데이터 일괄 다운로드 (JSON)</div>
+      <p style="font-size:13.5px;color:var(--muted);margin:6px 0 12px;">337개 SSOT 엔티티(36개 분과 · 38인 인물 · 24개 언어 · 38편 논문 · 20대 개념 · 20대 패턴 · 30일 학습 패킷 · 10권 총서)와 12권 전집 49개 장 전체를 단일 JSON 파일로 내려받습니다.</p>
+      <button class="cta-btn" style="padding:10px 18px;font-size:13.5px;" onclick="exportAllDataJson()">📥 전체 데이터 JSON 다운로드 (gelology_lab_all_data.json)</button>
+    </div>
     ${notes.map(n=>`<div class="box-panel"><div class="kicker">${esc(n.ts)}</div><p>${esc(n.text)}</p></div>`).join('')}
   </div>`;
 }
@@ -882,6 +888,30 @@ function exportLibJson(){
   };
   const blob = new Blob([JSON.stringify(out, null, 2)], {type:'application/json'});
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'gelology_my_library.json'; a.click(); URL.revokeObjectURL(a.href);
+}
+function exportAllDataJson(){
+  const fullBundle = {
+    exported_at: new Date().toISOString(),
+    stats: DATA.stats,
+    fields: DATA.fields,
+    entities: DATA.entities,
+    orthogonal: DATA.orthogonal,
+    books_10vol: DATA.books,
+    control_docs: DATA.control_docs,
+    v5_volumes: VOLUMES,
+    v5_chapters: CHAPTERS,
+    v5_quick_summaries: QUICK,
+    v5_curiosity: CURIOSITY,
+    v5_anatomy: ANATOMY,
+    v5_experiments: EXPERIMENTS,
+    v5_languages: LANG_PROFILES,
+  };
+  const blob = new Blob([JSON.stringify(fullBundle, null, 2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'gelology_lab_all_data.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
 }
 
 /* ==================== 10. MANAGER MODE (ORIGINAL DB EXPLORER) ==================== */
@@ -1116,8 +1146,32 @@ def main() -> None:
     OUT_DASH.write_text(html_out, encoding="utf-8")
     OUT_ARTIFACT.parent.mkdir(parents=True, exist_ok=True)
     OUT_ARTIFACT.write_text(html_out, encoding="utf-8")
+
+    full_json_bundle = {
+        "stats": bundle["stats"],
+        "fields": bundle["fields"],
+        "entities": bundle["entities"],
+        "orthogonal": bundle["orthogonal"],
+        "books_10vol": bundle["books"],
+        "control_docs": bundle["control_docs"],
+        "v5_volumes": V5_12_VOLUMES,
+        "v5_chapters": V5_ALL_CHAPTERS,
+        "v5_quick_summaries": V5_QUICK_SUMMARIES,
+        "v5_curiosity": V5_CURIOSITY,
+        "v5_anatomy": V5_ANATOMY_CASES,
+        "v5_experiments": V5_EXPERIMENTS,
+        "v5_languages": V5_LANGUAGE_PROFILES,
+    }
+    json_text = json.dumps(full_json_bundle, ensure_ascii=False, indent=2)
+    out_docs_json = ROOT_DIR / "docs" / "gelology_all_data.json"
+    out_docs_json.parent.mkdir(parents=True, exist_ok=True)
+    out_docs_json.write_text(json_text, encoding="utf-8")
+    out_art_json = OUT_ARTIFACT.parent / "gelology_lab_all_data.json"
+    out_art_json.write_text(json_text, encoding="utf-8")
+
     print(f"Built V5.0 dual-mode site: {OUT_DASH} ({len(html_out):,} bytes)")
     print(f"Built V5.0 artifact      : {OUT_ARTIFACT} ({len(html_out):,} bytes)")
+    print(f"Exported all-data JSON   : {out_docs_json} ({len(json_text):,} bytes)")
 
 
 if __name__ == "__main__":
